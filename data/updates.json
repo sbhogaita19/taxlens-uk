@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-11-29T14:17:25.549Z",
+ "generatedAt": "2026-11-30T16:57:37.737Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -72,8 +72,330 @@
    "label": "Other"
   }
  ],
- "count": 652,
+ "count": 660,
  "items": [
+  {
+   "id": "b722f1e28855587e",
+   "title": "Digital reporting for Lifetime ISAs",
+   "url": "https://www.gov.uk/guidance/digital-reporting-for-lifetime-isas",
+   "path": "/guidance/digital-reporting-for-lifetime-isas",
+   "date": "2026-11-30T14:10:20Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Find out the software requirements for reporting Lifetime ISA payments, transfers and withdrawals to HMRC.",
+   "categories": [
+    "personal"
+   ],
+   "hasBody": true,
+   "changeNote": "Updated the ‘Claiming a LISA government bonus’ section to change the monthly bonus claim deadline from the 20th of the month to the 19th.",
+   "firstPublished": "2019-07-01T12:18:00+01:00",
+   "ai": {
+    "summary": "LISA managers must digitally report all LISA activity using HMRC’s API, linking approved software, using specific endpoints, and ensuring investor details match HMRC records; non‑conforming returns are rejected.",
+    "whoAffected": "LISA (Lifetime ISA) managers and the software they use to report to HMRC, as well as their investor clients",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Obtain HMRC approval to link your account‑management software via the LISA API",
+     "Test the software in HMRC’s test environment and ensure it can call each required endpoint",
+     "Use the correct endpoint for each LISA event and retain the Investor ID returned by HMRC",
+     "Confirm client investor details (name, DOB, NI number) match HMRC records before creating or updating a LISA record"
+    ],
+    "legislationRefs": [
+     "ISA14",
+     "ISA14(Stats)",
+     "ISA14a(Stats)",
+     "ISA25(Stats)"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-11-30T16:57:08.912Z"
+   }
+  },
+  {
+   "id": "a0741aeafcaa9804",
+   "title": "Pay your Economic Crime Levy",
+   "url": "https://www.gov.uk/guidance/pay-your-economic-crime-levy",
+   "path": "/guidance/pay-your-economic-crime-levy",
+   "date": "2026-11-30T11:56:14Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "How to pay the Economic Crime Levy, and how long it takes for your payment to reach HMRC.",
+   "categories": [
+    "compliance"
+   ],
+   "hasBody": true,
+   "changeNote": "Updated guidance to confirm if you use the wrong payment reference number, your payment may be delayed or used to pay a different tax bill that you owe. You can contact HMRC to ask for the payment to be moved. ",
+   "firstPublished": "2023-08-31T00:00:00+01:00",
+   "ai": {
+    "summary": "Businesses must submit an Economic Crime Levy return, then pay the levy by 30 September each year using the correct 14‑character reference. Amounts depend on UK revenue bands, with small entities exempt. Wrong references can delay payments and may need correction via HMRC email.",
+    "whoAffected": "All UK entities that carry out regulated activities and have UK revenue over £10.2 million (band A and above), as well as any entity required to submit an Economic Crime Levy return.",
+    "effectiveDate": "2026-11-30",
+    "actions": [
+     "Confirm the client has submitted the Economic Crime Levy return and obtained the 14‑character reference number",
+     "Calculate the correct levy amount based on the client’s UK revenue band for the financial year",
+     "Arrange payment before 30 September using a method that includes the correct reference and allow appropriate bank processing time",
+     "If the wrong reference is used, advise the client to email economiccrimelevyenquiries@hmrc.gov.uk to request the payment be moved"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-11-30T16:57:12.250Z"
+   }
+  },
+  {
+   "id": "48f740ae9a0c7801",
+   "title": "Pay Pillar 2 top-up taxes (Domestic Top-up Tax and Multinational Top-up Tax)",
+   "url": "https://www.gov.uk/guidance/pay-pillar-2-top-up-taxes-domestic-top-up-tax-and-multinational-top-up-tax",
+   "path": "/guidance/pay-pillar-2-top-up-taxes-domestic-top-up-tax-and-multinational-top-up-tax",
+   "date": "2026-11-30T11:52:49Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "How to pay Pillar 2 top-up taxes, and how long it takes for your payment to reach HMRC.",
+   "categories": [
+    "corptax"
+   ],
+   "hasBody": true,
+   "changeNote": "Updated guidance to confirm if you use the wrong payment reference number, your payment may be delayed or used to pay a different tax bill that you owe. You can contact HMRC to ask for the payment to be moved.",
+   "firstPublished": "2024-11-20T00:00:00+00:00",
+   "ai": {
+    "summary": "The guide details when and how groups must pay Pillar 2 top‑up taxes, the required 15‑character reference, payment methods, deadlines (including weekend rules), and steps if the wrong reference is used, plus bank details for UK and overseas payments.",
+    "whoAffected": "Groups that are required to report Pillar 2 top‑up taxes (including SME and owner‑managed groups)",
+    "effectiveDate": "30 June 2026",
+    "actions": [
+     "Confirm the client’s Pillar 2 ID reference (15‑character number starting with X)",
+     "Make the payment using the correct reference and ensure it reaches HMRC by the deadline, accounting for weekend/holiday rules",
+     "Choose a payment method and allow the appropriate processing time (instant/2 hrs for online, same/next day for CHAPS/Faster Payments, 3 days for BACS)",
+     "If the wrong reference is used, email pillar2mailbox@hmrc.gov.uk to request the payment be moved"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-11-30T16:57:15.483Z"
+   }
+  },
+  {
+   "id": "e2c8b78b2e51901c",
+   "title": "Edition 9: Making Tax Digital for Income Tax — software developer newsletter",
+   "url": "https://www.gov.uk/government/publications/edition-9-making-tax-digital-for-income-tax-software-developer-newsletter",
+   "path": "/government/publications/edition-9-making-tax-digital-for-income-tax-software-developer-newsletter",
+   "date": "2026-11-30T11:07:49Z",
+   "type": "correspondence",
+   "source": "HMRC (GOV.UK)",
+   "description": "HMRC's newsletter for software developers for Making Tax Digital for Income Tax.",
+   "categories": [
+    "personal",
+    "selfemployed",
+    "mtd"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-11-30T11:07:49+00:00",
+   "ai": {
+    "summary": "HMRC’s newsletter informs software developers about the latest Making Tax Digital for Income Tax updates, service performance and required developer actions. The next edition is due in December 2026.",
+    "whoAffected": "Software developers creating MTD for Income Tax solutions",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Monitor the HMRC newsletter for updates",
+     "Review any developer actions highlighted by HMRC",
+     "Prepare for the next edition scheduled for December 2026",
+     "Inform client businesses of any relevant software changes"
+    ],
+    "legislationRefs": [],
+    "relevance": "medium",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-11-30T16:57:18.577Z"
+   }
+  },
+  {
+   "id": "a1743bd7707644d8",
+   "title": "Office for Budget Responsibility appoints two new non-executive members",
+   "url": "https://www.gov.uk/government/news/office-for-budget-responsibility-appoints-two-new-non-executive-members--2",
+   "path": "/government/news/office-for-budget-responsibility-appoints-two-new-non-executive-members--2",
+   "date": "2026-11-30T11:00:00Z",
+   "type": "news_story",
+   "source": "HM Treasury (GOV.UK)",
+   "description": "The Chancellor has approved the appointment of Jayne Almond and Ciaran Martin as non-executive members of the Office for Budget Responsibility’s (OBR) Oversight Board.",
+   "categories": [
+    "budget"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-11-30T11:00:00+00:00",
+   "ai": {
+    "summary": "Jayne Almond and Ciaran Martin have been appointed as non‑executive members of the OBR Oversight Board, bringing the board to three members and enhancing its governance and risk‑management expertise.",
+    "whoAffected": "Office for Budget Responsibility Oversight Board and its governance processes",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Record the new appointments in the practice’s OBR monitoring log",
+     "Review any upcoming OBR forecasts for potential impact of board changes",
+     "Inform SME clients that OBR governance remains stable",
+     "Stay alert for future OBR publications or guidance"
+    ],
+    "legislationRefs": [],
+    "relevance": "low",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-11-30T16:57:21.215Z"
+   }
+  },
+  {
+   "id": "15053296d22646b0",
+   "title": "Apply to claim compensation for Childcare service issues",
+   "url": "https://www.gov.uk/guidance/apply-to-claim-compensation-for-childcare-service-issues",
+   "path": "/guidance/apply-to-claim-compensation-for-childcare-service-issues",
+   "date": "2026-11-30T10:37:34Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Apply for compensation if you’ve been unable to access Tax-Free Childcare or free childcare for working parents because of technical issues.",
+   "categories": [
+    "general"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-11-30T10:37:34+00:00"
+  },
+  {
+   "id": "3952fcb6683b1362",
+   "title": "Check when you need to pay anti-dumping, countervailing and safeguard duties",
+   "url": "https://www.gov.uk/guidance/check-when-you-need-to-pay-anti-dumping-countervailing-and-safeguard-duties",
+   "path": "/guidance/check-when-you-need-to-pay-anti-dumping-countervailing-and-safeguard-duties",
+   "date": "2026-11-30T10:20:38Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Find out if anti-dumping duty, countervailing duty and safeguard measures apply to your goods and how to claim a repayment.",
+   "categories": [
+    "general"
+   ],
+   "hasBody": true,
+   "changeNote": "The 'Safeguard duty' section has been updated to advise that where Safeguard duty is payable, it is charged in addition to anti-dumping and countervailing duties.",
+   "firstPublished": "2023-03-31T12:36:00+01:00"
+  },
+  {
+   "id": "02705d98ac1b4eb0",
+   "title": "Self Assessment technical specifications (2026) for partnership returns",
+   "url": "https://www.gov.uk/government/publications/self-assessment-technical-specifications-2026-for-partnership-returns",
+   "path": "/government/publications/self-assessment-technical-specifications-2026-for-partnership-returns",
+   "date": "2026-11-30T09:32:50Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "Use this technical documentation for partnership returns if you’re a software developer working with the Self Assessment online service.",
+   "categories": [
+    "personal",
+    "selfemployed"
+   ],
+   "hasBody": true,
+   "changeNote": "Updated document 'Partnership Special Exclusion version 1.1 ' has been added. ",
+   "firstPublished": "2025-12-30T15:30:00+00:00",
+   "ai": {
+    "summary": "The document provides technical specifications for software developers creating partnership Self Assessment return filings for the online service.",
+    "whoAffected": "Software developers building or maintaining partnership Self Assessment filing software, and accountants advising clients using such software",
+    "effectiveDate": "2026-11-30",
+    "actions": [
+     "Obtain and read the updated partnership technical specifications",
+     "Check that any partnership filing software you use meets the new requirements",
+     "Inform clients if software changes affect their filing process",
+     "Monitor for further updates or version changes"
+    ],
+    "legislationRefs": [],
+    "relevance": "medium",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-11-30T16:57:27.353Z"
+   }
+  },
+  {
+   "id": "38bffb893b5bf022",
+   "title": "Self Assessment technical specifications (2026) for individual returns",
+   "url": "https://www.gov.uk/government/publications/self-assessment-technical-specifications-2026-for-individual-returns",
+   "path": "/government/publications/self-assessment-technical-specifications-2026-for-individual-returns",
+   "date": "2026-11-30T09:05:18Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "Use this technical documentation for individual returns if you're a software developer working with the Self Assessment online service.",
+   "categories": [
+    "personal"
+   ],
+   "hasBody": true,
+   "changeNote": "Updated document 'Exclusion cases version 2.0' has been added.",
+   "firstPublished": "2025-12-30T15:30:00+00:00",
+   "ai": {
+    "summary": "Software developers working with the Self Assessment online service must use this technical documentation for individual returns.",
+    "whoAffected": "Software developers using the Self Assessment online service",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Confirm you are a software developer using the Self Assessment online service",
+     "Obtain the Self Assessment technical documentation for individual returns",
+     "Use the documentation when developing or maintaining software for individual tax returns"
+    ],
+    "legislationRefs": [],
+    "relevance": "low",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-11-30T16:57:30.018Z"
+   }
+  },
+  {
+   "id": "5deb14574606c02d",
+   "title": "Insolvency (VAT Notice 700/56)",
+   "url": "https://www.gov.uk/guidance/insolvency-and-vat-notice-70056",
+   "path": "/guidance/insolvency-and-vat-notice-70056",
+   "date": "2026-11-30T08:51:23Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Find out how to account for VAT and who to contact if you're an insolvency practitioner and you're appointed over insolvent VAT-registered businesses.",
+   "categories": [
+    "vat"
+   ],
+   "hasBody": true,
+   "changeNote": "Information in sections 16 'Partnerships' and 19 'Retention of insolvent trader’s records' have been removed and replaced with a link to the relevant sections of the Insolvency practitioners handbook.",
+   "firstPublished": "2014-04-01T00:00:00+01:00"
+  },
+  {
+   "id": "c870ec5e0f7216c5",
+   "title": "Cysylltu â CThEF yn ddiogel yn Gymraeg drwy ddefnyddio’r ffurflen ymholiadau cyffredinol",
+   "url": "https://www.gov.uk/guidance/cysylltu-a-cthef-yn-ddiogel-yn-gymraeg-drwy-ddefnyddior-ffurflen-ymholiadau-cyffredinol",
+   "path": "/guidance/cysylltu-a-cthef-yn-ddiogel-yn-gymraeg-drwy-ddefnyddior-ffurflen-ymholiadau-cyffredinol",
+   "date": "2026-11-30T08:50:26Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Defnyddiwch y ffurflen ymholiadau cyffredinol hon i ofyn i CThEF am gael ragor o wybodaeth am drethi, Budd-dal Plant, Gofal Plant sy’n Rhydd o Dreth, Yswiriant Gwladol neu wasanaethau ar-lein CThEF eraill.",
+   "categories": [
+    "general"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-11-30T08:50:26+00:00"
+  },
+  {
+   "id": "f3ca5fceed9ef95a",
+   "title": "Find out how HMRC use Promoter Action Notices (PANs)",
+   "url": "https://www.gov.uk/government/publications/find-out-how-hmrc-use-promoter-action-notices-pans",
+   "path": "/government/publications/find-out-how-hmrc-use-promoter-action-notices-pans",
+   "date": "2026-11-30T07:55:45Z",
+   "type": "policy_paper",
+   "source": "HMRC (GOV.UK)",
+   "description": "Find out about HMRC guidance on sections 166 to 176 of the Finance Act 2026, which introduces Promoter Action Notices (PANs).",
+   "categories": [
+    "compliance",
+    "budget"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-11-30T07:55:45+00:00",
+   "ai": {
+    "summary": "Guidance explains the Finance Act 2026’s Chapter 2 Part 6 introducing Promoter Action Notices, what a PAN means for a business receiving one, and how HMRC may act when it suspects the business supplies a certified promoter.",
+    "whoAffected": "Any business that receives a Promoter Action Notice, i.e., firms suspected of providing goods or services to a person HMRC has certified as a ‘certified promoter’",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Review any PAN your client receives to understand its implications",
+     "Check whether the client supplies goods or services to a certified promoter",
+     "Gather and organise supporting documentation to respond to HMRC inquiries",
+     "Advise the client on compliance steps and potential risks"
+    ],
+    "legislationRefs": [
+     "Chapter 2 of Part 6 of the Finance Act 2026"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-11-30T16:57:36.236Z"
+   }
+  },
   {
    "id": "38eebdd21e61e8bf",
    "title": "IFRS 18 Exposure Draft",
@@ -2558,37 +2880,6 @@
    }
   },
   {
-   "id": "a0741aeafcaa9804",
-   "title": "Pay your Economic Crime Levy",
-   "url": "https://www.gov.uk/guidance/pay-your-economic-crime-levy",
-   "path": "/guidance/pay-your-economic-crime-levy",
-   "date": "2026-11-13T13:03:05Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "How to pay the Economic Crime Levy, and how long it takes for your payment to reach HMRC.",
-   "categories": [
-    "compliance"
-   ],
-   "hasBody": true,
-   "changeNote": "‘Account details to use if your account is overseas’ has been updated to include pay HMRC in pounds sterling (GBP) and what happens if you pay in any other currency.",
-   "firstPublished": "2023-08-31T00:00:00+01:00",
-   "ai": {
-    "summary": "Businesses must submit an Economic Crime Levy return, then pay the levy by 30 September each year (earlier if the deadline falls on a weekend/holiday). Payment amounts depend on UK revenue bands, with small entities exempt. Payments can be made online, by Direct Debit, card or bank transfer.",
-    "whoAffected": "All UK‑registered entities that carry out regulated activities and have UK revenue over £10.2 million (band A and above); small entities are exempt but still must file a return.",
-    "effectiveDate": "2026‑11‑13",
-    "actions": [
-     "Confirm the client has filed the Economic Crime Levy return and has the 14‑character return number",
-     "Calculate the correct levy band and amount, adjusting pro‑rata for non‑12‑month periods",
-     "Arrange a payment method that clears before 30 September (e.g., online bank approval, Direct Debit, CHAPS/Faster Payments) and verify the reference number",
-     "Check for over‑payment and advise on refund procedures if needed"
-    ],
-    "legislationRefs": [],
-    "relevance": "medium",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-13T13:08:35.908Z"
-   }
-  },
-  {
    "id": "568baeee4e3ec164",
    "title": "Pay Stamp Duty on shares",
    "url": "https://www.gov.uk/guidance/pay-stamp-duty",
@@ -2679,37 +2970,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-11-13T19:38:28.096Z"
-   }
-  },
-  {
-   "id": "48f740ae9a0c7801",
-   "title": "Pay Pillar 2 top-up taxes (Domestic Top-up Tax and Multinational Top-up Tax)",
-   "url": "https://www.gov.uk/guidance/pay-pillar-2-top-up-taxes-domestic-top-up-tax-and-multinational-top-up-tax",
-   "path": "/guidance/pay-pillar-2-top-up-taxes-domestic-top-up-tax-and-multinational-top-up-tax",
-   "date": "2026-11-13T13:01:16Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "How to pay Pillar 2 top-up taxes, and how long it takes for your payment to reach HMRC.",
-   "categories": [
-    "corptax"
-   ],
-   "hasBody": true,
-   "changeNote": "‘Account details to use if your account is overseas’ has been updated to include pay HMRC in pounds sterling (GBP) and what happens if you pay in any other currency.",
-   "firstPublished": "2024-11-20T00:00:00+00:00",
-   "ai": {
-    "summary": "The guide details when and how to pay Pillar 2 Domestic and Multinational Top‑up Taxes, including deadlines, required Pillar 2 ID, UK and overseas bank details, and payment methods (online, CHAPS/Faster Payments, Bacs, cheque).",
-    "whoAffected": "Businesses that are part of a group required to report Pillar 2 top‑up taxes, including SMEs and owner‑managed companies",
-    "effectiveDate": "30 June 2026",
-    "actions": [
-     "Confirm the client has their 15‑character Pillar 2 ID (starts with X)",
-     "Identify the correct payment deadline (30 June 2026 or 15/18 months after the accounting period end)",
-     "Select a payment method and use the appropriate UK or overseas account details, paying in GBP",
-     "Ensure the payment reaches HMRC before the deadline and retain proof of payment"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-13T13:08:46.255Z"
    }
   },
   {
@@ -3439,37 +3699,6 @@
    }
   },
   {
-   "id": "1de21e458fad8b30",
-   "title": "UK hosts global summit to combat financial crime",
-   "url": "https://www.gov.uk/government/news/uk-hosts-global-summit-to-combat-financial-crime",
-   "path": "/government/news/uk-hosts-global-summit-to-combat-financial-crime",
-   "date": "2026-11-12T10:00:03Z",
-   "type": "press_release",
-   "source": "HMRC (GOV.UK)",
-   "description": "Government, law enforcement and industry leaders from around the world met in London this week to strengthen the global response to financial crime. ",
-   "categories": [
-    "selfemployed"
-   ],
-   "hasBody": true,
-   "changeNote": "First published.",
-   "firstPublished": "2026-11-12T10:00:03+00:00",
-   "ai": {
-    "summary": "HMRC hosted the GFIP Summit 2026 with global tax and law‑enforcement partners to boost cooperation against tax crime, money laundering and fintech‑enabled financial crime, focusing on operational coordination, cross‑border information sharing and public‑private partnerships.",
-    "whoAffected": "Government bodies, law enforcement, financial institutions, fintech companies and financial intelligence units",
-    "effectiveDate": "Not stated in source",
-    "actions": [
-     "Review clients' cross‑border transaction monitoring and AML controls",
-     "Encourage clients to engage in public‑private information‑sharing initiatives",
-     "Stay updated on emerging threats such as identity crime and fintech‑enabled financial crime",
-     "Advise clients on robust compliance procedures to mitigate financial‑crime risks"
-    ],
-    "legislationRefs": [],
-    "relevance": "medium",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-12T13:47:11.177Z"
-   }
-  },
-  {
    "id": "6e70451e9b30d3c4",
    "title": "File an overseas entity update statement",
    "url": "https://www.gov.uk/guidance/file-an-overseas-entity-update-statement",
@@ -3500,6 +3729,37 @@
     "relevance": "medium",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-11-12T19:52:49.408Z"
+   }
+  },
+  {
+   "id": "1de21e458fad8b30",
+   "title": "UK hosts global summit to combat financial crime",
+   "url": "https://www.gov.uk/government/news/uk-hosts-global-summit-to-combat-financial-crime",
+   "path": "/government/news/uk-hosts-global-summit-to-combat-financial-crime",
+   "date": "2026-11-12T10:00:03Z",
+   "type": "press_release",
+   "source": "HMRC (GOV.UK)",
+   "description": "Government, law enforcement and industry leaders from around the world met in London this week to strengthen the global response to financial crime. ",
+   "categories": [
+    "selfemployed"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-11-12T10:00:03+00:00",
+   "ai": {
+    "summary": "HMRC hosted the GFIP Summit 2026 with global tax and law‑enforcement partners to boost cooperation against tax crime, money laundering and fintech‑enabled financial crime, focusing on operational coordination, cross‑border information sharing and public‑private partnerships.",
+    "whoAffected": "Government bodies, law enforcement, financial institutions, fintech companies and financial intelligence units",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Review clients' cross‑border transaction monitoring and AML controls",
+     "Encourage clients to engage in public‑private information‑sharing initiatives",
+     "Stay updated on emerging threats such as identity crime and fintech‑enabled financial crime",
+     "Advise clients on robust compliance procedures to mitigate financial‑crime risks"
+    ],
+    "legislationRefs": [],
+    "relevance": "medium",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-11-12T13:47:11.177Z"
    }
   },
   {
@@ -5108,41 +5368,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-11-04T13:00:49.193Z"
-   }
-  },
-  {
-   "id": "5deb14574606c02d",
-   "title": "Insolvency (VAT Notice 700/56)",
-   "url": "https://www.gov.uk/guidance/insolvency-and-vat-notice-70056",
-   "path": "/guidance/insolvency-and-vat-notice-70056",
-   "date": "2026-11-04T07:57:34Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "Find out how to account for VAT and who to contact if you're an insolvency practitioner and you're appointed over insolvent VAT-registered businesses.",
-   "categories": [
-    "vat"
-   ],
-   "hasBody": true,
-   "changeNote": "The information in section 24 'PAYE' has been removed and replaced with a link to section 24 of the insolvency practitioner's handbook.",
-   "firstPublished": "2014-04-01T00:00:00+01:00",
-   "ai": {
-    "summary": "The notice directs insolvency practitioners on VAT handling for insolvent businesses, covering notifications, claims, returns, registration cancellation, dividend payments, Crown set‑off, and partnership rules, with detailed procedures in the Insolvency practitioner’s handbook.",
-    "whoAffected": "Insolvency practitioners, insolvent VAT‑registered businesses, partners in insolvent partnerships, and HMRC officials handling VAT claims and dividends",
-    "effectiveDate": "2026-11-04",
-    "actions": [
-     "Refer clients to the Insolvency practitioner’s handbook sections for specific VAT obligations (notifications, claims, returns, cancellations).",
-     "Use the correct 13‑character payment reference and bank details when paying HMRC dividends, checking processing times and limits.",
-     "Advise partnership clients: solvent partners file returns; insolvent partners’ claims are lodged with the estate, and separate claims are made for each partner’s relevant date.",
-     "Inform clients about Crown set‑off rules and that credits below £250 are unlikely to be pursued, and consider the impact on any pre‑insolvency VAT credits."
-    ],
-    "legislationRefs": [
-     "VAT Notice 700",
-     "VAT Notice 70056",
-     "Law of Property Act"
-    ],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-04T19:44:15.759Z"
    }
   },
   {
@@ -7229,37 +7454,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-10-31T10:56:49.178Z"
-   }
-  },
-  {
-   "id": "b722f1e28855587e",
-   "title": "Digital reporting for Lifetime ISAs",
-   "url": "https://www.gov.uk/guidance/digital-reporting-for-lifetime-isas",
-   "path": "/guidance/digital-reporting-for-lifetime-isas",
-   "date": "2026-10-28T17:57:48Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "Find out the software requirements for reporting Lifetime ISA payments, transfers and withdrawals to HMRC.",
-   "categories": [
-    "personal"
-   ],
-   "hasBody": true,
-   "changeNote": "Added there is a 20% withdrawal charge if investors take money out of their Lifetime ISA for a first time residential property purchase and the property value is above £450,000.",
-   "firstPublished": "2019-07-01T12:18:00+01:00",
-   "ai": {
-    "summary": "LISA managers must digitally report all LISA activity via HMRC’s API, using authorised endpoints and OAuth tokens, including annual returns, bonuses, withdrawals and property purchases. Unmatched investor data causes failures; a 20% withdrawal charge applies for property buys over £450,000.",
-    "whoAffected": "LISA managers (including practice clients) and Lifetime ISA investors",
-    "effectiveDate": "Not stated in source",
-    "actions": [
-     "Integrate your practice software with HMRC’s LISA API and obtain OAuth 2.0 tokens",
-     "Test the integration in HMRC’s test environment before live use",
-     "Confirm investor personal details match HMRC records before creating investor records",
-     "Submit required annual returns and report any withdrawal charges, especially for property purchases above £450,000"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-10-31T10:56:52.701Z"
    }
   },
   {
