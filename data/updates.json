@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-01T01:54:53.959Z",
+ "generatedAt": "2026-12-01T23:54:34.066Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -72,8 +72,338 @@
    "label": "Other"
   }
  ],
- "count": 660,
+ "count": 667,
  "items": [
+  {
+   "id": "c4e2c45a14bb2e42",
+   "title": "The Social Security Contributions (Payment for Cancelled, Moved or Curtailed Shift) Regulations 2026",
+   "url": "https://www.legislation.gov.uk/id/uksi/2026/1251",
+   "date": "2026-12-01T17:04:51.528Z",
+   "type": "legislation",
+   "source": "legislation.gov.uk",
+   "description": "Regulation 1 provides for the citation and commencement.",
+   "categories": [
+    "legislation"
+   ]
+  },
+  {
+   "id": "5da061efcc483f07",
+   "title": "PAYE  expenses and benefits submissions: generic specifications",
+   "url": "https://www.gov.uk/government/publications/paye-expenses-and-benefits-submissions-generic-specifications",
+   "path": "/government/publications/paye-expenses-and-benefits-submissions-generic-specifications",
+   "date": "2026-12-01T16:48:43Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "Specifications for software developers for PAYE expenses and benefits (EXB) submissions.",
+   "categories": [
+    "paye"
+   ],
+   "hasBody": true,
+   "changeNote": "The title has been updated to reflect Expenses and Benefits (EXB) submissions. The PDFs have been replaced with ODT files and renamed ‘EXB how to use the test services: version 7.7a’ and ‘EXB hints and tips: version 1.81a’.",
+   "firstPublished": "2008-03-06T00:00:00+00:00",
+   "ai": {
+    "summary": "The guidance outlines criteria and process for obtaining HMRC recognition for commercial payroll software that submits PAYE expenses and benefits, including development completion, testing, market availability, and contacting the Software Development Support Team with specific details.",
+    "whoAffected": "Software developers creating commercial payroll software for PAYE expenses and benefits submissions, and firms seeking HMRC recognition of such products.",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Read HMRC’s Basic guide for XML software developers before starting API development",
+     "Ensure the payroll software is fully developed, thoroughly tested and already available on the market",
+     "Contact the Software Development Support Team via the HMRC Developer Hub, including the phrase ‘PAYE Recognition’ and your Vendor ID",
+     "Check the HMRC list of recognised payroll software once guidance is received"
+    ],
+    "legislationRefs": [],
+    "relevance": "medium",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-01T23:54:05.428Z"
+   }
+  },
+  {
+   "id": "3baef838ab05c719",
+   "title": "Enterprise Management Incentives (EMI): end of year return template and guidance notes",
+   "url": "https://www.gov.uk/government/publications/enterprise-management-incentives-end-of-year-template",
+   "path": "/government/publications/enterprise-management-incentives-end-of-year-template",
+   "date": "2026-12-01T16:31:43Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "Use the template or technical note to create your own template to tell HMRC of registered Enterprise Management Incentives (EMI) options.",
+   "categories": [
+    "cgt"
+   ],
+   "hasBody": true,
+   "changeNote": "The 'Enterprise Management Incentives: end of year template' and 'Enterprise Management Incentives: end of year template (From April 2027)' attachments have been updated to show that the number of shares and securities must be entered to 2 decimal places in pounds sterling.",
+   "firstPublished": "2015-03-03T00:00:00+00:00",
+   "ai": {
+    "summary": "Use HMRC’s EMI end‑of‑year template or a self‑made one per the technical note, follow guidance notes, ensure numbers are to 2 decimal places, check formatting, then submit the return to avoid delays.",
+    "whoAffected": "Employers with Enterprise Management Incentives schemes, including SMEs, owner‑managed businesses and self‑employed founders who need to file an EMI end‑of‑year return",
+    "effectiveDate": "April 2027",
+    "actions": [
+     "Obtain HMRC’s EMI end‑of‑year template or create a template using the technical note",
+     "Use the guidance notes to complete each section of the template",
+     "Check all share and security figures are entered to 2 decimal places and verify file formatting",
+     "Submit the completed return to HMRC"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-01T23:54:08.581Z"
+   }
+  },
+  {
+   "id": "f1933b64d3423d24",
+   "title": "Make a subject access request to HMRC",
+   "url": "https://www.gov.uk/guidance/hmrc-subject-access-request",
+   "path": "/guidance/hmrc-subject-access-request",
+   "date": "2026-12-01T15:29:55Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "How to make a subject access request (SAR) to get information that HMRC holds about you.",
+   "categories": [
+    "general"
+   ],
+   "hasBody": true,
+   "changeNote": ".",
+   "firstPublished": "2016-01-14T00:00:00+00:00",
+   "ai": {
+    "summary": "You can request HMRC to copy personal data they hold via a subject access request (SAR). First check existing sources (personal tax account, app, Income Record Viewer). If needed, provide detailed info, proof of identity and a signed request, then submit online or by post. HMRC replies within one month, longer if complex.",
+    "whoAffected": "Individuals, agents and solicitors needing personal tax information for themselves or clients",
+    "effectiveDate": "2026-12-01",
+    "actions": [
+     "Check the personal tax account, HMRC app or Income Record Viewer for the needed data",
+     "Collect required details (name, NI number, DOB, addresses, years, reason) and proof of identity",
+     "Submit the SAR online via the Data Protection form or send a signed letter with consent form if authorising another",
+     "Inform the client that HMRC will reply within one month, up to three months for complex or multiple requests"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-01T23:54:11.525Z"
+   }
+  },
+  {
+   "id": "08d33e60897d5065",
+   "title": "Automatic Exchange of Information Privacy Notice",
+   "url": "https://www.gov.uk/government/publications/automatic-exchange-of-information-privacy-notice",
+   "path": "/government/publications/automatic-exchange-of-information-privacy-notice",
+   "date": "2026-12-01T15:20:49Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "Find out about HMRC's collects and uses the personal data it receives from UK financial institutions and overseas tax authorities.",
+   "categories": [
+    "general"
+   ],
+   "hasBody": true,
+   "changeNote": "This notice has been updated to reflect processing of information under different Automatic Exchange of Information regimes.",
+   "firstPublished": "2019-09-10T09:42:00+01:00",
+   "ai": {
+    "summary": "HMRC's privacy notice outlines that it collects and uses personal data received from third‑party data holders and overseas tax authorities under Automatic Exchange of Information agreements.",
+    "whoAffected": "Not stated in source",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Review client data handling procedures for compliance with HMRC data collection practices",
+     "Update client privacy notices to reflect possible overseas data sharing",
+     "Advise clients on the types of personal data HMRC may receive under AEOI agreements",
+     "Monitor any further guidance from HMRC regarding data use"
+    ],
+    "legislationRefs": [],
+    "relevance": "medium",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-01T23:54:14.477Z"
+   }
+  },
+  {
+   "id": "48b0abac0730d36e",
+   "title": "Start or end an exception to mandatory payrolling of benefits",
+   "url": "https://www.gov.uk/guidance/start-or-end-an-exception-to-mandatory-payrolling-of-benefits",
+   "path": "/guidance/start-or-end-an-exception-to-mandatory-payrolling-of-benefits",
+   "date": "2026-12-01T14:41:10Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Use this form to ask HMRC to start or end an exception for globally mobile employees from mandatory payrolling of benefits in kind.",
+   "categories": [
+    "paye"
+   ],
+   "hasBody": true,
+   "changeNote": "Guidance has been corrected to say that to be eligible for an exception, globally mobile employees need to be likely to receive benefits or expenses in at least 2 tax periods in a tax year.",
+   "firstPublished": "2026-11-05T10:00:00+00:00",
+   "ai": {
+    "summary": "From 6 April 2027 employers must payroll company cars, vans and medical insurance. An exception can be applied for eligible globally‑mobile staff who will receive benefits in at least two tax periods, allowing reporting on P11D/P11D(b) instead. The exception lasts until an end date is given or the employee ceases to qualify.",
+    "whoAffected": "Employers with globally‑mobile employees who receive benefits or expenses in kind, including SMEs and owner‑managed businesses with such staff",
+    "effectiveDate": "6 April 2027",
+    "actions": [
+     "Identify globally‑mobile employees and confirm they will receive benefits in at least two tax periods in a tax year",
+     "Complete and submit HMRC’s online exception form with required employer and employee details before the intended start date",
+     "Stop payroll reporting of the employee’s benefits from the exception start date and report them on P11D and P11D(b) at year‑end",
+     "Maintain records of the form submission, reference numbers and monitor employee circumstances to submit an end‑exception form when eligibility changes"
+    ],
+    "legislationRefs": [
+     "P11D",
+     "P11D(b)",
+     "PAYE",
+     "EP Appendix"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-01T23:54:17.688Z"
+   }
+  },
+  {
+   "id": "2a1411689586c1b6",
+   "title": "Insolvency practitioner bulletin 3 (2026): changes to how post deregistration VAT is claimed and repaid",
+   "url": "https://www.gov.uk/government/publications/insolvency-practitioner-bulletin-3-2026-changes-to-how-post-deregistration-vat-is-claimed-and-repaid",
+   "path": "/government/publications/insolvency-practitioner-bulletin-3-2026-changes-to-how-post-deregistration-vat-is-claimed-and-repaid",
+   "date": "2026-12-01T12:58:07Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "This bulletin explains how to use the online form to submit VAT426, VAT427 and VAT833 claims and tells you about the withdrawal of the Dropbox facility.",
+   "categories": [
+    "vat"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-01T12:58:07+00:00",
+   "ai": {
+    "summary": "The bulletin details using the online form for VAT426, VAT427 and VAT833 claims, outlines the benefits of online submission, and notes the upcoming withdrawal of the Dropbox facility.",
+    "whoAffected": "Not stated in source",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Use the online form to submit VAT426, VAT427 and VAT833 claims",
+     "Review the benefits of submitting claims online and apply them where possible",
+     "Plan for the discontinuation of the Dropbox facility by transitioning to online submissions",
+     "Update client guidance to reflect the new online claim process"
+    ],
+    "legislationRefs": [],
+    "relevance": "medium",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-01T23:54:20.521Z"
+   }
+  },
+  {
+   "id": "bf0d994628cf6a18",
+   "title": "How to report Automatic Exchange of Information",
+   "url": "https://www.gov.uk/guidance/how-to-report-automatic-exchange-of-information",
+   "path": "/guidance/how-to-report-automatic-exchange-of-information",
+   "date": "2026-12-01T12:11:27Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Find out how to report information to HMRC using the Automatic Exchange of Information (AEOI) if you are a financial institution.",
+   "categories": [
+    "compliance"
+   ],
+   "hasBody": true,
+   "changeNote": "Added information about the CRS and FATCA XML schemas and business rules that will apply when the new reporting service becomes available.",
+   "firstPublished": "2019-04-16T00:00:00+01:00"
+  },
+  {
+   "id": "2a94ba48b2790595",
+   "title": "Notice IPT1: Insurance Premium Tax",
+   "url": "https://www.gov.uk/government/publications/notice-ipt-1-insurance-premium-tax",
+   "path": "/government/publications/notice-ipt-1-insurance-premium-tax",
+   "date": "2026-12-01T11:47:41Z",
+   "type": "notice",
+   "source": "HMRC (GOV.UK)",
+   "description": "This notice gives guidance on Insurance Premium Tax (IPT), what it is, who it applies to and how to pay it.\r\n\r\n",
+   "categories": [
+    "general"
+   ],
+   "hasBody": true,
+   "changeNote": "Section 10.7 'When I should notify liability to be deregistered' has been updated to provide information about what to do 'When registration for Insurance Premium Tax is no longer required'.\r\n ",
+   "firstPublished": "2014-10-24T00:00:00+01:00",
+   "ai": {
+    "summary": "Notice IPT1 replaces the 2019 guidance and applies to insurance premium tax supplies made after the UK left the EU.",
+    "whoAffected": "Businesses that supply insurance and are liable for IPT on transactions occurring after the UK’s departure from the EU.",
+    "effectiveDate": "Supplies made on or after the UK’s departure from the EU (date not stated in source)",
+    "actions": [
+     "Identify whether any client insurance supplies occur after the UK’s EU departure",
+     "Review the new Notice IPT1 for any changes to IPT obligations",
+     "Check Section 10.7 for the updated deregistration notification process",
+     "Update client compliance procedures to reflect the new notice"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-01T23:54:24.475Z"
+   }
+  },
+  {
+   "id": "f24f5d49bdb1e49e",
+   "title": "Rates and thresholds for employers 2026 to 2027",
+   "url": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027",
+   "path": "/guidance/rates-and-thresholds-for-employers-2026-to-2027",
+   "date": "2026-12-01T10:32:59Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Use these rates and thresholds when you operate your payroll or provide expenses and benefits to your employees.",
+   "categories": [
+    "paye"
+   ],
+   "hasBody": true,
+   "changeNote": "The advisory fuel rates for company cars and the public charger rate for electric cars have been updated. Added Welsh translation.",
+   "firstPublished": "2026-01-30T10:09:00+00:00"
+  },
+  {
+   "id": "42a7b7c8a93bda93",
+   "title": "Use software to help complete your Self Assessment tax return",
+   "url": "https://www.gov.uk/guidance/use-software-to-help-complete-your-self-assessment-tax-return",
+   "path": "/guidance/use-software-to-help-complete-your-self-assessment-tax-return",
+   "date": "2026-12-01T10:26:56Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Use Self Assessment software to help populate your Self Assessment tax return.",
+   "categories": [
+    "personal"
+   ],
+   "hasBody": true,
+   "changeNote": "Information has been added for people who need to use Making Tax Digital for Income Tax.",
+   "firstPublished": "2019-05-01T11:33:00+01:00",
+   "ai": {
+    "summary": "Clients who must use Making Tax Digital for Income Tax must choose compatible Self Assessment software, grant HMRC data access, and can have PAYE, pension, NI and other details auto‑filled; issues are handled via the software supplier or HMRC helpdesks.",
+    "whoAffected": "Taxpayers required to use Making Tax Digital for Income Tax, including self‑employed individuals and those with employment, pension or NI details.",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Confirm the client has an HMRC online account registered for Self Assessment",
+     "Check that their chosen software is compatible with Making Tax Digital for Income Tax and includes the data‑import feature",
+     "Guide the client to grant authority in the software for HMRC data access (noting the 18‑month authority period)",
+     "If problems arise, advise contacting the software supplier, HMRC Online Services Helpdesk, or the Income Tax Helpline for incorrect data"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-01T23:54:29.214Z"
+   }
+  },
+  {
+   "id": "1ace804503660064",
+   "title": "Check if a business is registered for money laundering supervision",
+   "url": "https://www.gov.uk/guidance/money-laundering-regulations-supervised-business-register",
+   "path": "/guidance/money-laundering-regulations-supervised-business-register",
+   "date": "2026-12-01T10:15:39Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Find out if a business has registered with HMRC under the money laundering regulations and report them if they have not.",
+   "categories": [
+    "general"
+   ],
+   "hasBody": true,
+   "changeNote": "The Supervised Business Register has been updated.",
+   "firstPublished": "2014-05-23T00:00:00+01:00"
+  },
+  {
+   "id": "280594d00bb3e5d7",
+   "title": "Check the recognised overseas pension schemes notification list",
+   "url": "https://www.gov.uk/guidance/check-the-recognised-overseas-pension-schemes-notification-list",
+   "path": "/guidance/check-the-recognised-overseas-pension-schemes-notification-list",
+   "date": "2026-12-01T09:29:47Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Find schemes that have told HMRC they meet the conditions to be a recognised overseas pension scheme (ROPS).",
+   "categories": [
+    "personal",
+    "pensions"
+   ],
+   "hasBody": true,
+   "changeNote": "The recognised overseas pension schemes notification list has been updated with 26 schemes added, 6 schemes removed one scheme amended.",
+   "firstPublished": "2018-06-15T00:00:00+01:00"
+  },
   {
    "id": "6484bb49aca11bc9",
    "title": "Declare goods that you're moving to or from Northern Ireland using the Trader Support Service (TSS)",
@@ -1327,39 +1657,6 @@
    }
   },
   {
-   "id": "1ace804503660064",
-   "title": "Check if a business is registered for money laundering supervision",
-   "url": "https://www.gov.uk/guidance/money-laundering-regulations-supervised-business-register",
-   "path": "/guidance/money-laundering-regulations-supervised-business-register",
-   "date": "2026-11-23T10:55:07Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "Find out if a business has registered with HMRC under the money laundering regulations and report them if they have not.",
-   "categories": [
-    "general"
-   ],
-   "hasBody": true,
-   "changeNote": "The Supervised Business Register has been updated.",
-   "firstPublished": "2014-05-23T00:00:00+01:00",
-   "ai": {
-    "summary": "The guide explains how to verify if a business is on HMRC’s Supervised Business Register, what details are shown, and what to do if a required business is not listed, including contacting the business and reporting to HMRC.",
-    "whoAffected": "SMEs, owner‑managed businesses and self‑employed individuals who need to confirm a counterpart’s AML supervision status",
-    "effectiveDate": "2026-11-23",
-    "actions": [
-     "Search the Supervised Business Register for the business name or registration number",
-     "If not found, contact the business directly to confirm its registration status",
-     "Advise the business to register for supervision if it should be covered by the money‑laundering regulations",
-     "Report an unregistered business to HMRC as tax fraud or avoidance"
-    ],
-    "legislationRefs": [
-     "money laundering regulations"
-    ],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-23T16:00:19.039Z"
-   }
-  },
-  {
    "id": "1a0d963cbc4a4e1c",
    "title": "PAYE expenses and benefits (EXB) submissions: schema 2026 to 2027",
    "url": "https://www.gov.uk/government/publications/paye-internet-submissions-expenses-and-benefits-schema-2026-to-2027",
@@ -1450,46 +1747,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-11-23T16:00:29.621Z"
-   }
-  },
-  {
-   "id": "bf0d994628cf6a18",
-   "title": "How to report Automatic Exchange of Information",
-   "url": "https://www.gov.uk/guidance/how-to-report-automatic-exchange-of-information",
-   "path": "/guidance/how-to-report-automatic-exchange-of-information",
-   "date": "2026-11-20T16:03:45Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "Find out how to report information to HMRC using the Automatic Exchange of Information (AEOI) if you are a financial institution.",
-   "categories": [
-    "compliance"
-   ],
-   "hasBody": true,
-   "changeNote": "Added information about changes to the Automatic Exchange of Information service, including when the service will close.",
-   "firstPublished": "2019-04-16T00:00:00+01:00",
-   "ai": {
-    "summary": "Financial institutions must file AEOI returns by 31 May each year and use the online system, which closes on 15 December 2026. A new service launches from January 2027, requiring separate CRS and FATCA XML schemas for all submissions, including past years. Late filings may incur penalties.",
-    "whoAffected": "Financial institutions that report under the Automatic Exchange of Information (AEOI) to HMRC",
-    "effectiveDate": "15 December 2026 (service closure) and 1 January 2027 (new reporting schemas)",
-    "actions": [
-     "Submit any outstanding AEOI reports, corrections or amendments before 15 Dec 2026",
-     "Confirm clients are aware they do not need to re‑register for the new service launching Jan 2027",
-     "Prepare to use the amended CRS XML schema and the IRS FATCA schema for all submissions from 1 Jan 2027",
-     "Update reporting procedures to handle CRS and FATCA separately and ensure only Latin‑1 characters are used in submissions"
-    ],
-    "legislationRefs": [
-     "United States Foreign Account Tax Compliance Act (FATCA)",
-     "Common Reporting Standard (CRS)",
-     "section III A of the CRS",
-     "section IEIM402565 of the International Exchange of Information Manual",
-     "section IEIM404020 of the International Exchange of Information Manual",
-     "section IEIM404040 of the International Exchange of Information Manual",
-     "section IEIM401200 of the International Exchange of Information Manual",
-     "section IEIM402040 of the International Exchange of Information Manual"
-    ],
-    "relevance": "low",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-20T20:08:58.796Z"
    }
   },
   {
@@ -2812,38 +3069,6 @@
     "relevance": "medium",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-11-16T13:41:04.357Z"
-   }
-  },
-  {
-   "id": "280594d00bb3e5d7",
-   "title": "Check the recognised overseas pension schemes notification list",
-   "url": "https://www.gov.uk/guidance/check-the-recognised-overseas-pension-schemes-notification-list",
-   "path": "/guidance/check-the-recognised-overseas-pension-schemes-notification-list",
-   "date": "2026-11-16T09:00:02Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "Find schemes that have told HMRC they meet the conditions to be a recognised overseas pension scheme (ROPS).",
-   "categories": [
-    "personal",
-    "pensions"
-   ],
-   "hasBody": true,
-   "changeNote": "The recognised overseas pension schemes notification list has been updated with 23 schemes added and 9 schemes removed.",
-   "firstPublished": "2018-06-15T00:00:00+01:00",
-   "ai": {
-    "summary": "HMRC publishes a list of schemes that claim to meet recognised overseas pension scheme (ROPS) criteria twice a month. The list is not a guarantee of tax‑free status and HMRC may charge tax, interest or penalties for transfers to non‑ROPS schemes.",
-    "whoAffected": "UK individuals and businesses with pension savings who are considering transferring them to overseas pension schemes, including self‑employed, SMEs and owner‑managed companies.",
-    "effectiveDate": "1st and 15th of each month (or next working day if weekend/public holiday)",
-    "actions": [
-     "Check the latest ROPS notification list before advising any overseas pension transfer.",
-     "Explain to clients that inclusion on the list does not guarantee freedom from UK tax and they must assess their own tax liability.",
-     "Warn that HMRC can pursue tax, interest and penalties for transfers to schemes that do not meet ROPS requirements.",
-     "Recommend clients obtain advice from a regulated financial adviser before proceeding."
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-16T13:41:07.860Z"
    }
   },
   {
@@ -5174,37 +5399,6 @@
    }
   },
   {
-   "id": "48b0abac0730d36e",
-   "title": "Start or end an exception to mandatory payrolling of benefits",
-   "url": "https://www.gov.uk/guidance/start-or-end-an-exception-to-mandatory-payrolling-of-benefits",
-   "path": "/guidance/start-or-end-an-exception-to-mandatory-payrolling-of-benefits",
-   "date": "2026-11-05T10:00:53Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "Use this form to ask HMRC to start or end an exception for globally mobile employees from mandatory payrolling of benefits in kind.",
-   "categories": [
-    "paye"
-   ],
-   "hasBody": true,
-   "changeNote": "First published.",
-   "firstPublished": "2026-11-05T10:00:53+00:00",
-   "ai": {
-    "summary": "From 6 April 2027 employers must payroll company cars, vans and medical insurance. You can apply to HMRC for an exception for eligible globally‑mobile staff, allowing P11D reporting instead. The exception starts on the date you give, ends only on 5 April, and must be recorded.",
-    "whoAffected": "Employers of SMEs, owner‑managed businesses and the self‑employed who provide company cars, vans or medical insurance to globally‑mobile employees",
-    "effectiveDate": "6 April 2027",
-    "actions": [
-     "Identify globally‑mobile employees who meet the eligibility criteria",
-     "Decide whether to apply for an exception and gather required employee and employer details",
-     "Submit the online exception form before the start date and keep a copy of the submission details",
-     "If approved, stop payrolling the benefits from the start date and report them on P11D at year‑end"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-05T13:13:42.907Z"
-   }
-  },
-  {
    "id": "3436364e7ca2ac33",
    "title": "Find out about the loan charge settlement scheme",
    "url": "https://www.gov.uk/guidance/find-out-about-the-loan-charge-settlement-scheme",
@@ -5756,37 +5950,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-11-02T13:31:52.359Z"
-   }
-  },
-  {
-   "id": "3baef838ab05c719",
-   "title": "Enterprise Management Incentives (EMI): end of year return template and guidance notes",
-   "url": "https://www.gov.uk/government/publications/enterprise-management-incentives-end-of-year-template",
-   "path": "/government/publications/enterprise-management-incentives-end-of-year-template",
-   "date": "2026-11-02T10:34:32Z",
-   "type": "guidance",
-   "source": "HMRC (GOV.UK)",
-   "description": "Use the template or technical note to create your own template to tell HMRC of registered Enterprise Management Incentives (EMI) options.",
-   "categories": [
-    "cgt"
-   ],
-   "hasBody": true,
-   "changeNote": "Added the new end of year template, guidance notes and technical notes for April 2027. ",
-   "firstPublished": "2015-03-03T00:00:00+00:00",
-   "ai": {
-    "summary": "Use HMRC’s template or a self‑made one (per the technical note) to complete the EMI end‑of‑year return, follow guidance notes for each section, check formatting to avoid delays, then submit the return.",
-    "whoAffected": "Employers who run Enterprise Management Incentive (EMI) schemes and need to file an end‑of‑year return",
-    "effectiveDate": "Not stated in source",
-    "actions": [
-     "Choose HMRC’s template or create your own using the technical note",
-     "Follow the guidance notes to complete each section of the template",
-     "Check your files for formatting errors before submission",
-     "Submit the completed EMI end‑of‑year return"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-02T13:31:55.161Z"
    }
   },
   {
@@ -10046,7 +10209,7 @@
    "date": "2026-10-28T13:40:00Z",
    "type": "closed_consultation",
    "source": "HM Treasury (GOV.UK)",
-   "description": " This consultation seeks views on the implementation of a new tax relief for founders and significant early investors in high-growth, innovative UK companies.",
+   "description": "This consultation seeks views on the implementation of a new tax relief for founders and significant early investors in high-growth, innovative UK companies.",
    "categories": [
     "budget"
    ],
@@ -14900,43 +15063,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-10-01T18:26:17.374Z"
-   }
-  },
-  {
-   "id": "f24f5d49bdb1e49e",
-   "title": "Rates and thresholds for employers 2026 to 2027",
-   "url": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027",
-   "path": "/guidance/rates-and-thresholds-for-employers-2026-to-2027",
-   "date": "2026-08-31T23:15:03Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "Use these rates and thresholds when you operate your payroll or provide expenses and benefits to your employees.",
-   "categories": [
-    "paye"
-   ],
-   "hasBody": true,
-   "changeNote": "The advisory fuel rates for company cars have been updated.",
-   "firstPublished": "2026-01-30T10:09:00+00:00",
-   "ai": {
-    "summary": "From 6 April 2026 the personal allowance, PAYE tax bands, NI thresholds and rates, emergency tax codes, Class 1A/B rates and minimum wage rates change. Employers must apply the new figures when running payroll, calculating NI, benefits, termination awards and statutory pay.",
-    "whoAffected": "All UK employers, including SMEs, owner‑managed businesses and self‑employed employers with staff, as well as directors",
-    "effectiveDate": "6 April 2026 to 5 April 2027 (specific rates from 1 April 2026 for minimum wage and from 5 April 2026 for SMP)",
-    "actions": [
-     "Update payroll software with the new personal allowance, tax bands and NI thresholds/rates",
-     "Apply the updated emergency tax codes (1257L W1, M1, X) and Class 1A/B NI rates of 15%",
-     "Check that employee pay meets the new National Minimum Wage rates and adjust if needed",
-     "Use HMRC calculators to compute statutory maternity, paternity, adoption, parental bereavement and neonatal care payments at the new rates"
-    ],
-    "legislationRefs": [
-     "PAYE tax and Class 1 National Insurance contributions",
-     "Emergency tax codes",
-     "Class 1A National Insurance",
-     "Class 1B National Insurance",
-     "National Minimum Wage"
-    ],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-10-06T18:20:29.472Z"
    }
   },
   {
