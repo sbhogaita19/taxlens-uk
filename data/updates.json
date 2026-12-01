@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-11-30T16:57:37.737Z",
+ "generatedAt": "2026-12-01T01:54:53.959Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -74,6 +74,37 @@
  ],
  "count": 660,
  "items": [
+  {
+   "id": "6484bb49aca11bc9",
+   "title": "Declare goods that you're moving to or from Northern Ireland using the Trader Support Service (TSS)",
+   "url": "https://www.gov.uk/guidance/declare-goods-that-youre-moving-to-or-from-northern-ireland-using-the-trader-support-service-tss",
+   "path": "/guidance/declare-goods-that-youre-moving-to-or-from-northern-ireland-using-the-trader-support-service-tss",
+   "date": "2026-11-30T17:00:31Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Sign in to make and manage movements of goods to or from Northern Ireland and get support with your declarations and payments.",
+   "categories": [
+    "general"
+   ],
+   "hasBody": true,
+   "changeNote": "The outgoing Trader Support Service has now closed. Information has been updated to allow all movements to be completed using the new Trader Support Service.",
+   "firstPublished": "2026-10-14T14:51:00+01:00",
+   "ai": {
+    "summary": "The free Trader Support Service lets businesses and hauliers make and manage customs, safety and security declarations for movements between Great Britain and Northern Ireland, offering guidance, a digital assistant, and payment facilities.",
+    "whoAffected": "Businesses moving goods between Great Britain and Northern Ireland, including hauliers and anyone making declarations themselves or on behalf of others",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Register for the Trader Support Service if not already signed up",
+     "Ask the account administrator to invite staff or clients as additional users via email",
+     "Use the online system to draft and submit customs, safety and security declarations",
+     "Check balances, make any duty payments and update company details through the service"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-01T01:54:39.580Z"
+   }
+  },
   {
    "id": "b722f1e28855587e",
    "title": "Digital reporting for Lifetime ISAs",
@@ -250,7 +281,22 @@
    ],
    "hasBody": true,
    "changeNote": "First published.",
-   "firstPublished": "2026-11-30T10:37:34+00:00"
+   "firstPublished": "2026-11-30T10:37:34+00:00",
+   "ai": {
+    "summary": "Clients who faced technical problems with the online childcare service and missed Tax-Free Childcare top‑up or free childcare for working parents can claim compensation, providing proof of payment, NI numbers, and evidence of the issue.",
+    "whoAffected": "Individuals and families using Tax-Free Childcare or free childcare for working parents who experienced technical issues with the online childcare account, including those receiving Universal Credit.",
+    "effectiveDate": "2026-11-30",
+    "actions": [
+     "Gather bank statements, receipts, screenshots of error messages, NI numbers, child and provider details from the client",
+     "Confirm the client was prevented from applying or reconfirming due to technical issues and paid for childcare that should have been free",
+     "Submit the claim online on the client’s behalf or prepare a written claim to HMRC if online access is not possible",
+     "If the client receives Universal Credit, advise them to report the compensation as a change of circumstances to DWP"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-01T01:54:43.070Z"
+   }
   },
   {
    "id": "3952fcb6683b1362",
@@ -266,7 +312,22 @@
    ],
    "hasBody": true,
    "changeNote": "The 'Safeguard duty' section has been updated to advise that where Safeguard duty is payable, it is charged in addition to anti-dumping and countervailing duties.",
-   "firstPublished": "2023-03-31T12:36:00+01:00"
+   "firstPublished": "2023-03-31T12:36:00+01:00",
+   "ai": {
+    "summary": "Anti-dumping, countervailing and safeguard duties are extra import charges applied to goods from specified countries. They may be provisional, require security, and can be repaid if rates are wrong. Safeguard duty is now charged in addition to other duties.",
+    "whoAffected": "SMEs, owner‑managed businesses and self‑employed importers whose goods may be subject to anti‑dumping, countervailing or safeguard duties",
+    "effectiveDate": "2026-11-30",
+    "actions": [
+     "Check product codes against trade remedies notices and the online Trade Tariff to confirm any anti‑dumping, countervailing or safeguard duties apply",
+     "If provisional duties are imposed, ensure the client provides the required security (cash deposit, bond or bank guarantee)",
+     "If the duty rate appears incorrect, advise the client to submit a repayment claim to the Trade Remedies Authority using the appropriate process or form C285",
+     "Review any inward or outward processing authorisations and warehouse arrangements to determine if duties can be suspended or when they become payable"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-01T01:54:46.482Z"
+   }
   },
   {
    "id": "02705d98ac1b4eb0",
@@ -344,7 +405,26 @@
    ],
    "hasBody": true,
    "changeNote": "Information in sections 16 'Partnerships' and 19 'Retention of insolvent trader’s records' have been removed and replaced with a link to the relevant sections of the Insolvency practitioners handbook.",
-   "firstPublished": "2014-04-01T00:00:00+01:00"
+   "firstPublished": "2014-04-01T00:00:00+01:00",
+   "ai": {
+    "summary": "The notice directs insolvency practitioners to use the Insolvency practitioner’s handbook for all VAT matters in insolvency, including notifications, claims, returns, registration cancellation, dividend payments, Crown set‑off and record retention, and outlines responsibilities for VAT group registrations.",
+    "whoAffected": "Insolvency practitioners and owners of VAT‑registered businesses that are insolvent, including SMEs, owner‑managed firms and the self‑employed.",
+    "effectiveDate": "2026-11-30",
+    "actions": [
+     "Refer clients to the Insolvency practitioner’s handbook for detailed VAT insolvency guidance",
+     "Ensure dividend payments use the correct 13‑character reference and the appropriate UK or overseas bank details",
+     "Check whether the client’s business qualifies for a VAT group and advise the representative member on joint liability",
+     "Inform clients about Crown set‑off rules and the need to retain insolvent trader records as per the handbook"
+    ],
+    "legislationRefs": [
+     "VAT Notice 700",
+     "VAT Notice 70056",
+     "Insolvency practitioner’s handbook"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-01T01:54:49.456Z"
+   }
   },
   {
    "id": "c870ec5e0f7216c5",
@@ -360,7 +440,22 @@
    ],
    "hasBody": true,
    "changeNote": "First published.",
-   "firstPublished": "2026-11-30T08:50:26+00:00"
+   "firstPublished": "2026-11-30T08:50:26+00:00",
+   "ai": {
+    "summary": "Use the secure general enquiries form to get Welsh HMRC help on taxes, Child Benefit, Tax‑free Childcare, National Insurance and online services; provide details, log in, and expect a reply within 3 working days.",
+    "whoAffected": "Anyone needing Welsh‑language assistance with HMRC services, including SMEs, owner‑managed businesses and the self‑employed.",
+    "effectiveDate": "2026-11-30",
+    "actions": [
+     "Advise clients to submit queries via the Welsh general enquiries form for any HMRC service question",
+     "Ensure they gather name, email, UTR or other reference numbers and any relevant documents before starting",
+     "Instruct them to log in or create a HMRC account before sending the form",
+     "Tell them the team will contact them within three working days"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-01T01:54:52.458Z"
+   }
   },
   {
    "id": "f3ca5fceed9ef95a",
@@ -9949,7 +10044,7 @@
    "url": "https://www.gov.uk/government/consultations/founders-relief-technical-consultation",
    "path": "/government/consultations/founders-relief-technical-consultation",
    "date": "2026-10-28T13:40:00Z",
-   "type": "open_consultation",
+   "type": "closed_consultation",
    "source": "HM Treasury (GOV.UK)",
    "description": " This consultation seeks views on the implementation of a new tax relief for founders and significant early investors in high-growth, innovative UK companies.",
    "categories": [
@@ -11492,37 +11587,6 @@
     "relevance": "medium",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-10-14T17:08:07.934Z"
-   }
-  },
-  {
-   "id": "6484bb49aca11bc9",
-   "title": "Declare goods that you're moving to or from Northern Ireland using the Trader Support Service (TSS)",
-   "url": "https://www.gov.uk/guidance/declare-goods-that-youre-moving-to-or-from-northern-ireland-using-the-trader-support-service-tss",
-   "path": "/guidance/declare-goods-that-youre-moving-to-or-from-northern-ireland-using-the-trader-support-service-tss",
-   "date": "2026-10-14T13:51:02Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "Sign in to make and manage movements of goods to or from Northern Ireland and get support with your declarations and payments.",
-   "categories": [
-    "general"
-   ],
-   "hasBody": true,
-   "changeNote": "First published.",
-   "firstPublished": "2026-10-14T14:51:02+01:00",
-   "ai": {
-    "summary": "The free Trader Support Service (TSS) lets businesses and hauliers make customs, safety and security declarations for movements between Great Britain and Northern Ireland, access guidance, check balances, make payments and manage account users. Registration is required, and existing users need an invitation to add new users.",
-    "whoAffected": "SMEs, owner‑managed businesses and self‑employed hauliers that move goods between Great Britain and Northern Ireland, or make customs declarations on their own or for others",
-    "effectiveDate": "Not stated in source",
-    "actions": [
-     "Advise clients to register for the Trader Support Service before moving goods",
-     "Ensure clients have their sign‑in details and, if needed, request an invitation from the account administrator",
-     "Help clients use TSS to draft and submit customs, safety and security declarations",
-     "Assist clients in checking balances, making duty payments and managing user permissions"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-10-14T17:08:10.730Z"
    }
   },
   {
