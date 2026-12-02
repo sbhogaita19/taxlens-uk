@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-01T23:54:34.066Z",
+ "generatedAt": "2026-12-02T10:47:34.270Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -291,7 +291,31 @@
    ],
    "hasBody": true,
    "changeNote": "Added information about the CRS and FATCA XML schemas and business rules that will apply when the new reporting service becomes available.",
-   "firstPublished": "2019-04-16T00:00:00+01:00"
+   "firstPublished": "2019-04-16T00:00:00+01:00",
+   "ai": {
+    "summary": "Financial institutions must file AEOI returns by 31 May for the year ending 31 December, using HMRC’s online portal. The current CRS/FATCA service closes 15 Dec 2026; outstanding reports must be submitted before then. A new service launches from Jan 2027, with phased availability and no registration needed for existing users.",
+    "whoAffected": "Financial institutions that report under Automatic Exchange of Information, including those subject to CRS and FATCA requirements, such as banks, asset managers, and other reporting entities.",
+    "effectiveDate": "15 December 2026 (closure of existing service) and January 2027 (launch of new service)",
+    "actions": [
+     "Check that each client is registered for AEOI and advise registration if missing",
+     "Submit any outstanding XML or online returns, corrections or amendments before 15 Dec 2026",
+     "Review client elections (cash‑value insurance, dormant accounts, thresholds, US‑person procedures) and ensure correct answers in the portal",
+     "Prepare for the new reporting service from Jan 2027 – update software, plan XML filings for accounts in six or more jurisdictions"
+    ],
+    "legislationRefs": [
+     "United States Foreign Account Tax Compliance Act (FATCA)",
+     "Common Reporting Standard (CRS)",
+     "section III A of the CRS",
+     "section IEIM402565 of the International Exchange of Information Manual",
+     "section IEIM404020 of the International Exchange of Information Manual",
+     "section IEIM404040 of the International Exchange of Information Manual",
+     "section IEIM401200 of the International Exchange of Information Manual",
+     "section IEIM402040 of the International Exchange of Information Manual"
+    ],
+    "relevance": "medium",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-02T10:47:23.965Z"
+   }
   },
   {
    "id": "2a94ba48b2790595",
@@ -338,7 +362,29 @@
    ],
    "hasBody": true,
    "changeNote": "The advisory fuel rates for company cars and the public charger rate for electric cars have been updated. Added Welsh translation.",
-   "firstPublished": "2026-01-30T10:09:00+00:00"
+   "firstPublished": "2026-01-30T10:09:00+00:00",
+   "ai": {
+    "summary": "From 6 April 2026 the personal allowance, tax bands, NI thresholds, rates and minimum wage levels change. Employers must update payroll, apply 15% Class 1A/B NI on benefits, and use new SMP and NI rates for employees.",
+    "whoAffected": "Employers, including SMEs, owner‑managed businesses and any self‑employed persons with employees",
+    "effectiveDate": "6 April 2026",
+    "actions": [
+     "Update payroll software with the new personal allowance (£12,570) and tax bands for England, Wales and Scotland",
+     "Apply the revised Class 1 National Insurance thresholds and employee/employer rates, including category‑specific rates",
+     "Calculate Class 1A, 1A termination awards and 1B contributions at 15% for benefits, termination awards and PSA payments",
+     "Check that staff are paid at the new National Minimum Wage rates and that Statutory Maternity Pay is applied from 5 April 2026"
+    ],
+    "legislationRefs": [
+     "PAYE",
+     "Class 1 National Insurance",
+     "Class 1A National Insurance",
+     "Class 1B National Insurance",
+     "National Minimum Wage",
+     "Statutory Maternity Pay"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-02T10:47:27.973Z"
+   }
   },
   {
    "id": "42a7b7c8a93bda93",
@@ -385,7 +431,22 @@
    ],
    "hasBody": true,
    "changeNote": "The Supervised Business Register has been updated.",
-   "firstPublished": "2014-05-23T00:00:00+01:00"
+   "firstPublished": "2014-05-23T00:00:00+01:00",
+   "ai": {
+    "summary": "The HMRC Supervised Business Register lists businesses registered for money‑laundering supervision. Practices should check the register for clients or partners, note possible delays, contact businesses not listed, and report unregistered entities to HMRC.",
+    "whoAffected": "SMEs, owner‑managed businesses and self‑employed individuals who need to verify whether a counterparties or service providers are registered for money‑laundering supervision",
+    "effectiveDate": "2026-12-01",
+    "actions": [
+     "Search the HMRC Supervised Business Register for the business name or registration number",
+     "If the business is not found, contact the business directly to confirm its registration status",
+     "If the business should be registered but is not, advise the client to report it to HMRC",
+     "Record the check and any communications for client files"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-02T10:47:31.231Z"
+   }
   },
   {
    "id": "280594d00bb3e5d7",
@@ -1133,6 +1194,37 @@
    }
   },
   {
+   "id": "4dda7b789b6e4416",
+   "title": "Research exploring customer views on the shift to digital post",
+   "url": "https://www.gov.uk/government/publications/research-exploring-customer-views-on-the-shift-to-digital-post",
+   "path": "/government/publications/research-exploring-customer-views-on-the-shift-to-digital-post",
+   "date": "2026-11-26T09:30:08Z",
+   "type": "research",
+   "source": "HMRC (GOV.UK)",
+   "description": "Qualitative research exploring how customers experience and respond to digital HMRC communications, including what builds trust and engagement.",
+   "categories": [
+    "iht"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-11-26T09:30:08+00:00",
+   "ai": {
+    "summary": "Research explored how customers, including sole traders and small business owners, experience HMRC digital communications, what drives engagement, and how trust is built.",
+    "whoAffected": "Individuals in employment, sole traders and small business owners",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Monitor HMRC updates on digital correspondence design",
+     "Advise clients on building trust in digital communications",
+     "Identify and address client concerns about digital messages",
+     "Incorporate research insights into client communication strategies"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-11-26T15:19:38.522Z"
+   }
+  },
+  {
    "id": "b6ccaf759caea815",
    "title": "Research exploring customer views on revenue correction notices",
    "url": "https://www.gov.uk/government/publications/research-exploring-customer-views-on-revenue-correction-notices",
@@ -1162,37 +1254,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-11-26T15:19:33.409Z"
-   }
-  },
-  {
-   "id": "4dda7b789b6e4416",
-   "title": "Research exploring customer views on the shift to digital post",
-   "url": "https://www.gov.uk/government/publications/research-exploring-customer-views-on-the-shift-to-digital-post",
-   "path": "/government/publications/research-exploring-customer-views-on-the-shift-to-digital-post",
-   "date": "2026-11-26T09:30:08Z",
-   "type": "research",
-   "source": "HMRC (GOV.UK)",
-   "description": "Qualitative research exploring how customers experience and respond to digital HMRC communications, including what builds trust and engagement.",
-   "categories": [
-    "iht"
-   ],
-   "hasBody": true,
-   "changeNote": "First published.",
-   "firstPublished": "2026-11-26T09:30:08+00:00",
-   "ai": {
-    "summary": "Research explored how customers, including sole traders and small business owners, experience HMRC digital communications, what drives engagement, and how trust is built.",
-    "whoAffected": "Individuals in employment, sole traders and small business owners",
-    "effectiveDate": "Not stated in source",
-    "actions": [
-     "Monitor HMRC updates on digital correspondence design",
-     "Advise clients on building trust in digital communications",
-     "Identify and address client concerns about digital messages",
-     "Incorporate research insights into client communication strategies"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-26T15:19:38.522Z"
    }
   },
   {
