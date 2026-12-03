@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-02T10:47:34.270Z",
+ "generatedAt": "2026-12-03T05:03:05.022Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -72,8 +72,166 @@
    "label": "Other"
   }
  ],
- "count": 667,
+ "count": 671,
  "items": [
+  {
+   "id": "06d50ccf2af940f5",
+   "title": "Update on customer requests to remove information",
+   "url": "https://www.gov.uk/government/news/update-on-customer-requests-to-remove-information",
+   "path": "/government/news/update-on-customer-requests-to-remove-information",
+   "date": "2026-12-02T17:14:06Z",
+   "type": "news_story",
+   "source": "Companies House (GOV.UK)",
+   "description": "We are contacting a small number of customers where some personal information was not fully removed after they had asked us to remove it. We are sorry that this happened.",
+   "categories": [
+    "reporting"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-02T17:14:06+00:00",
+   "ai": {
+    "summary": "Companies House found some personal data not fully removed after removal requests and has taken steps to delete the data, inform the ICO, investigate, and add safeguards.",
+    "whoAffected": "Individuals whose personal information remained accessible after Companies House had agreed to remove it – a very small proportion of customers.",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Review client requests to remove personal data from public registers to confirm complete removal",
+     "Advise clients to keep contact details up‑to‑date with Companies House",
+     "Monitor for letters or emails from Companies House about data removal issues and respond promptly",
+     "Inform clients of the ICO’s role and support options if they are contacted"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-03T05:02:47.768Z"
+   }
+  },
+  {
+   "id": "b18712e2502cb754",
+   "title": "Insolvency practitioner bulletin 4 (2026): tell HMRC about tax due in a personal or individual insolvency",
+   "url": "https://www.gov.uk/government/publications/insolvency-practitioner-bulletin-4-2026-tell-hmrc-about-tax-due-in-a-personal-or-individual-insolvency",
+   "path": "/government/publications/insolvency-practitioner-bulletin-4-2026-tell-hmrc-about-tax-due-in-a-personal-or-individual-insolvency",
+   "date": "2026-12-02T15:26:51Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "This bulletin tells you about the new online form for reporting income, gains and tax due in bankruptcies, sequestrations and Protected Trust Deeds (PTDs).",
+   "categories": [
+    "iht"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-02T15:26:51+00:00",
+   "ai": {
+    "summary": "The bulletin outlines the new online form for reporting income, gains and tax due in personal insolvencies such as bankruptcies, sequestrations and Protected Trust Deeds, including who should use it, what can be reported and where to find guidance.",
+    "whoAffected": "Insolvency practitioners handling personal insolvencies (bankruptcies, sequestrations, PTDs) and the individuals/clients they represent",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Identify any client cases involving bankruptcy, sequestration or a Protected Trust Deed",
+     "Complete the new online form to report the client’s income, gains and tax due",
+     "Consult the provided guidance on how to submit the form correctly",
+     "Record the submission and retain evidence for client files"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-03T05:02:50.366Z"
+   }
+  },
+  {
+   "id": "ab99764903736bbd",
+   "title": "Tell HMRC about tax due in a personal or individual insolvency",
+   "url": "https://www.gov.uk/guidance/tell-hmrc-about-tax-due-in-a-personal-or-individual-insolvency",
+   "path": "/guidance/tell-hmrc-about-tax-due-in-a-personal-or-individual-insolvency",
+   "date": "2026-12-02T15:20:29Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Send details of income, asset sales and tax due for a bankruptcy, sequestration or Protected Trust Deed (PTD).",
+   "categories": [
+    "iht"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-02T15:20:29+00:00",
+   "ai": {
+    "summary": "Insolvency practitioners, official receivers and Scottish accountants must report any income or asset sales liable for tax in an individual insolvency by completing HMRC’s online form and emailing it, ensuring submission by 31 January after the tax year to avoid penalties.",
+    "whoAffected": "Insolvency practitioners, official receivers (England, Wales and Northern Ireland) and Accountants in Bankruptcy (Scotland) handling individual insolvencies (bankruptcy, sequestration or Protected Trust Deed) and the insolvent estate",
+    "effectiveDate": "31 January after the end of the tax year in which the income or asset sale was received",
+    "actions": [
+     "Gather all required personal, income, asset and tax details before starting the online form",
+     "Complete the online form in one session and email it to the HMRC address provided",
+     "Submit the form by 31 January following the relevant tax year to avoid a late‑filing penalty",
+     "Wait for HMRC’s confirmation email and, within six weeks, the letter with payment details and reference"
+    ],
+    "legislationRefs": [
+     "Self Assessment tax returns",
+     "Capital Gains Tax"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-03T05:02:54.010Z"
+   }
+  },
+  {
+   "id": "83ee3112cd75a8e6",
+   "title": "Pay handling fees for distance sales to Northern Ireland ‘at risk’ of entering the EU",
+   "url": "https://www.gov.uk/guidance/pay-handling-fees-for-distance-sales-to-northern-ireland-at-risk-of-entering-the-eu",
+   "path": "/guidance/pay-handling-fees-for-distance-sales-to-northern-ireland-at-risk-of-entering-the-eu",
+   "date": "2026-12-02T14:40:16Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "How to pay handling fees for distance sales moving into Northern Ireland that are ‘at risk’ of entering the EU, and how long it takes for your payment to reach HMRC.",
+   "categories": [
+    "general"
+   ],
+   "hasBody": true,
+   "changeNote": "Added Welsh translation.",
+   "firstPublished": "2026-11-01T06:00:00+00:00",
+   "ai": {
+    "summary": "To pay handling fees for distance sales to Northern Ireland at risk of entering the EU, submit the return by the 13th of the following month, then pay the exact amount by the 16th using the 14‑character reference from HMRC. Payments can be made by CHAPS/Faster Payments, Bacs, or cheque.",
+    "whoAffected": "Businesses that need to pay handling fees for distance sales to Northern Ireland that are at risk of entering the EU",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Submit the completed return form to HMRC by the 13th of the calendar month after each reporting period",
+     "Use the 14‑character reference number from HMRC’s email when making the payment",
+     "Pay the exact amount by the 16th of the calendar month, using CHAPS/Faster Payments for same‑day receipt or Bacs (allow 3 working days)",
+     "If paying by cheque, ensure it reaches HMRC before the deadline, make it payable to ‘HM Revenue and Customs only’ and write the reference on the back"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-03T05:02:57.532Z"
+   }
+  },
+  {
+   "id": "5870eaf2d406d5cd",
+   "title": "Appendix 22: Declaration Category Data Sets Landing Page and Introductory Text",
+   "url": "https://www.gov.uk/government/publications/appendix-22-declaration-category-data-sets-landing-page-and-introductory-text--2",
+   "path": "/government/publications/appendix-22-declaration-category-data-sets-landing-page-and-introductory-text--2",
+   "date": "2026-12-02T14:27:16Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "This appendix provides a detailed breakdown of the specific data elements needed for each declaration category.",
+   "categories": [
+    "general"
+   ],
+   "hasBody": true,
+   "changeNote": "Links providing direct access to Reading Note information have been added to all data sets.",
+   "firstPublished": "2019-08-23T00:00:00+01:00",
+   "ai": {
+    "summary": "The appendix lists five declaration category data set parts (B1, B2, B4, C1 C&F, C1 B&E) and notes that B3 is not currently used and will be added later.",
+    "whoAffected": "Not stated in source",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Verify which declaration categories your clients use and match them to the listed data set parts",
+     "Inform clients that B3 data set is not required at present",
+     "Monitor future updates for inclusion of the B3 data set",
+     "Ensure any export declaration work references the correct appendix sections"
+    ],
+    "legislationRefs": [],
+    "relevance": "medium",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-03T05:03:00.405Z"
+   }
+  },
   {
    "id": "c4e2c45a14bb2e42",
    "title": "The Social Security Contributions (Payment for Cancelled, Moved or Curtailed Shift) Regulations 2026",
@@ -463,7 +621,22 @@
    ],
    "hasBody": true,
    "changeNote": "The recognised overseas pension schemes notification list has been updated with 26 schemes added, 6 schemes removed one scheme amended.",
-   "firstPublished": "2018-06-15T00:00:00+01:00"
+   "firstPublished": "2018-06-15T00:00:00+01:00",
+   "ai": {
+    "summary": "HMRC publishes a list of schemes claiming recognised overseas pension scheme (ROPS) status twice monthly. The list may change at short notice and does not guarantee tax‑free transfers. Advisors must confirm tax liability, monitor updates, and advise clients accordingly.",
+    "whoAffected": "SMEs, owner‑managed businesses and self‑employed individuals considering transferring UK pension savings abroad",
+    "effectiveDate": "1st and 15th of each month (or next working day if weekend/public holiday)",
+    "actions": [
+     "Check the latest ROPS list before recommending any overseas pension transfer",
+     "Confirm with the client whether a transfer would attract UK tax using the list and current rules",
+     "Advise clients to seek professional financial advice and consider the age‑55 rule for pension access",
+     "Monitor the HMRC list for short‑notice changes and update client records accordingly"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-03T05:03:03.522Z"
+   }
   },
   {
    "id": "6484bb49aca11bc9",
@@ -2972,37 +3145,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-11-17T14:26:32.286Z"
-   }
-  },
-  {
-   "id": "83ee3112cd75a8e6",
-   "title": "Pay handling fees for distance sales to Northern Ireland ‘at risk’ of entering the EU",
-   "url": "https://www.gov.uk/guidance/pay-handling-fees-for-distance-sales-to-northern-ireland-at-risk-of-entering-the-eu",
-   "path": "/guidance/pay-handling-fees-for-distance-sales-to-northern-ireland-at-risk-of-entering-the-eu",
-   "date": "2026-11-16T14:56:37Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "How to pay handling fees for distance sales moving into Northern Ireland that are ‘at risk’ of entering the EU, and how long it takes for your payment to reach HMRC. ",
-   "categories": [
-    "general"
-   ],
-   "hasBody": true,
-   "changeNote": "Information about paying HMRC in pounds sterling (GBP) when paying from an overseas account has been updated.",
-   "firstPublished": "2026-11-01T06:00:00+00:00",
-   "ai": {
-    "summary": "To pay handling fees for distance sales to Northern Ireland at risk of entering the EU, submit the return by the 13th of the following month, then pay the exact amount by the 16th using the 14‑character reference (X…), via bank transfer (CHAPS/Faster Payments or BACS) or cheque, in GBP.",
-    "whoAffected": "Businesses making distance sales to Northern Ireland that are ‘at risk’ of entering the EU and need to pay handling fees",
-    "effectiveDate": "Not stated in source",
-    "actions": [
-     "Submit the completed return form to HMRC by the 13th of the calendar month after each reporting period",
-     "Use the 14‑character reference number (starting with X) from HMRC’s email when making the payment",
-     "Pay the exact amount by the 16th of the calendar month using a bank transfer (CHAPS/Faster Payments for same/next day or BACS allowing 3 days) or a cheque, ensuring payment is in GBP",
-     "If paying from overseas, use the provided IBAN and BIC details and verify your bank’s processing times"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-16T21:58:21.286Z"
    }
   },
   {
