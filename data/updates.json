@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T05:03:05.022Z",
+ "generatedAt": "2026-12-03T15:02:26.603Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -72,8 +72,265 @@
    "label": "Other"
   }
  ],
- "count": 671,
+ "count": 677,
  "items": [
+  {
+   "id": "12ae22a952175157",
+   "title": "Companies House data products",
+   "url": "https://www.gov.uk/guidance/companies-house-data-products",
+   "path": "/guidance/companies-house-data-products",
+   "date": "2026-12-03T14:49:33Z",
+   "type": "detailed_guide",
+   "source": "Companies House (GOV.UK)",
+   "description": "How to access public data from the Companies House register using our data products.",
+   "categories": [
+    "reporting"
+   ],
+   "hasBody": true,
+   "changeNote": "Company data product and accounts data product updated.",
+   "firstPublished": "2019-06-18T00:00:00+01:00",
+   "ai": {
+    "summary": "Companies House offers free daily CSV snapshots of live company details, free XBRL accounts files, a JSON PSC list, and a free URI service, plus a paid XML gateway for automated searches. These data products let accountants access up‑to‑date company information for client due diligence and reporting.",
+    "whoAffected": "SMEs, owner‑managed businesses and the self‑employed who need company information for compliance, credit checks, or reporting",
+    "effectiveDate": "2026-12-03",
+    "actions": [
+     "Register for the free company data product and download the daily CSV snapshots",
+     "Download the free accounts data product to obtain XBRL files of electronically filed accounts",
+     "Use the PSC data product JSON file for beneficial‑owner checks on clients",
+     "If automated searches are needed, test and subscribe to the XML gateway, ensuring data‑protection compliance"
+    ],
+    "legislationRefs": [
+     "Companies Act 2006"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-03T15:02:03.048Z"
+   }
+  },
+  {
+   "id": "2f7a149f6a6b5419",
+   "title": "Fulfilment House Due Diligence Scheme registered businesses list",
+   "url": "https://www.gov.uk/government/publications/fulfilment-house-due-diligence-scheme-registered-businesses-list",
+   "path": "/government/publications/fulfilment-house-due-diligence-scheme-registered-businesses-list",
+   "date": "2026-12-03T12:30:29Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "Check if the business that stores your goods in the UK is registered with the Fulfilment House Due Diligence Scheme if you’re a trader based outside of the UK.",
+   "categories": [
+    "vat",
+    "compliance"
+   ],
+   "hasBody": true,
+   "changeNote": "The list has been updated with 14 additions and 3 removals.",
+   "firstPublished": "2019-04-17T00:00:00+01:00",
+   "ai": {
+    "summary": "Use the list to confirm if a UK‑based fulfilment house storing your overseas client’s goods is registered under the Fulfilment House Due Diligence Scheme.",
+    "whoAffected": "Traders not established in the UK who store goods in the UK (including SME owners and self‑employed overseas businesses)",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Identify non‑UK clients using a UK fulfilment house",
+     "Check the HMRC list to see if the fulfilment house is registered",
+     "If the house is not listed, advise the client to address compliance",
+     "Contact VAT enquiries or email notificationofnoncompliance.fulfilmenthouse@hmrc.gov.uk with any questions"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-03T15:02:07.339Z"
+   }
+  },
+  {
+   "id": "2c03b8f834c3f462",
+   "title": "Registering for email reminders from Companies House",
+   "url": "https://www.gov.uk/guidance/register-for-email-reminders-from-companies-house",
+   "path": "/guidance/register-for-email-reminders-from-companies-house",
+   "date": "2026-12-03T12:23:41Z",
+   "type": "detailed_guide",
+   "source": "Companies House (GOV.UK)",
+   "description": "How to sign up for our email reminders service which tells you when your company’s accounts and confirmation statements are due.",
+   "categories": [
+    "reporting"
+   ],
+   "hasBody": true,
+   "changeNote": "Page reviewed - no changes made.",
+   "firstPublished": "2020-07-16T00:00:00+01:00",
+   "ai": {
+    "summary": "Companies House offers a free email reminder service that notifies up to four people when a company’s accounts and confirmation statements are due, includes direct filing links, and replaces paper notices, helping avoid late filing penalties.",
+    "whoAffected": "Companies that file accounts and confirmation statements (directors, agents, owners of SMEs and owner‑managed businesses)",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Ensure the client is registered for the Companies House online filing service before signing up for eReminders",
+     "Sign in, select ‘Activate eReminders’, add up to four email addresses and save the changes",
+     "Validate each email address by clicking the link sent by Companies House",
+     "For bulk registration, prepare a password‑protected spreadsheet with at least 15 company numbers and authentication codes, email it to BulkERems@companieshouse.gov.uk and confirm the password and single reminder email address"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-03T15:02:10.441Z"
+   }
+  },
+  {
+   "id": "448652a81e8ef191",
+   "title": "Filing limited liability partnership (LLP) accounts at Companies House",
+   "url": "https://www.gov.uk/government/publications/limited-liability-partnership-accounts-guidance",
+   "path": "/government/publications/limited-liability-partnership-accounts-guidance",
+   "date": "2026-12-03T12:22:28Z",
+   "type": "guidance",
+   "source": "Companies House (GOV.UK)",
+   "description": "How to prepare and file annual accounts with Companies House for your UK limited liability partnership (LLP).",
+   "categories": [
+    "selfemployed",
+    "reporting"
+   ],
+   "hasBody": true,
+   "changeNote": "Added text to explain LLPs cannot file accounts using our web services. They must use software or file accounts on paper.",
+   "firstPublished": "2017-11-07T00:00:00+00:00",
+   "ai": {
+    "summary": "All UK LLPs, even dormant ones, must file annual accounts with Companies House. They cannot use web services and must file via approved software or paper.",
+    "whoAffected": "UK limited liability partnerships (LLPs)",
+    "effectiveDate": "2026-12-03",
+    "actions": [
+     "Identify LLP clients and check filing deadlines",
+     "Prepare annual accounts even if the LLP is dormant",
+     "Submit accounts using approved software or by post (paper)",
+     "Confirm receipt with Companies House and keep records"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-03T15:02:12.932Z"
+   }
+  },
+  {
+   "id": "77b16f7f6b40d705",
+   "title": "Filing your Company Tax Return online",
+   "url": "https://www.gov.uk/government/publications/corporation-tax-commercial-software-suppliers",
+   "path": "/government/publications/corporation-tax-commercial-software-suppliers",
+   "date": "2026-12-03T11:47:56Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "Find recognised commercial software suppliers and software you can use to file your Company Tax Return and any supplementary pages online.",
+   "categories": [
+    "corptax"
+   ],
+   "hasBody": true,
+   "changeNote": "The list of commercial software suppliers for Corporation Tax has been updated with 2 additions to 'Produce and Submit CT600' and 'iXBRL integrated Software Application providers' sections and 1 removal.",
+   "firstPublished": "2011-11-21T00:00:00+00:00",
+   "ai": {
+    "summary": "Companies must file their Corporation Tax return online using recognised commercial software; paper returns are only allowed with a reasonable excuse or in Welsh, and the software can also produce iXBRL accounts and file annual accounts together.",
+    "whoAffected": "Companies that need to submit a Corporation Tax return, including SMEs and owner‑managed businesses",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Check HMRC's list of recognised commercial software suppliers",
+     "Confirm the client has a reasonable excuse if a paper return is required",
+     "Use the chosen software to file the CT600 and generate iXBRL accounts together where possible",
+     "If the software does not file accounts, advise the client on separate Companies House filing"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-03T15:02:15.998Z"
+   }
+  },
+  {
+   "id": "920d7b02d4db05cd",
+   "title": "HMRC email updates, videos and webinars about creative industries reliefs and expenditure credits",
+   "url": "https://www.gov.uk/guidance/hmrc-email-updates-videos-and-webinars-about-creative-industries-reliefs-and-expenditure-credits",
+   "path": "/guidance/hmrc-email-updates-videos-and-webinars-about-creative-industries-reliefs-and-expenditure-credits",
+   "date": "2026-12-03T11:33:17Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Learn more about Corporation Tax creative industries reliefs and expenditure credits you may be able to claim.",
+   "categories": [
+    "corptax"
+   ],
+   "hasBody": true,
+   "changeNote": "The video to 'find out what creative industry tax reliefs and expenditure credits are' has been updated. The 'Theatre Tax Relief' recorded webinar link has been updated.",
+   "firstPublished": "2026-02-17T14:12:00+00:00",
+   "ai": {
+    "summary": "HMRC provides videos and webinars explaining creative industry tax reliefs and expenditure credits, how to claim, calculate and redeem them, plus a specific Theatre Tax Relief session, and offers an email subscription for updates.",
+    "whoAffected": "Companies that may qualify for creative industry tax reliefs (including Theatre Tax Relief) and their agents, as well as other businesses, employers, individuals and self‑employed persons interested in the reliefs.",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Register clients for upcoming webinars and advise joining 5 minutes early",
+     "Direct clients to watch the HMRC videos on claiming, calculating and redeeming creative industry reliefs",
+     "Assist clients in making or amending claims and calculating qualifying expenditure credits",
+     "Subscribe to the HMRC email service and relay any updates to clients"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-03T15:02:19.167Z"
+   }
+  },
+  {
+   "id": "552cc4ab464718c2",
+   "title": "Thousands to benefit from extra support through HMRC funding for voluntary and community organisations",
+   "url": "https://www.gov.uk/government/news/thousands-to-benefit-from-extra-support-through-hmrc-funding-for-voluntary-and-community-organisations",
+   "path": "/government/news/thousands-to-benefit-from-extra-support-through-hmrc-funding-for-voluntary-and-community-organisations",
+   "date": "2026-12-03T09:30:10Z",
+   "type": "press_release",
+   "source": "HMRC (GOV.UK)",
+   "description": "HMRC-funded organisations supporting customers who need extra help announced.",
+   "categories": [
+    "general"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-03T09:30:10+00:00",
+   "ai": {
+    "summary": "HMRC is funding 17 voluntary and community organisations with £11.18 million from April 2027‑2030 to help customers with complex needs, digital exclusion or low confidence understand tax obligations and make claims, working alongside HMRC’s Extra Support Team.",
+    "whoAffected": "HMRC customers who face complex needs, digital exclusion, low confidence or difficult life events – including self‑employed individuals and small business owners needing tax help",
+    "effectiveDate": "April 2027",
+    "actions": [
+     "Tell clients about the free specialist tax support offered by the funded organisations",
+     "Refer clients with complex or digital‑access issues to the nearest listed organisation",
+     "Monitor the 50 community hubs for local outreach opportunities",
+     "Stay updated on the grant programme’s outcomes and any new guidance"
+    ],
+    "legislationRefs": [
+     "Cabinet Office guidance",
+     "Voluntary and Community Sector Grant Funding Scheme"
+    ],
+    "relevance": "medium",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-03T15:02:21.884Z"
+   }
+  },
+  {
+   "id": "ab9436081b09ea37",
+   "title": "Social Security abroad: NI38",
+   "url": "https://www.gov.uk/government/publications/social-security-abroad-ni38",
+   "path": "/government/publications/social-security-abroad-ni38",
+   "date": "2026-12-03T08:59:16Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "Find out about paying National Insurance contributions to the UK and getting benefits when abroad.",
+   "categories": [
+    "nic"
+   ],
+   "hasBody": true,
+   "changeNote": "Guidance if you live or work, or have lived or worked, in Barbados, Jamaica, Jersey, Guernsey or the Isle of Man, has been added to the ‘Paying voluntary National Insurance contributions while you're abroad’ section. ",
+   "firstPublished": "2013-02-11T00:00:00+00:00",
+   "ai": {
+    "summary": "Guidance explains when people working abroad must or can voluntarily pay UK National Insurance, how it affects State Pension, bereavement benefits and healthcare, and how to apply using form CF83.",
+    "whoAffected": "Individuals employed abroad, including employees of SMEs/owner‑managed businesses and self‑employed persons who may need or wish to pay UK NI",
+    "effectiveDate": "2026-12-03",
+    "actions": [
+     "Check if the client is liable to pay UK NI while working abroad",
+     "Assess whether voluntary contributions would help qualify for State Pension, bereavement or other benefits",
+     "Recommend completing form CF83 to apply for voluntary contributions",
+     "Explain the impact on future benefit entitlement and overseas healthcare cover"
+    ],
+    "legislationRefs": [
+     "CF83"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-03T15:02:25.103Z"
+   }
+  },
   {
    "id": "06d50ccf2af940f5",
    "title": "Update on customer requests to remove information",
@@ -7155,38 +7412,6 @@
    }
   },
   {
-   "id": "2f7a149f6a6b5419",
-   "title": "Fulfilment House Due Diligence Scheme registered businesses list",
-   "url": "https://www.gov.uk/government/publications/fulfilment-house-due-diligence-scheme-registered-businesses-list",
-   "path": "/government/publications/fulfilment-house-due-diligence-scheme-registered-businesses-list",
-   "date": "2026-10-30T11:19:45Z",
-   "type": "guidance",
-   "source": "HMRC (GOV.UK)",
-   "description": "Check if the business that stores your goods in the UK is registered with the Fulfilment House Due Diligence Scheme if you’re a trader based outside of the UK.",
-   "categories": [
-    "vat",
-    "compliance"
-   ],
-   "hasBody": true,
-   "changeNote": "The list has been updated with 23 additions, 2 amendments and 7 removals.",
-   "firstPublished": "2019-04-17T00:00:00+01:00",
-   "ai": {
-    "summary": "Use the list to confirm if a UK‑based fulfilment house storing your overseas client’s goods is registered under the Fulfilment House Due Diligence Scheme.",
-    "whoAffected": "Traders not established in the UK who store goods in the UK",
-    "effectiveDate": "Not stated in source",
-    "actions": [
-     "Identify overseas clients who use UK fulfilment houses",
-     "Check the HMRC list to see if the fulfilment house is registered",
-     "If the house is not on the list, advise the client to contact VAT enquiries or email notificationofnoncompliance.fulfilmenthouse@hmrc.gov.uk",
-     "Record the verification outcome for client files"
-    ],
-    "legislationRefs": [],
-    "relevance": "medium",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-10-30T11:24:45.147Z"
-   }
-  },
-  {
    "id": "d05959faa324fae3",
    "title": "Refunds of UK VAT for non-UK businesses (VAT Notice 723A)",
    "url": "https://www.gov.uk/guidance/refunds-of-uk-vat-for-non-uk-businesses-or-eu-vat-for-uk-businesses",
@@ -12041,37 +12266,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-10-13T12:44:20.556Z"
-   }
-  },
-  {
-   "id": "77b16f7f6b40d705",
-   "title": "Filing your Company Tax Return online",
-   "url": "https://www.gov.uk/government/publications/corporation-tax-commercial-software-suppliers",
-   "path": "/government/publications/corporation-tax-commercial-software-suppliers",
-   "date": "2026-10-12T11:37:24Z",
-   "type": "guidance",
-   "source": "HMRC (GOV.UK)",
-   "description": "Find recognised commercial software suppliers and software you can use to file your Company Tax Return and any supplementary pages online.",
-   "categories": [
-    "corptax"
-   ],
-   "hasBody": true,
-   "changeNote": "The list of commercial software suppliers for Corporation Tax has been updated with one addition to the ‘Produce and Submit CT600’ and ‘iXBRL integrated Software Application providers’ sections.",
-   "firstPublished": "2011-11-21T00:00:00+00:00",
-   "ai": {
-    "summary": "Companies must file their Corporation Tax return online using HMRC‑approved commercial software; paper returns are only allowed with a reasonable excuse or in Welsh. The software can also produce iXBRL accounts and may file annual accounts together.",
-    "whoAffected": "Companies required to file a Company Tax Return, including SMEs and owner‑managed businesses",
-    "effectiveDate": "Not stated in source",
-    "actions": [
-     "Identify a recognised commercial software supplier from HMRC's list",
-     "Prepare the CT600 and iXBRL accounts using the software",
-     "Submit the return online unless you have a reasonable excuse or need to file in Welsh",
-     "If desired, file annual accounts together via the software or separately with Companies House"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-10-12T13:12:20.027Z"
    }
   },
   {
