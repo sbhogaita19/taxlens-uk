@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T15:02:26.603Z",
+ "generatedAt": "2026-12-04T05:58:27.299Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -74,6 +74,70 @@
  ],
  "count": 677,
  "items": [
+  {
+   "id": "89234ab4a254c6f0",
+   "title": "List of Authorised Corporate Service Providers (ACSPs)",
+   "url": "https://www.gov.uk/government/publications/list-of-authorised-corporate-service-providers-acsps",
+   "path": "/government/publications/list-of-authorised-corporate-service-providers-acsps",
+   "date": "2026-12-03T15:45:34Z",
+   "type": "guidance",
+   "source": "Companies House (GOV.UK)",
+   "description": "This list includes details of businesses and sole traders that have registered as an Authorised Corporate Service Provider (ACSP). This is also known as an authorised agent.",
+   "categories": [
+    "reporting",
+    "agents"
+   ],
+   "hasBody": true,
+   "changeNote": "Updated list of ACSPs.",
+   "firstPublished": "2025-10-31T00:00:00+00:00",
+   "ai": {
+    "summary": "ACSPs are agents like accountants or solicitors registered with Companies House to act for clients. They must be supervised by a UK AML supervisory body. Practices should verify agents are on the current list, not ceased or suspended, and assess their reputation, services and fees.",
+    "whoAffected": "SMEs, owner‑managed businesses and self‑employed clients who use accountants, solicitors or other agents to file or complete Companies House activities",
+    "effectiveDate": "2026-12-03",
+    "actions": [
+     "Check the ACSP is on the official list and not listed as ceased or suspended",
+     "Confirm the ACSP is supervised by a UK AML supervisory body",
+     "Research the agent’s reputation, services, fees and terms before recommending",
+     "Advise clients to follow Companies House guidance on identity verification when using an ACSP"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-04T05:58:22.766Z"
+   }
+  },
+  {
+   "id": "df10b42a381d1de2",
+   "title": "Ceased or suspended Authorised Corporate Service Providers (ACSPs)",
+   "url": "https://www.gov.uk/government/publications/ceased-or-suspended-authorised-corporate-service-providers-acsps",
+   "path": "/government/publications/ceased-or-suspended-authorised-corporate-service-providers-acsps",
+   "date": "2026-12-03T15:45:21Z",
+   "type": "guidance",
+   "source": "Companies House (GOV.UK)",
+   "description": "This list includes details of businesses and sole traders that have had their ACSP status either suspended or ceased (removed).",
+   "categories": [
+    "reporting",
+    "agents"
+   ],
+   "hasBody": true,
+   "changeNote": "Updated ceased and suspended list of ACSPs.",
+   "firstPublished": "2025-10-10T00:00:00+01:00",
+   "ai": {
+    "summary": "The UK regulator can suspend an ACSP while investigating AML supervision, Companies House filings, or identity verification, and can cease an ACSP if it withdraws or breaches legal duties. The list of ceased or suspended ACSPs is refreshed every two weeks.",
+    "whoAffected": "Authorised Corporate Service Providers (ACSPs) – businesses and sole traders – and their SME/owner‑managed clients",
+    "effectiveDate": "2026-12-03T15:45:21Z",
+    "actions": [
+     "Check the published ceased/suspended ACSP list regularly (at least every two weeks)",
+     "Advise clients to confirm their ACSP is active before relying on its services",
+     "If an ACSP is suspended or ceased, recommend an alternative compliant provider",
+     "Document any changes in ACSP status for client records"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-04T05:58:25.798Z"
+   }
+  },
   {
    "id": "12ae22a952175157",
    "title": "Companies House data products",
@@ -1436,38 +1500,6 @@
    }
   },
   {
-   "id": "89234ab4a254c6f0",
-   "title": "List of Authorised Corporate Service Providers (ACSPs)",
-   "url": "https://www.gov.uk/government/publications/list-of-authorised-corporate-service-providers-acsps",
-   "path": "/government/publications/list-of-authorised-corporate-service-providers-acsps",
-   "date": "2026-11-26T11:48:24Z",
-   "type": "guidance",
-   "source": "Companies House (GOV.UK)",
-   "description": "This list includes details of businesses and sole traders that have registered as an Authorised Corporate Service Provider (ACSP). This is also known as an authorised agent.",
-   "categories": [
-    "reporting",
-    "agents"
-   ],
-   "hasBody": true,
-   "changeNote": "Updated list of Authorised Corporate Service Providers (ACSPs).",
-   "firstPublished": "2025-10-31T00:00:00+00:00",
-   "ai": {
-    "summary": "ACSPs are accountants or solicitors registered with Companies House to act for clients and must be supervised by a UK AML supervisory body. The published list may be incomplete and is not endorsed. Check the list (and ceased/suspended list) and conduct due diligence before appointing an agent.",
-    "whoAffected": "SMEs, owner‑managed businesses and self‑employed individuals who use accountants, solicitors or other agents for Companies House filings and related services",
-    "effectiveDate": "2026-11-26",
-    "actions": [
-     "Verify the agent appears on the current ACSP list and is not on the ceased or suspended list",
-     "Confirm the agent is supervised by a UK AML supervisory body",
-     "Research the agent's reputation, experience, services, fees and terms",
-     "Follow Companies House guidance on identity verification when using the ACSP"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-26T15:19:13.981Z"
-   }
-  },
-  {
    "id": "5bb67782fdd6c03f",
    "title": "Pension schemes newsletter 187 — November 2026",
    "url": "https://www.gov.uk/government/publications/pension-schemes-newsletter-187-november-2026",
@@ -1769,38 +1801,6 @@
     "relevance": "low",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-11-26T15:19:46.991Z"
-   }
-  },
-  {
-   "id": "df10b42a381d1de2",
-   "title": "Ceased or suspended Authorised Corporate Service Providers (ACSPs)",
-   "url": "https://www.gov.uk/government/publications/ceased-or-suspended-authorised-corporate-service-providers-acsps",
-   "path": "/government/publications/ceased-or-suspended-authorised-corporate-service-providers-acsps",
-   "date": "2026-11-25T16:39:01Z",
-   "type": "guidance",
-   "source": "Companies House (GOV.UK)",
-   "description": "This list includes details of businesses and sole traders that have had their ACSP status either suspended or ceased (removed).",
-   "categories": [
-    "reporting",
-    "agents"
-   ],
-   "hasBody": true,
-   "changeNote": "Updated list of ceased and suspended ACSPs.",
-   "firstPublished": "2025-10-10T00:00:00+01:00",
-   "ai": {
-    "summary": "The list shows ACSPs whose status is suspended (under investigation or pending information) or ceased (no longer registered or non‑compliant). Updates are published every two weeks and may lag up to two weeks after a change.",
-    "whoAffected": "Authorised Corporate Service Providers (businesses and sole traders) and any SME or self‑employed client that uses their services.",
-    "effectiveDate": "2026-11-25",
-    "actions": [
-     "Check the published ceased/suspended ACSP list at least every two weeks.",
-     "Confirm an ACSP’s current status before recommending them to clients.",
-     "If an ACSP is suspended, advise clients to monitor the situation and consider alternatives.",
-     "If an ACSP is ceased, recommend clients find a new compliant provider."
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-25T21:39:02.530Z"
    }
   },
   {
