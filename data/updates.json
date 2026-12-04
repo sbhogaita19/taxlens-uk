@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T05:58:27.299Z",
+ "generatedAt": "2026-12-04T20:47:06.244Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -72,8 +72,71 @@
    "label": "Other"
   }
  ],
- "count": 677,
+ "count": 678,
  "items": [
+  {
+   "id": "5c381a34d74f34f7",
+   "title": "Chancellor ends ‘decades-long injustice’ for former miners with £1.2bn pension scheme transfer",
+   "url": "https://www.gov.uk/government/news/chancellor-ends-decades-long-injustice-for-former-miners-with-12bn-pension-scheme-transfer",
+   "path": "/government/news/chancellor-ends-decades-long-injustice-for-former-miners-with-12bn-pension-scheme-transfer",
+   "date": "2026-12-04T17:18:29Z",
+   "type": "press_release",
+   "source": "HM Treasury (GOV.UK)",
+   "description": "Thousands of former mineworkers and their families are set to benefit from an agreement to transfer £1.2 billion to the Mineworkers’ Pension Scheme.",
+   "categories": [
+    "personal",
+    "pensions"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-04T17:18:29+00:00",
+   "ai": {
+    "summary": "The government will transfer £1.2 bn from the Guarantor’s Fund to the Mineworkers’ Pension Scheme, ending the rule that gave the state half of future surpluses. Pensions rise about £18 a week from April 2027, back‑dated to November 2024, and trustees can pay bonuses more often.",
+    "whoAffected": "Former mineworkers, their families and the roughly 100,000 members of the Mineworkers’ Pension Scheme.",
+    "effectiveDate": "Pension increases apply from April 2027, with additional payments back‑dated to November 2024.",
+    "actions": [
+     "Review any client who is a Mineworkers’ Pension Scheme member for increased pension income and advise on tax treatment",
+     "Update client records to include back‑dated payments and ensure correct reporting for tax years 2024‑25 onward",
+     "Explain potential impact on pension tax relief and state pension entitlement",
+     "Monitor OBR forecasts for fiscal changes that could affect pension taxation"
+    ],
+    "legislationRefs": [],
+    "relevance": "low",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-04T20:47:02.257Z"
+   }
+  },
+  {
+   "id": "3fd5d9da5a8343da",
+   "title": "Self Assessment commercial software suppliers",
+   "url": "https://www.gov.uk/government/publications/self-assessment-commercial-software-suppliers",
+   "path": "/government/publications/self-assessment-commercial-software-suppliers",
+   "date": "2026-12-04T10:38:36Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "Find software suppliers for tax returns, supplementary pages and attachments.",
+   "categories": [
+    "personal"
+   ],
+   "hasBody": true,
+   "changeNote": "The list of Self Assessment commercial software suppliers has been updated with one addition.",
+   "firstPublished": "2014-01-01T00:00:00+00:00",
+   "ai": {
+    "summary": "Use the listed commercial software to file Self Assessment returns and attachments; check if the software includes HMRC data features, set up a unique GOV.UK One Login ID/password, and get technical support if you develop software.",
+    "whoAffected": "Agents, individual taxpayers and Self Assessment software developers using commercial software",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Check the approved software supplier list",
+     "Confirm with the supplier that their product includes the HMRC data feature for client or personal returns",
+     "Create a unique user ID and password via GOV.UK One Login before submitting returns",
+     "Contact technical support if you are a software developer"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-04T20:47:04.744Z"
+   }
+  },
   {
    "id": "89234ab4a254c6f0",
    "title": "List of Authorised Corporate Service Providers (ACSPs)",
@@ -3047,37 +3110,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-11-18T14:00:21.283Z"
-   }
-  },
-  {
-   "id": "3fd5d9da5a8343da",
-   "title": "Self Assessment commercial software suppliers",
-   "url": "https://www.gov.uk/government/publications/self-assessment-commercial-software-suppliers",
-   "path": "/government/publications/self-assessment-commercial-software-suppliers",
-   "date": "2026-11-18T13:06:00Z",
-   "type": "guidance",
-   "source": "HMRC (GOV.UK)",
-   "description": "Find software suppliers for tax returns, supplementary pages and attachments.",
-   "categories": [
-    "personal"
-   ],
-   "hasBody": true,
-   "changeNote": "The list of Self Assessment commercial software suppliers has been updated with one amendment.",
-   "firstPublished": "2014-01-01T00:00:00+00:00",
-   "ai": {
-    "summary": "The list of approved commercial software can be used to file Self Assessment returns, supplementary pages and attachments. Some products can retrieve HMRC data for agents or individuals. Access via GOV.UK One Login requires a unique ID and password, and developers can obtain technical support.",
-    "whoAffected": "Tax agents, individual taxpayers using commercial software, and Self Assessment software developers",
-    "effectiveDate": "2026-11-18",
-    "actions": [
-     "Check with your software supplier whether it includes the HMRC data‑retrieval feature for agents or individuals",
-     "If using GOV.UK One Login, create a unique user ID and password before submitting returns via the software",
-     "Ensure the chosen software is on the official approved list for filing valid returns",
-     "If you develop software, contact HMRC for technical support"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-18T14:00:23.798Z"
    }
   },
   {
