@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T20:47:06.244Z",
+ "generatedAt": "2026-12-05T14:24:14.195Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -79,7 +79,7 @@
    "title": "Chancellor ends ‘decades-long injustice’ for former miners with £1.2bn pension scheme transfer",
    "url": "https://www.gov.uk/government/news/chancellor-ends-decades-long-injustice-for-former-miners-with-12bn-pension-scheme-transfer",
    "path": "/government/news/chancellor-ends-decades-long-injustice-for-former-miners-with-12bn-pension-scheme-transfer",
-   "date": "2026-12-04T17:18:29Z",
+   "date": "2026-12-04T17:18:00Z",
    "type": "press_release",
    "source": "HM Treasury (GOV.UK)",
    "description": "Thousands of former mineworkers and their families are set to benefit from an agreement to transfer £1.2 billion to the Mineworkers’ Pension Scheme.",
@@ -89,21 +89,21 @@
    ],
    "hasBody": true,
    "changeNote": "First published.",
-   "firstPublished": "2026-12-04T17:18:29+00:00",
+   "firstPublished": "2026-12-04T17:18:00+00:00",
    "ai": {
-    "summary": "The government will transfer £1.2 bn from the Guarantor’s Fund to the Mineworkers’ Pension Scheme, ending the rule that gave the state half of future surpluses. Pensions rise about £18 a week from April 2027, back‑dated to November 2024, and trustees can pay bonuses more often.",
-    "whoAffected": "Former mineworkers, their families and the roughly 100,000 members of the Mineworkers’ Pension Scheme.",
-    "effectiveDate": "Pension increases apply from April 2027, with additional payments back‑dated to November 2024.",
+    "summary": "The government will transfer £1.2 bn from the Guarantor’s Fund to the Mineworkers’ Pension Scheme, ending surplus sharing. Pensions rise about £18 a week from April 2027, back‑dated to Nov 2024, and trustees can pay bonuses more often.",
+    "whoAffected": "Former mineworkers, their families and the Mineworkers’ Pension Scheme trustees (around 100,000 members)",
+    "effectiveDate": "April 2027 (pension increase) with back‑dated payments to November 2024",
     "actions": [
-     "Review any client who is a Mineworkers’ Pension Scheme member for increased pension income and advise on tax treatment",
-     "Update client records to include back‑dated payments and ensure correct reporting for tax years 2024‑25 onward",
-     "Explain potential impact on pension tax relief and state pension entitlement",
-     "Monitor OBR forecasts for fiscal changes that could affect pension taxation"
+     "Update client records for any former‑miner employees to reflect the £18 weekly pension increase from April 2027",
+     "Advise affected clients on the tax treatment of higher pension income and any bonus payments",
+     "Adjust payroll systems to accommodate more frequent bonus payments as allowed by trustees",
+     "Monitor OBR forecasts and fiscal updates for any further implications to pension funding"
     ],
     "legislationRefs": [],
     "relevance": "low",
     "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-12-04T20:47:02.257Z"
+    "generatedAt": "2026-12-05T14:24:12.695Z"
    }
   },
   {
