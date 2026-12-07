@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T14:26:36.305Z",
+ "generatedAt": "2026-12-07T17:02:21.815Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -72,8 +72,325 @@
    "label": "Other"
   }
  ],
- "count": 678,
+ "count": 682,
  "items": [
+  {
+   "id": "bc8d382e17260f56",
+   "title": "Rent Officer Functions privacy notice",
+   "url": "https://www.gov.uk/government/publications/rent-officer-functions-privacy-notice",
+   "path": "/government/publications/rent-officer-functions-privacy-notice",
+   "date": "2026-12-07T15:55:39Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "Find out about Rent Officer Functions’ data protection policy and procedures.",
+   "categories": [
+    "general"
+   ],
+   "hasBody": true,
+   "changeNote": "This privacy notice now shows that the Valuation Office is part of HMRC.",
+   "firstPublished": "2018-05-25T09:50:00+01:00",
+   "ai": {
+    "summary": "HMRC’s privacy notice outlines how it collects and uses rental data and advises reading the main HMRC Privacy Notice alongside it.",
+    "whoAffected": "Individuals and businesses whose rental data is processed by HMRC",
+    "effectiveDate": "2026-12-07T15:55:39Z",
+    "actions": [
+     "Review this privacy notice with any client providing rental data",
+     "Read the HMRC Privacy Notice as advised",
+     "Check that your handling of rental data aligns with HMRC’s policy",
+     "Document how rental data is collected and used"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-07T17:01:52.201Z"
+   }
+  },
+  {
+   "id": "2562a808e6b7334c",
+   "title": "Change in bonus rates for Save As You Earn (SAYE) share option schemes",
+   "url": "https://www.gov.uk/government/publications/change-in-bonus-rates-for-save-as-you-earn-saye-share-option-schemes",
+   "path": "/government/publications/change-in-bonus-rates-for-save-as-you-earn-saye-share-option-schemes",
+   "date": "2026-12-07T14:30:08Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "The latest changes to the bonus rates for Save As You Earn (SAYE) share option schemes.",
+   "categories": [
+    "cgt"
+   ],
+   "hasBody": true,
+   "changeNote": "The 3-year and 5-year bonus rates have been updated. Added a link to guidance explaining how Save As You Earn (SAYE) bonus rates and early leaver rates are calculated.",
+   "firstPublished": "2014-07-28T00:00:00+01:00",
+   "ai": {
+    "summary": "The 3‑year and 5‑year bonus rates for Save As You Earn (SAYE) share option schemes automatically adjust 15 days after any change to the Bank of England Bank Rate, as defined by the SAYE bonus rates automatic mechanism.",
+    "whoAffected": "Employers that run SAYE share option schemes, including SMEs, owner‑managed businesses and self‑employed owners who offer such schemes to staff or partners",
+    "effectiveDate": "15 days after a Bank of England Bank Rate change",
+    "actions": [
+     "Monitor Bank of England Bank Rate announcements for any changes",
+     "Check clients' SAYE scheme documentation to confirm the automatic rate‑change provision",
+     "Update clients' financial forecasts and tax calculations once the new rates take effect",
+     "Confirm that the new rates are applied in accordance with the SAYE bonus rates automatic mechanism"
+    ],
+    "legislationRefs": [
+     "Bank of England Bank Rate",
+     "SAYE bonus rates automatic mechanism"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-07T17:01:55.206Z"
+   }
+  },
+  {
+   "id": "02b333e6339e24f1",
+   "title": "Local reference rents, listed by BRMA and property size (November 2026)",
+   "url": "https://www.gov.uk/government/publications/local-reference-rents-listed-by-brma-and-property-size-november-2026",
+   "path": "/government/publications/local-reference-rents-listed-by-brma-and-property-size-november-2026",
+   "date": "2026-12-07T14:04:14Z",
+   "type": "research",
+   "source": "HMRC (GOV.UK)",
+   "description": "Local reference rent (LRR) levels by number of rooms and broad rental market areas (BRMA) for residential properties in England in November 2026.",
+   "categories": [
+    "general"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-07T14:04:14+00:00",
+   "ai": {
+    "summary": "The November 2026 data lists local reference rent levels for England by property size and broad rental market area, defining categories 1A‑1C and linking to the Rent Officer Handbook for housing‑benefit calculations.",
+    "whoAffected": "Tenants, landlords and housing‑benefit claimants in England",
+    "effectiveDate": "November 2026",
+    "actions": [
+     "Identify the BRMA for each residential property",
+     "Determine the correct category (1A, 1B or 1C) based on room size and amenities",
+     "Refer to the Housing Benefit section of the Rent Officer Handbook to calculate the applicable LRR",
+     "Update rent assessments and housing‑benefit advice accordingly"
+    ],
+    "legislationRefs": [
+     "Housing Benefit referral section of the Rent Officer Handbook"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-07T17:01:57.776Z"
+   }
+  },
+  {
+   "id": "2105abe826cfcb12",
+   "title": "Use software to help complete your client’s Self Assessment tax return",
+   "url": "https://www.gov.uk/guidance/use-software-to-help-complete-your-clients-self-assessment-tax-return",
+   "path": "/guidance/use-software-to-help-complete-your-clients-self-assessment-tax-return",
+   "date": "2026-12-07T13:43:18Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Use Self Assessment software to help you populate your client's Self Assessment tax return if you're a tax agent or adviser.",
+   "categories": [
+    "personal",
+    "agents"
+   ],
+   "hasBody": true,
+   "changeNote": "Information has been added for tax agents and advisers with clients who need to use Making Tax Digital for Income Tax.",
+   "firstPublished": "2019-05-01T00:00:00+01:00",
+   "ai": {
+    "summary": "Agents must use Making Tax Digital‑compatible Self Assessment software to pull client data from HMRC. They need authorisation, an HMRC online services for agents account, and must grant 18‑month authority in the software, with support from software suppliers or HMRC if needed.",
+    "whoAffected": "Tax agents and advisers preparing Self Assessment returns for clients who need to use Making Tax Digital for Income Tax",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Obtain authorisation to act for each client and complete the required identity check",
+     "Confirm your Self Assessment software is compatible with Making Tax Digital and supports the HMRC data‑retrieval feature",
+     "Register and use an HMRC online services for agents account (not the agent services account) linked to Self Assessment for Agents",
+     "Grant authority in the software to access client data, monitor the 18‑month permission and contact your software supplier or HMRC helpdesk for any issues"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-07T17:02:01.338Z"
+   }
+  },
+  {
+   "id": "924b8440f88cc64d",
+   "title": "How to meet Companies House identity verification standard",
+   "url": "https://www.gov.uk/guidance/how-to-meet-companies-house-identity-verification-standard",
+   "path": "/guidance/how-to-meet-companies-house-identity-verification-standard",
+   "date": "2026-12-07T13:29:51Z",
+   "type": "detailed_guide",
+   "source": "Companies House (GOV.UK)",
+   "description": "How to meet our identity verification standard when verifying someone’s identity for Companies House.",
+   "categories": [
+    "reporting"
+   ],
+   "hasBody": true,
+   "changeNote": "GOV.UK One Login no longer supports UK biometric residence permit (BRP), biometric residence card (BRC) or Frontier Worker permit (FWP).",
+   "firstPublished": "2025-02-19T00:00:00+00:00",
+   "ai": {
+    "summary": "ACSPs must follow a six‑step process to meet Companies House identity verification standards, collecting personal details, obtaining approved documents (via technology or manual checks), confirming document authenticity, ensuring the identity matches the person, retaining records for 7 years, and reporting verification online.",
+    "whoAffected": "Authorised Corporate Service Providers (Companies House authorised agents) and the individuals they verify",
+    "effectiveDate": "2026-12-07",
+    "actions": [
+     "Collect full name, DOB, current and past address, email and document details from the client",
+     "Obtain and retain approved identity documents using either Option 1 (IDVT technology) or Option 2 (manual checks) and verify authenticity",
+     "Check documents match the person’s details, confirm address history or name change evidence, and keep all records for 7 years",
+     "Submit the verified person’s details and document information to Companies House via the online service"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-07T17:02:04.266Z"
+   }
+  },
+  {
+   "id": "1e91af1f3a58084b",
+   "title": "Verify your identity for Companies House",
+   "url": "https://www.gov.uk/guidance/verify-your-identity-for-companies-house",
+   "path": "/guidance/verify-your-identity-for-companies-house",
+   "date": "2026-12-07T13:29:35Z",
+   "type": "detailed_guide",
+   "source": "Companies House (GOV.UK)",
+   "description": "Use this service to verify your identity for Companies House.",
+   "categories": [
+    "reporting"
+   ],
+   "hasBody": true,
+   "changeNote": "GOV.UK One Login no longer supports UK biometric residence permit (BRP), biometric residence card (BRC) or Frontier Worker permit (FWP).",
+   "firstPublished": "2025-04-08T00:00:00+01:00",
+   "ai": {
+    "summary": "Companies House identity verification requires a biometric passport or UK photo driving licence, plus current address and a GOV.UK One Login. Alternatives include bank details, Post Office verification, or an Authorised Corporate Service Provider. Expired IDs have limited use, and each email can verify only one identity.",
+    "whoAffected": "Individuals needing to verify their identity for Companies House – directors, company officers, owners of SMEs, owner‑managed businesses and the self‑employed, as well as accountants acting as Authorised Corporate Service Providers.",
+    "effectiveDate": "2026-12-07",
+    "actions": [
+     "Confirm the client has a biometric passport or UK photo driving licence and their current address;",
+     "If not, advise using bank/building society verification, Post Office verification, or an ACSP;",
+     "Ensure the client creates a unique GOV.UK One Login email address for verification;",
+     "If acting as an ACSP, collect suitable identity documents and submit verification on the client’s behalf."
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-07T17:02:07.077Z"
+   }
+  },
+  {
+   "id": "0a6fa5a033f9726f",
+   "title": "Low earner’s pension payment",
+   "url": "https://www.gov.uk/government/publications/low-earners-pension-payment",
+   "path": "/government/publications/low-earners-pension-payment",
+   "date": "2026-12-07T13:18:14Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "Information on who may be eligible for a low earner's pension payment, how HMRC will contact you and how to receive your payment.",
+   "categories": [
+    "personal"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-07T13:18:14+00:00",
+   "ai": {
+    "summary": "The low earner’s pension payment compensates individuals who contributed to a workplace pension via net pay but missed tax relief, with HMRC contacting eligible people from the 2024‑25 tax year.",
+    "whoAffected": "People who paid into a workplace pension through a net pay arrangement and did not receive tax relief on some or all of their contributions",
+    "effectiveDate": "2024 to 2025 tax year",
+    "actions": [
+     "Identify clients with net‑pay workplace pensions",
+     "Check whether they may have missed tax relief on contributions",
+     "Inform them that no application is needed and HMRC will contact them",
+     "Assist clients in responding to HMRC letters or personal tax account to receive the payment"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-07T17:02:11.440Z"
+   }
+  },
+  {
+   "id": "484d8989a830d1eb",
+   "title": "Approved offshore reporting funds",
+   "url": "https://www.gov.uk/government/publications/approved-offshore-reporting-funds",
+   "path": "/government/publications/approved-offshore-reporting-funds",
+   "date": "2026-12-07T12:33:16Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "Find a list of offshore funds that have applied for and been approved as reporting funds.",
+   "categories": [
+    "general"
+   ],
+   "hasBody": true,
+   "changeNote": "The list of reporting funds has been updated.",
+   "firstPublished": "2014-12-04T00:00:00+00:00",
+   "ai": {
+    "summary": "HMRC publishes a monthly updated list of offshore funds that have been approved as reporting funds, showing their reference numbers and identification details.",
+    "whoAffected": "Not stated in source",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Check the HMRC approved offshore reporting funds list each month",
+     "Match client offshore fund holdings against the listed references",
+     "Use the listed fund reference, ISIN and other identifiers for tax reporting",
+     "Update client records to reflect any changes in reporting status"
+    ],
+    "legislationRefs": [],
+    "relevance": "medium",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-07T17:02:14.148Z"
+   }
+  },
+  {
+   "id": "a8dec2115bc4f778",
+   "title": "Trade and commercial contacts for Community System Providers",
+   "url": "https://www.gov.uk/government/publications/chief-trade-and-commercial-contacts-for-community-service-providers",
+   "path": "/government/publications/chief-trade-and-commercial-contacts-for-community-service-providers",
+   "date": "2026-12-07T11:29:11Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "Find trade and commercial contacts for Community System Providers (CSPs).",
+   "categories": [
+    "general"
+   ],
+   "hasBody": true,
+   "changeNote": "Contact details for one provider have been updated.",
+   "firstPublished": "2014-05-14T00:00:00+01:00"
+  },
+  {
+   "id": "0030467f071c0efa",
+   "title": "Company Share Option Plan (CSOP): end of year return template, technical notes and guidance notes",
+   "url": "https://www.gov.uk/government/publications/company-share-option-plan-end-of-year-return-template",
+   "path": "/government/publications/company-share-option-plan-end-of-year-return-template",
+   "date": "2026-12-07T10:25:09Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "Use the template or create your own using the technical notes to tell HMRC about registered tax advantaged Company Share Option Plan (CSOP) options, also know as Enterprise Management Incentives 2 (EMI2) options.",
+   "categories": [
+    "cgt"
+   ],
+   "hasBody": true,
+   "changeNote": "The guidance has been updated to clarify that Company Share Option Plan (CSOP) options are also known as Enterprise Management Incentives 2 (EMI2) options.",
+   "firstPublished": "2015-03-03T00:00:00+00:00",
+   "ai": {
+    "summary": "The guidance explains how to submit a CSOP (EMI2) end‑of‑year return using HMRC’s template or a self‑made one, stresses using the correct tax‑year template and checking for formatting errors to avoid delays.",
+    "whoAffected": "Companies that have registered CSOP (EMI2) options and the accountants or advisers preparing their end‑of‑year returns",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Obtain the correct HMRC end‑of‑year return template for the relevant tax year",
+     "If preferred, create a template following the technical notes",
+     "Use the guidance notes to complete each section accurately",
+     "Check the completed files for formatting errors before submitting via the employment related securities online service"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-07T17:02:18.770Z"
+   }
+  },
+  {
+   "id": "700d76d25e19a30d",
+   "title": "Registrar's rules",
+   "url": "https://www.gov.uk/guidance/registrars-rules",
+   "path": "/guidance/registrars-rules",
+   "date": "2026-12-07T09:50:32Z",
+   "type": "detailed_guide",
+   "source": "Companies House (GOV.UK)",
+   "description": "Rules outlining the form, manner of delivery and method of authentication for documents delivered to Companies House in electronic or paper format.",
+   "categories": [
+    "reporting"
+   ],
+   "hasBody": true,
+   "changeNote": "Updated the Registrar’s Rules Volume 8 and added wording into 2026 amendments table: Explained timescales for using the face-to-face identity verification route and amended the list of approved documents when using GOV.UK One Login services.",
+   "firstPublished": "2014-12-23T00:00:00+00:00"
+  },
   {
    "id": "5c381a34d74f34f7",
    "title": "Chancellor ends ‘decades-long injustice’ for former miners with £1.2bn pension scheme transfer",
@@ -2242,37 +2559,6 @@
    }
   },
   {
-   "id": "1e91af1f3a58084b",
-   "title": "Verify your identity for Companies House",
-   "url": "https://www.gov.uk/guidance/verify-your-identity-for-companies-house",
-   "path": "/guidance/verify-your-identity-for-companies-house",
-   "date": "2026-11-23T10:30:02Z",
-   "type": "detailed_guide",
-   "source": "Companies House (GOV.UK)",
-   "description": "Use this service to verify your identity for Companies House.",
-   "categories": [
-    "reporting"
-   ],
-   "hasBody": true,
-   "changeNote": "Added section 'If you need help from Companies House' about how to get help using webchat and other ways to contact Companies House. ",
-   "firstPublished": "2025-04-08T00:00:00+01:00",
-   "ai": {
-    "summary": "Companies House identity verification can be done online via GOV.UK One Login using a biometric passport, UK driving licence, BRP, BRC or FWP, plus address details. Expired IDs have limited use. Alternatives are bank details or Post Office verification, or an authorised corporate service provider can verify on behalf.",
-    "whoAffected": "Company directors, secretaries, owners, self‑employed founders and accountants or solicitors acting as Authorised Corporate Service Providers who need to verify identity for Companies House filings.",
-    "effectiveDate": "2026-11-23T10:30:02Z",
-    "actions": [
-     "Check the client has an eligible photo ID (biometric passport, UK driving licence, BRP, BRC or FWP) and current address details",
-     "If no eligible ID, advise using bank/building society verification or in‑person verification at the Post Office",
-     "Offer to act as an ACSP to verify the client’s identity, ensuring they supply suitable documents",
-     "Direct any technical issues to the GOV.UK One Login support page or Companies House web‑chat (Mon‑Fri 8:30‑18:00)"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-23T16:00:26.106Z"
-   }
-  },
-  {
    "id": "35c50c70ae133454",
    "title": "Provide identity verification details for a person with significant control (PSC)",
    "url": "https://www.gov.uk/guidance/provide-psc-verification",
@@ -3346,32 +3632,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-11-17T20:51:54.814Z"
-   }
-  },
-  {
-   "id": "a8dec2115bc4f778",
-   "title": "Trade and commercial contacts for Community System Providers",
-   "url": "https://www.gov.uk/government/publications/chief-trade-and-commercial-contacts-for-community-service-providers",
-   "path": "/government/publications/chief-trade-and-commercial-contacts-for-community-service-providers",
-   "date": "2026-11-17T13:04:43Z",
-   "type": "guidance",
-   "source": "HMRC (GOV.UK)",
-   "description": "Find trade and commercial contacts for Community System Providers (CSPs).",
-   "categories": [
-    "general"
-   ],
-   "hasBody": true,
-   "changeNote": "Contact details for one provider have been updated.",
-   "firstPublished": "2014-05-14T00:00:00+01:00",
-   "ai": {
-    "summary": "The publication provides a document listing trade and commercial contact details for Community System Providers (CSPs).",
-    "whoAffected": "Community System Providers (CSPs)",
-    "effectiveDate": "Not stated in source",
-    "actions": [],
-    "legislationRefs": [],
-    "relevance": "low",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-17T14:26:22.750Z"
    }
   },
   {
@@ -5751,40 +6011,6 @@
    }
   },
   {
-   "id": "2562a808e6b7334c",
-   "title": "Change in bonus rates for Save As You Earn (SAYE) share option schemes",
-   "url": "https://www.gov.uk/government/publications/change-in-bonus-rates-for-save-as-you-earn-saye-share-option-schemes",
-   "path": "/government/publications/change-in-bonus-rates-for-save-as-you-earn-saye-share-option-schemes",
-   "date": "2026-11-05T14:07:35Z",
-   "type": "guidance",
-   "source": "HMRC (GOV.UK)",
-   "description": "The latest changes to the bonus rates for Save As You Earn (SAYE) share option schemes.",
-   "categories": [
-    "cgt"
-   ],
-   "hasBody": true,
-   "changeNote": "The new Save As You Earn (SAYE) bonus rates and early leaver rates that apply from 20 November 2026 have been added.",
-   "firstPublished": "2014-07-28T00:00:00+01:00",
-   "ai": {
-    "summary": "SAYE 3‑year and 5‑year bonus rates will adjust on the 15th day after any change to the Bank of England Bank Rate, per the automatic mechanism.",
-    "whoAffected": "Employers offering Save As You Earn (SAYE) share option schemes and the scheme participants",
-    "effectiveDate": "Not stated in source",
-    "actions": [
-     "Monitor Bank of England Bank Rate announcements",
-     "Update SAYE bonus rates 15 days after any rate change",
-     "Review scheme documentation to ensure compliance with the automatic mechanism",
-     "Inform participants of any rate adjustments promptly"
-    ],
-    "legislationRefs": [
-     "Bank of England Bank Rate",
-     "SAYE bonus rates automatic mechanism"
-    ],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-05T19:55:10.619Z"
-   }
-  },
-  {
    "id": "70a49eae5da7d10e",
    "title": "Budget 2026: Overview of tax legislation and rates (OOTLAR)",
    "url": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar",
@@ -6015,37 +6241,6 @@
     "relevance": "low",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-11-04T13:00:36.827Z"
-   }
-  },
-  {
-   "id": "484d8989a830d1eb",
-   "title": "Approved offshore reporting funds",
-   "url": "https://www.gov.uk/government/publications/approved-offshore-reporting-funds",
-   "path": "/government/publications/approved-offshore-reporting-funds",
-   "date": "2026-11-04T09:34:27Z",
-   "type": "guidance",
-   "source": "HMRC (GOV.UK)",
-   "description": "Find a list of offshore funds that have applied for and been approved as reporting funds.",
-   "categories": [
-    "general"
-   ],
-   "hasBody": true,
-   "changeNote": "The list of reporting funds has been updated.",
-   "firstPublished": "2014-12-04T00:00:00+00:00",
-   "ai": {
-    "summary": "A monthly‑updated list shows offshore funds approved by HMRC as reporting funds, including their reference numbers and identification codes.",
-    "whoAffected": "Offshore funds applying for reporting status and advisers who need to verify a fund’s reporting status",
-    "effectiveDate": "Not stated in source",
-    "actions": [
-     "Check the HMRC‑published list each month for new or updated reporting funds",
-     "Record the reporting fund reference and identification numbers for client offshore investments",
-     "Confirm a fund’s reporting status before advising clients on offshore holdings",
-     "Update client advice and documentation based on the latest list"
-    ],
-    "legislationRefs": [],
-    "relevance": "medium",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-04T13:00:40.291Z"
    }
   },
   {
@@ -6442,37 +6637,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-11-02T13:31:52.359Z"
-   }
-  },
-  {
-   "id": "0030467f071c0efa",
-   "title": "Company Share Option Plan (CSOP): end of year return template, technical notes and guidance notes",
-   "url": "https://www.gov.uk/government/publications/company-share-option-plan-end-of-year-return-template",
-   "path": "/government/publications/company-share-option-plan-end-of-year-return-template",
-   "date": "2026-11-02T10:34:09Z",
-   "type": "guidance",
-   "source": "HMRC (GOV.UK)",
-   "description": "Use the template or technical notes to create your own template (also known as EMI2) to tell HMRC of registered tax advantaged Company Share Option Plan (CSOP) options.",
-   "categories": [
-    "cgt"
-   ],
-   "hasBody": true,
-   "changeNote": "Added the new end of year template, guidance notes and technical notes for April 2027. ",
-   "firstPublished": "2015-03-03T00:00:00+00:00",
-   "ai": {
-    "summary": "Employers with a tax‑advantaged Company Share Option Plan must use the correct end‑of‑year return template (HMRC’s or a self‑made one based on technical notes), follow the guidance notes, ensure the template matches the tax year, and check for formatting errors to avoid submission delays.",
-    "whoAffected": "Employers that run a CSOP and their tax advisers (including SME and owner‑managed business advisors)",
-    "effectiveDate": "April 2027",
-    "actions": [
-     "Confirm the tax year and select the matching CSOP end‑of‑year template",
-     "Use HMRC’s template or create your own using the technical notes",
-     "Follow the guidance notes to complete each section of the template",
-     "Check the completed file for formatting errors before submitting"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-02T21:41:51.176Z"
    }
   },
   {
@@ -17936,40 +18100,6 @@
    }
   },
   {
-   "id": "924b8440f88cc64d",
-   "title": "How to meet Companies House identity verification standard",
-   "url": "https://www.gov.uk/guidance/how-to-meet-companies-house-identity-verification-standard",
-   "path": "/guidance/how-to-meet-companies-house-identity-verification-standard",
-   "date": "2026-06-19T13:28:14Z",
-   "type": "detailed_guide",
-   "source": "Companies House (GOV.UK)",
-   "description": "How to meet our identity verification standard when verifying someone’s identity for Companies House.",
-   "categories": [
-    "reporting"
-   ],
-   "hasBody": true,
-   "changeNote": "Documents that have been cancelled or replaced with a newer one are now on the list of documents that cannot be used as evidence to verify someone's identity. \r\n\r\neVisa is now on the list of photographic identity documents someone can provide an Authorised Corporate Service Provider (ACSP) when documents are being checked with identification document validation technology. \r\n\r\nInsurance policy is now on the list of Group B documents someone can provide an ACSP when documents are being checked by a person. ",
-   "firstPublished": "2025-02-19T00:00:00+00:00",
-   "ai": {
-    "summary": "ACSPs must follow a six‑step process to verify a person’s identity for Companies House, using either ID‑validation technology or manual checks with specific document groups, keep records for 7 years, and report verification online; failure can lead to suspension.",
-    "whoAffected": "Authorised Corporate Service Providers (including accountants) who verify client identities for Companies House",
-    "effectiveDate": "2026-06-19T13:28:14Z",
-    "actions": [
-     "Collect full name, DOB, current and 12‑month address history, email and required documents",
-     "Choose Option 1 (IDVT) or Option 2 (manual) and ensure documents meet the listed Group A/B criteria",
-     "Check documents for authenticity, match to the person and retain copies for 7 years",
-     "Submit verification details to Companies House via the online service"
-    ],
-    "legislationRefs": [
-     "Home Office best practice guide",
-     "PRADO"
-    ],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-10-13T19:15:06.788Z"
-   }
-  },
-  {
    "id": "a4a3867184162a87",
    "title": "Being an Authorised Corporate Service Provider (ACSP)",
    "url": "https://www.gov.uk/guidance/being-an-authorised-corporate-service-provider",
@@ -18577,39 +18707,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-10-14T10:15:06.809Z"
-   }
-  },
-  {
-   "id": "700d76d25e19a30d",
-   "title": "Registrar's rules",
-   "url": "https://www.gov.uk/guidance/registrars-rules",
-   "path": "/guidance/registrars-rules",
-   "date": "2026-05-26T09:06:19Z",
-   "type": "detailed_guide",
-   "source": "Companies House (GOV.UK)",
-   "description": "Rules outlining the form, manner of delivery and method of authentication for documents delivered to Companies House in electronic or paper format.",
-   "categories": [
-    "reporting"
-   ],
-   "hasBody": true,
-   "changeNote": "Updated Registrar’s Rules – Volume 8: Identity Verification by the Registrar. Updated required evidence to allow UK driving licences expired within 90 days, removed health and education records, and excluded replaced passports",
-   "firstPublished": "2014-12-23T00:00:00+00:00",
-   "ai": {
-    "summary": "The Registrar’s Rules – Volume 8 was amended on 20 May 2026 (effective 22 May 2026) to accept UK driving licences expired within 90 days as identity evidence, remove health and education records, and exclude replaced passports. This changes the proof of identity required for Companies House filings.",
-    "whoAffected": "All companies, authorised corporate service providers and their clients—including SMEs, owner‑managed businesses and the self‑employed—who need to verify identity for filing documents with Companies House.",
-    "effectiveDate": "22 May 2026",
-    "actions": [
-     "Update client ID checklists to accept UK driving licences expired up to 90 days",
-     "Remove health and education records from required identity documents",
-     "Ensure replaced passports are no longer accepted as evidence",
-     "Notify staff and clients of the new evidence rules"
-    ],
-    "legislationRefs": [
-     "section 1117 of the Companies Act 2006"
-    ],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-10-16T09:51:40.199Z"
    }
   },
   {
