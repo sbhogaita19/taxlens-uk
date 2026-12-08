@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-08T16:44:38.979Z",
+ "generatedAt": "2026-12-08T23:31:08.198Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -190,7 +190,25 @@
    ],
    "hasBody": true,
    "changeNote": "The recorded webinar for ‘Get ready for Making Tax Digital for Income Tax if you're a sole trader or landlord without an accountant or bookkeeper’ has been updated. The Youtube video for ‘How to store your National Insurance number to your Apple or Google wallet’ has been removed.",
-   "firstPublished": "2017-10-11T00:00:00+01:00"
+   "firstPublished": "2017-10-11T00:00:00+01:00",
+   "ai": {
+    "summary": "HMRC offers email updates, webinars and video guides covering tax basics, record‑keeping, Self Assessment and Making Tax Digital for self‑employed sole traders, partnerships, landlords and joint owners.",
+    "whoAffected": "Self‑employed individuals – sole traders, partnerships, landlords and joint property owners (including small businesses)",
+    "effectiveDate": "2026-12-08",
+    "actions": [
+     "Subscribe clients to the HMRC help‑and‑support email service",
+     "Recommend and register clients for relevant live or recorded webinars (tax basics, record keeping, Making Tax Digital)",
+     "Direct clients to the Self Assessment video collections for registration, filing and payments",
+     "Assist clients in signing up for Making Tax Digital for Income Tax and selecting compliant software"
+    ],
+    "legislationRefs": [
+     "Making Tax Digital for Income Tax",
+     "Self Assessment"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-08T23:31:04.008Z"
+   }
   },
   {
    "id": "900c6741067123a2",
@@ -237,7 +255,22 @@
    ],
    "hasBody": true,
    "changeNote": "Youtube video for ‘Understand your Self Assessment statement’ has been updated. Youtube videos for ‘Use the HMRC app to make a Self Assessment payment’, ‘Set up a Time to Pay arrangement online for Self Assessment’ and ‘How to store your National Insurance number to your Apple or Google wallet’ have been removed.",
-   "firstPublished": "2017-09-06T00:00:00+01:00"
+   "firstPublished": "2017-09-06T00:00:00+01:00",
+   "ai": {
+    "summary": "HMRC offers an email subscription service and a range of free YouTube videos and live or recorded webinars covering all aspects of Self Assessment, from registration and filing to budgeting, payments and specific sections for self‑employment, property and foreign income.",
+    "whoAffected": "Individuals, businesses, employers, agents and self‑employed persons who need to register for, complete or manage a Self Assessment tax return",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Subscribe to the HMRC help‑and‑support email service for clients and set their topic preferences",
+     "Direct clients to relevant YouTube videos for step‑by‑step guidance on registration, filing and payments",
+     "Register clients for live webinars that match their Self Assessment stage (e.g., first return, self‑employment, property)",
+     "Use recorded webinars and videos as teaching tools when advising clients on record‑keeping, budgeting and dealing with penalties"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-08T23:31:06.699Z"
+   }
   },
   {
    "id": "bc8d382e17260f56",
