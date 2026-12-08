@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T17:02:21.815Z",
+ "generatedAt": "2026-12-08T01:56:44.621Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -342,7 +342,17 @@
    ],
    "hasBody": true,
    "changeNote": "Contact details for one provider have been updated.",
-   "firstPublished": "2014-05-14T00:00:00+01:00"
+   "firstPublished": "2014-05-14T00:00:00+01:00",
+   "ai": {
+    "summary": "The document provides trade and commercial contact details for Community System Providers (CSPs).",
+    "whoAffected": "Community System Providers (CSPs)",
+    "effectiveDate": "Not stated in source",
+    "actions": [],
+    "legislationRefs": [],
+    "relevance": "low",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-08T01:56:39.843Z"
+   }
   },
   {
    "id": "0030467f071c0efa",
@@ -389,7 +399,24 @@
    ],
    "hasBody": true,
    "changeNote": "Updated the Registrar’s Rules Volume 8 and added wording into 2026 amendments table: Explained timescales for using the face-to-face identity verification route and amended the list of approved documents when using GOV.UK One Login services.",
-   "firstPublished": "2014-12-23T00:00:00+00:00"
+   "firstPublished": "2014-12-23T00:00:00+00:00",
+   "ai": {
+    "summary": "Recent updates to the Registrar’s Rules change identity‑verification evidence, set face‑to‑face verification timescales and introduce a new zip‑portal filing service for accounts.",
+    "whoAffected": "SMEs, owner‑managed businesses and self‑employed individuals filing documents with Companies House, including those using identity verification or ACSP services",
+    "effectiveDate": "7 December 2026",
+    "actions": [
+     "Update client guidance to accept UK driving licences expired within 90 days and remove health/education records and replaced passports as ID evidence",
+     "Inform clients of the new timescales for the face‑to‑face identity verification route",
+     "Adopt the ‘File package accounts with Companies House’ zip‑portal service for filing accounts",
+     "Ensure any ACSP verification statements are completed as required"
+    ],
+    "legislationRefs": [
+     "section 1117 of the Companies Act 2006"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-08T01:56:43.120Z"
+   }
   },
   {
    "id": "5c381a34d74f34f7",
