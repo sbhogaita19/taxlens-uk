@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-08T01:56:44.621Z",
+ "generatedAt": "2026-12-08T16:44:38.979Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -72,8 +72,173 @@
    "label": "Other"
   }
  ],
- "count": 682,
+ "count": 683,
  "items": [
+  {
+   "id": "4fd6f4defbc0fe30",
+   "title": "HMRC email updates, videos and webinars for money laundering supervision",
+   "url": "https://www.gov.uk/guidance/hmrc-email-updates-videos-and-webinars-for-money-laundering-supervision",
+   "path": "/guidance/hmrc-email-updates-videos-and-webinars-for-money-laundering-supervision",
+   "date": "2026-12-08T15:40:19Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Learn more about money laundering regulations, your responsibilities and how to report suspicious activity.",
+   "categories": [
+    "agents"
+   ],
+   "hasBody": true,
+   "changeNote": "The recorded webinar link for ‘HMRC supervision and compliance checks for estate agency and letting agency businesses’ has been updated. The recorded webinar link for ‘What is the Informants Scheme when reporting tax fraud or avoidance’ has been removed.",
+   "firstPublished": "2017-09-01T00:00:00+01:00",
+   "ai": {
+    "summary": "HMRC provides videos, webinars and email updates covering registration, fees, risk assessment, record‑keeping, SAR filing, employee training and whistleblowing for anti‑money laundering supervision, plus sector‑specific guidance for estate agents, money service businesses and trust/company service providers.",
+    "whoAffected": "All businesses subject to anti‑money laundering supervision, including estate and letting agencies, money service businesses, trust or company service providers, and any SME or self‑employed entity covered by the Money Laundering Regulations.",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Subscribe to the HMRC help and support email service for updates on AML supervision",
+     "Watch the relevant videos/webinars and advise clients on registration, fee payment and opting‑out procedures",
+     "Help clients implement risk assessments, maintain required records and retain them for the periods set out in the regulations",
+     "Assist clients in training staff, submitting SARs and handling whistleblowing disclosures"
+    ],
+    "legislationRefs": [
+     "regulation 40(1) and 40(2) of the Money Laundering Regulations",
+     "regulation 40(3) of the Money Laundering Regulations",
+     "regulation 12 (2)c"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-08T16:44:25.712Z"
+   }
+  },
+  {
+   "id": "924b8440f88cc64d",
+   "title": "How to meet Companies House identity verification standard",
+   "url": "https://www.gov.uk/guidance/how-to-meet-companies-house-identity-verification-standard",
+   "path": "/guidance/how-to-meet-companies-house-identity-verification-standard",
+   "date": "2026-12-08T15:24:44Z",
+   "type": "detailed_guide",
+   "source": "Companies House (GOV.UK)",
+   "description": "How to meet our identity verification standard when verifying someone’s identity for Companies House.",
+   "categories": [
+    "reporting"
+   ],
+   "hasBody": true,
+   "changeNote": "Correction - Authorised Corporate Service Providers (ACSPs) can still accept UK biometric residence permit (BRP), biometric residence card (BRC) or Frontier Worker permit (FWP) documents to verify someone's identity until early 2027.",
+   "firstPublished": "2025-02-19T00:00:00+00:00",
+   "ai": {
+    "summary": "ACSPs must follow a six‑step identity verification process for Companies House, using either IDVT technology or manual checks, keeping records for 7 years, and ensuring documents meet the standard; BRP, BRC and FWP will be removed in early 2027.",
+    "whoAffected": "Authorised Corporate Service Providers (ACSPs) acting as Companies House agents and the individuals whose identities they verify",
+    "effectiveDate": "2026-12-08",
+    "actions": [
+     "Collect full name, DOB, address history and required documents;",
+     "Choose Option 1 (IDVT) or Option 2 (manual) and verify all required document features;",
+     "Check authenticity, match photo to person, and retain copies and evidence for 7 years;",
+     "Submit verification via Companies House online service and ensure future compliance when BRP/BRC/FWP are withdrawn"
+    ],
+    "legislationRefs": [
+     "Home Office best practice guide",
+     "PRADO"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-08T16:44:28.937Z"
+   }
+  },
+  {
+   "id": "b404f8741432d804",
+   "title": "Reference document for authorised use: eligible goods and authorised uses",
+   "url": "https://www.gov.uk/government/publications/authorised-use-eligible-goods-and-authorised-uses",
+   "path": "/government/publications/authorised-use-eligible-goods-and-authorised-uses",
+   "date": "2026-12-08T14:54:21Z",
+   "type": "statutory_guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "List of eligible goods and their authorised uses.",
+   "categories": [
+    "general"
+   ],
+   "hasBody": true,
+   "changeNote": "Authorised Use: Eligible Goods and Authorised Uses, version 2.28, dated 1 December 2026 (entry into force 1 January 2027) added.\r\nAuthorised Use: Eligible Goods and Authorised Uses, version 2.24, dated 12 May 2026 (entry into force 21 June 2026) deleted.\r\nAuthorised Use: Eligible Goods and Authorised Uses, version 2.25, dated 23 June 2026 (entry into force 1 July 2026) deleted.\r\nAuthorised Use: Eligible Goods and Authorised Uses, version 2.26, dated 1 September 2026 (entry into force 1 October 2026) deleted.",
+   "firstPublished": "2018-11-27T00:00:00+00:00",
+   "ai": {
+    "summary": "The document lists authorised uses for goods declared under the Authorised Use Procedure; details will be set out in a forthcoming Statutory Instrument effective 1 January 2027.",
+    "whoAffected": "Businesses that declare goods under the Authorised Use Procedure, including SMEs, owner‑managed businesses and the self‑employed",
+    "effectiveDate": "1 January 2027",
+    "actions": [
+     "Identify whether any client goods are subject to the Authorised Use Procedure",
+     "Monitor for publication of the related Statutory Instrument",
+     "Review the authorised uses list once the SI is available",
+     "Ensure client compliance with the declared uses"
+    ],
+    "legislationRefs": [
+     "Statutory Instrument (SI)"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-08T16:44:31.809Z"
+   }
+  },
+  {
+   "id": "e598690519d1c171",
+   "title": "HMRC email updates, videos and webinars if you’re self-employed",
+   "url": "https://www.gov.uk/guidance/help-and-support-if-youre-self-employed",
+   "path": "/guidance/help-and-support-if-youre-self-employed",
+   "date": "2026-12-08T10:51:53Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Learn more about your responsibilities if you’re running a small business including registration, tax returns, record keeping, tax bills and payments.",
+   "categories": [
+    "selfemployed"
+   ],
+   "hasBody": true,
+   "changeNote": "The recorded webinar for ‘Get ready for Making Tax Digital for Income Tax if you're a sole trader or landlord without an accountant or bookkeeper’ has been updated. The Youtube video for ‘How to store your National Insurance number to your Apple or Google wallet’ has been removed.",
+   "firstPublished": "2017-10-11T00:00:00+01:00"
+  },
+  {
+   "id": "900c6741067123a2",
+   "title": "Local Test Service and LTS update manager",
+   "url": "https://www.gov.uk/government/publications/local-test-service-and-lts-update-manager",
+   "path": "/government/publications/local-test-service-and-lts-update-manager",
+   "date": "2026-12-08T09:51:25Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "Information for software developers to install and run the Local Test Service (LTS).",
+   "categories": [
+    "general"
+   ],
+   "hasBody": true,
+   "changeNote": "Local Test Service version 8.4 is now available and has replaced version 8.3.",
+   "firstPublished": "2014-10-01T00:00:00+01:00",
+   "ai": {
+    "summary": "The Local Test Service (LTS) lets developers test software against HMRC rules; download, extract, and run it using Java SDK 11 or later.",
+    "whoAffected": "Software developers who need to test applications against HMRC rules",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Download the Local Test Service tool and save it locally",
+     "Extract the downloaded file using ‘Extract all’ or ‘Extract to’",
+     "Install Java SDK version 11 or a newer LTS release",
+     "Verify the Java SDK is working before running LTS"
+    ],
+    "legislationRefs": [],
+    "relevance": "low",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-08T16:44:35.948Z"
+   }
+  },
+  {
+   "id": "080ba8a87ff0d2c9",
+   "title": "HMRC email updates, videos and webinars for Self Assessment",
+   "url": "https://www.gov.uk/guidance/help-and-support-for-self-assessment",
+   "path": "/guidance/help-and-support-for-self-assessment",
+   "date": "2026-12-08T09:42:15Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Learn more about getting started with Self Assessment including registration, tax returns, tax bills and payments.",
+   "categories": [
+    "personal"
+   ],
+   "hasBody": true,
+   "changeNote": "Youtube video for ‘Understand your Self Assessment statement’ has been updated. Youtube videos for ‘Use the HMRC app to make a Self Assessment payment’, ‘Set up a Time to Pay arrangement online for Self Assessment’ and ‘How to store your National Insurance number to your Apple or Google wallet’ have been removed.",
+   "firstPublished": "2017-09-06T00:00:00+01:00"
+  },
   {
    "id": "bc8d382e17260f56",
    "title": "Rent Officer Functions privacy notice",
@@ -202,37 +367,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-12-07T17:02:01.338Z"
-   }
-  },
-  {
-   "id": "924b8440f88cc64d",
-   "title": "How to meet Companies House identity verification standard",
-   "url": "https://www.gov.uk/guidance/how-to-meet-companies-house-identity-verification-standard",
-   "path": "/guidance/how-to-meet-companies-house-identity-verification-standard",
-   "date": "2026-12-07T13:29:51Z",
-   "type": "detailed_guide",
-   "source": "Companies House (GOV.UK)",
-   "description": "How to meet our identity verification standard when verifying someone’s identity for Companies House.",
-   "categories": [
-    "reporting"
-   ],
-   "hasBody": true,
-   "changeNote": "GOV.UK One Login no longer supports UK biometric residence permit (BRP), biometric residence card (BRC) or Frontier Worker permit (FWP).",
-   "firstPublished": "2025-02-19T00:00:00+00:00",
-   "ai": {
-    "summary": "ACSPs must follow a six‑step process to meet Companies House identity verification standards, collecting personal details, obtaining approved documents (via technology or manual checks), confirming document authenticity, ensuring the identity matches the person, retaining records for 7 years, and reporting verification online.",
-    "whoAffected": "Authorised Corporate Service Providers (Companies House authorised agents) and the individuals they verify",
-    "effectiveDate": "2026-12-07",
-    "actions": [
-     "Collect full name, DOB, current and past address, email and document details from the client",
-     "Obtain and retain approved identity documents using either Option 1 (IDVT technology) or Option 2 (manual checks) and verify authenticity",
-     "Check documents match the person’s details, confirm address history or name change evidence, and keep all records for 7 years",
-     "Submit the verified person’s details and document information to Companies House via the online service"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-12-07T17:02:04.266Z"
    }
   },
   {
@@ -5522,41 +5656,6 @@
    }
   },
   {
-   "id": "4fd6f4defbc0fe30",
-   "title": "HMRC email updates, videos and webinars for money laundering supervision",
-   "url": "https://www.gov.uk/guidance/hmrc-email-updates-videos-and-webinars-for-money-laundering-supervision",
-   "path": "/guidance/hmrc-email-updates-videos-and-webinars-for-money-laundering-supervision",
-   "date": "2026-11-09T12:01:05Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "Learn more about money laundering regulations, your responsibilities and how to report suspicious activity.",
-   "categories": [
-    "agents"
-   ],
-   "hasBody": true,
-   "changeNote": "The recorded webinars for ‘How to register for anti-money laundering supervision’ and ‘Money service businesses’ have been removed as the webinars are no longer offered.",
-   "firstPublished": "2017-09-01T00:00:00+01:00",
-   "ai": {
-    "summary": "HMRC provides videos and recorded webinars covering registration, fee payment, risk assessment, record‑keeping, suspicious activity reporting and employee training for businesses under anti‑money laundering supervision, plus guidance for estate agents, money service firms and trust providers.",
-    "whoAffected": "All businesses subject to anti‑money laundering supervision, including SMEs, owner‑managed firms, self‑employed, estate and letting agencies, money service businesses, and trust or company service providers",
-    "effectiveDate": "Not stated in source",
-    "actions": [
-     "Subscribe to HMRC’s email updates for AML topics",
-     "Guide clients to the relevant HMRC videos/webinars for registration, fee payment, risk assessment and record‑keeping",
-     "Ensure clients keep required records as set out in regulation 40(1)‑(3) of the Money Laundering Regulations",
-     "Advise clients on paying the annual supervision fee or opting out and the consequences of non‑payment"
-    ],
-    "legislationRefs": [
-     "regulation 40(1) and 40(2) of the Money Laundering Regulations",
-     "regulation 40(3) of the Money Laundering Regulations",
-     "regulation 12 (2)c"
-    ],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-09T13:55:45.698Z"
-   }
-  },
-  {
    "id": "7c0f9c706f97f245",
    "title": "Technical interface specifications for Companies House software",
    "url": "https://www.gov.uk/government/publications/technical-interface-specifications-for-companies-house-software",
@@ -6301,39 +6400,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-11-04T13:00:43.365Z"
-   }
-  },
-  {
-   "id": "b404f8741432d804",
-   "title": "Reference document for authorised use: eligible goods and authorised uses",
-   "url": "https://www.gov.uk/government/publications/authorised-use-eligible-goods-and-authorised-uses",
-   "path": "/government/publications/authorised-use-eligible-goods-and-authorised-uses",
-   "date": "2026-11-04T09:08:35Z",
-   "type": "statutory_guidance",
-   "source": "HMRC (GOV.UK)",
-   "description": "List of eligible goods and their authorised uses.",
-   "categories": [
-    "general"
-   ],
-   "hasBody": true,
-   "changeNote": "Authorised Use: Eligible Goods and Authorised Uses, version 2.27, dated 27 October 2026 (entry into force 26 November 2026) added.",
-   "firstPublished": "2018-11-27T00:00:00+00:00",
-   "ai": {
-    "summary": "The document lists the uses for goods declared under an Authorised Use Procedure and will be referenced in a forthcoming Statutory Instrument.",
-    "whoAffected": "Not stated in source",
-    "effectiveDate": "Not stated in source",
-    "actions": [
-     "Monitor for the publication of the Statutory Instrument linking to this list",
-     "Review the eligible goods and authorised uses once the SI is available",
-     "Check client declarations against the listed uses",
-     "Update client advice when the SI is published"
-    ],
-    "legislationRefs": [
-     "Statutory Instrument ( SI )"
-    ],
-    "relevance": "medium",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-04T13:00:46.021Z"
    }
   },
   {
@@ -10626,37 +10692,6 @@
    }
   },
   {
-   "id": "e24dd4900f4f1cc7",
-   "title": "Tackling lower value tax debts",
-   "url": "https://www.gov.uk/government/consultations/tackling-lower-value-tax-debts",
-   "path": "/government/consultations/tackling-lower-value-tax-debts",
-   "date": "2026-10-28T13:49:43Z",
-   "type": "consultation_outcome",
-   "source": "HMRC (GOV.UK)",
-   "description": "A consultation seeking views on proposals to extend existing powers to enforce lower value tax debts through directly deducted monthly instalments.",
-   "categories": [
-    "budget"
-   ],
-   "hasBody": true,
-   "changeNote": "Published outcome, including summary of responses.",
-   "firstPublished": "2026-06-23T14:18:03+01:00",
-   "ai": {
-    "summary": "Consultation proposes extending powers to recover lower‑value tax debts via direct monthly deductions from non‑engaging customers, with safeguards for vulnerable individuals.",
-    "whoAffected": "Individuals with lower‑value tax debts who persistently do not engage with HMRC, including those who need extra support",
-    "effectiveDate": "Not stated in source",
-    "actions": [
-     "Check which clients have outstanding lower‑value tax debts and assess their engagement with HMRC",
-     "Explain the proposed monthly deduction method and its safeguards to affected clients",
-     "Advise clients on steps to avoid enforcement, such as arranging payment plans now",
-     "Monitor updates from HMRC and adjust client advice as the policy develops"
-    ],
-    "legislationRefs": [],
-    "relevance": "medium",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-04T19:45:04.856Z"
-   }
-  },
-  {
    "id": "8ad652009c3adacf",
    "title": "VAT treatment of land for social housing",
    "url": "https://www.gov.uk/government/consultations/vat-treatment-of-land-for-social-housing",
@@ -10686,6 +10721,37 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-11-06T19:22:01.691Z"
+   }
+  },
+  {
+   "id": "e24dd4900f4f1cc7",
+   "title": "Tackling lower value tax debts",
+   "url": "https://www.gov.uk/government/consultations/tackling-lower-value-tax-debts",
+   "path": "/government/consultations/tackling-lower-value-tax-debts",
+   "date": "2026-10-28T13:49:43Z",
+   "type": "consultation_outcome",
+   "source": "HMRC (GOV.UK)",
+   "description": "A consultation seeking views on proposals to extend existing powers to enforce lower value tax debts through directly deducted monthly instalments.",
+   "categories": [
+    "budget"
+   ],
+   "hasBody": true,
+   "changeNote": "Published outcome, including summary of responses.",
+   "firstPublished": "2026-06-23T14:18:03+01:00",
+   "ai": {
+    "summary": "Consultation proposes extending powers to recover lower‑value tax debts via direct monthly deductions from non‑engaging customers, with safeguards for vulnerable individuals.",
+    "whoAffected": "Individuals with lower‑value tax debts who persistently do not engage with HMRC, including those who need extra support",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Check which clients have outstanding lower‑value tax debts and assess their engagement with HMRC",
+     "Explain the proposed monthly deduction method and its safeguards to affected clients",
+     "Advise clients on steps to avoid enforcement, such as arranging payment plans now",
+     "Monitor updates from HMRC and adjust client advice as the policy develops"
+    ],
+    "legislationRefs": [],
+    "relevance": "medium",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-11-04T19:45:04.856Z"
    }
   },
   {
@@ -11544,37 +11610,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-10-27T10:36:44.950Z"
-   }
-  },
-  {
-   "id": "e598690519d1c171",
-   "title": "HMRC email updates, videos and webinars if you’re self-employed",
-   "url": "https://www.gov.uk/guidance/help-and-support-if-youre-self-employed",
-   "path": "/guidance/help-and-support-if-youre-self-employed",
-   "date": "2026-10-26T14:54:29Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "Learn more about your responsibilities if you’re running a small business including registration, tax returns, record keeping, tax bills and payments.",
-   "categories": [
-    "selfemployed"
-   ],
-   "hasBody": true,
-   "changeNote": "The recorded webinar link for  ‘How to get ready for Making Tax Digital for Income Tax if you are a landlord and joint property owner’ has been updated.\r\nLive and recorded webinar links have been added covering ‘New to Self Assessment — an introduction’ and ‘New to Self Assessment — budgeting and payments’. \r\nYouTube video links to 'What self-employment expenses you can include in your tax return' and 'What self-employment records do you need to keep?' have been updated. \r\nA link to a new video about 'Cash basis and simplified expenses' has been added.",
-   "firstPublished": "2017-10-11T00:00:00+01:00",
-   "ai": {
-    "summary": "HMRC offers email updates, live and recorded webinars, and YouTube videos covering tax basics, record keeping, Making Tax Digital, and Self Assessment for the self‑employed, including sole traders, partnerships and landlords.",
-    "whoAffected": "Self‑employed individuals – sole traders, partnerships, landlords and joint property owners",
-    "effectiveDate": "2026-10-26T14:54:29Z",
-    "actions": [
-     "Subscribe clients to the HMRC help and support email service",
-     "Register clients for relevant live webinars (e.g., record keeping, Making Tax Digital, Self Assessment)",
-     "Direct clients to watch recorded webinars and YouTube videos that match their needs",
-     "Assist clients in signing up for Making Tax Digital and choosing compliant software"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-10-26T18:40:49.310Z"
    }
   },
   {
@@ -13036,37 +13071,6 @@
     "relevance": "medium",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-10-01T18:25:19.163Z"
-   }
-  },
-  {
-   "id": "080ba8a87ff0d2c9",
-   "title": "HMRC email updates, videos and webinars for Self Assessment",
-   "url": "https://www.gov.uk/guidance/help-and-support-for-self-assessment",
-   "path": "/guidance/help-and-support-for-self-assessment",
-   "date": "2026-10-01T10:46:06Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "Learn more about getting started with Self Assessment including registration, tax returns, tax bills and payments.",
-   "categories": [
-    "personal"
-   ],
-   "hasBody": true,
-   "changeNote": "Live webinar links have been added for 'New to Self Assessment — an introduction' and 'New to Self Assessment — records, budgeting and payments'. A new video link for 'Check if you need to pay tax on your cryptoassets' has been added.",
-   "firstPublished": "2017-09-06T00:00:00+01:00",
-   "ai": {
-    "summary": "HMRC provides email updates, webinars and videos covering all aspects of Self Assessment, from registration to filing, payments, and specific sections like self‑employment, property and foreign income. New live webinar links and a crypto‑assets video have been added.",
-    "whoAffected": "Self‑employed individuals, small business owners and anyone filing a Self Assessment tax return",
-    "effectiveDate": "2026-10-01",
-    "actions": [
-     "Advise clients to subscribe to the HMRC help and support email service for updates",
-     "Recommend relevant live or recorded webinars based on the client’s situation (e.g., self‑employment, property, foreign income)",
-     "Direct clients to specific YouTube videos that explain registration, budgeting, filing and payment processes",
-     "Assist clients in setting up budgeting or payment plans using the guidance videos and HMRC app"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-10-01T11:38:41.441Z"
    }
   },
   {
