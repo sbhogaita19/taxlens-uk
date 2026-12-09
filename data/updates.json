@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-08T23:31:08.198Z",
+ "generatedAt": "2026-12-09T19:01:00.071Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -72,8 +72,288 @@
    "label": "Other"
   }
  ],
- "count": 683,
+ "count": 691,
  "items": [
+  {
+   "id": "080ba8a87ff0d2c9",
+   "title": "HMRC email updates, videos and webinars for Self Assessment",
+   "url": "https://www.gov.uk/guidance/help-and-support-for-self-assessment",
+   "path": "/guidance/help-and-support-for-self-assessment",
+   "date": "2026-12-09T15:36:30Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Learn more about getting started with Self Assessment including registration, tax returns, tax bills and payments.",
+   "categories": [
+    "personal"
+   ],
+   "hasBody": true,
+   "changeNote": "A link to the 'HMRC videos and webinars for Making Tax Digital for Income Tax' page has been added",
+   "firstPublished": "2017-09-06T00:00:00+01:00",
+   "ai": {
+    "summary": "HMRC offers email updates, videos and webinars covering all aspects of Self Assessment, from registration and first returns to specific sections like self‑employment, property and foreign income, plus guidance on budgeting, payments and penalties. Resources are available live or recorded, with subscription options for individuals, businesses, employers and agents.",
+    "whoAffected": "Self‑employed individuals, small‑business owners, SMEs, owner‑managed businesses, landlords, employees with taxable benefits, and agents handling client tax affairs",
+    "effectiveDate": "2026-12-09",
+    "actions": [
+     "Subscribe to the HMRC help and support email service and set client topic preferences",
+     "Direct clients to relevant Self Assessment videos and webinars for their specific needs",
+     "Register clients for live webinars or provide recorded links for later viewing",
+     "Use the videos on budgeting, payments and penalties to help clients plan and avoid penalties"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-09T19:00:34.271Z"
+   }
+  },
+  {
+   "id": "2a794287436e510e",
+   "title": "Defer payment of Class 1 National Insurance contributions (CA72A)",
+   "url": "https://www.gov.uk/government/publications/national-insurance-application-for-deferment-of-payment-of-class-1-national-insurance-contributions-ca72a",
+   "path": "/government/publications/national-insurance-application-for-deferment-of-payment-of-class-1-national-insurance-contributions-ca72a",
+   "date": "2026-12-09T14:21:58Z",
+   "type": "form",
+   "source": "HMRC (GOV.UK)",
+   "description": "Apply to pay your National Insurance contributions at a later date.",
+   "categories": [
+    "nic"
+   ],
+   "hasBody": true,
+   "changeNote": "The 2027 to 2028 version of form CA72A and notes have been added. The 2025 to 2026 version of form CA72A and notes have been removed.",
+   "firstPublished": "2014-04-04T00:00:00+01:00",
+   "ai": {
+    "summary": "Form CA72A lets employers defer Class 1 National Insurance payments for the 2026‑27 or 2027‑28 tax years, provided they apply by 14 Feb 2027 or 14 Feb 2028 respectively, via post or the online service.",
+    "whoAffected": "Employers and other payers liable for Class 1 National Insurance contributions.",
+    "effectiveDate": "6 April 2026",
+    "actions": [
+     "Check which tax year (2026‑27 or 2027‑28) the client needs to defer NIC for and note the 14 Feb deadline.",
+     "Advise the client to complete the post form or use the online service after signing in.",
+     "If using the online service, ensure the client has or creates HMRC sign‑in details.",
+     "If a Welsh form is required, email HMRC to request it."
+    ],
+    "legislationRefs": [
+     "Class 1 National Insurance contributions",
+     "CA72A"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-09T19:00:38.317Z"
+   }
+  },
+  {
+   "id": "b889512ce18f9b28",
+   "title": "Have you had a new baby this Christmas? Don’t miss out on your Child Benefit",
+   "url": "https://www.gov.uk/government/news/have-you-had-a-new-baby-this-christmas-dont-miss-out-on-your-child-benefit",
+   "path": "/government/news/have-you-had-a-new-baby-this-christmas-dont-miss-out-on-your-child-benefit",
+   "date": "2026-12-09T10:13:50Z",
+   "type": "press_release",
+   "source": "HMRC (GOV.UK)",
+   "description": "New parents encouraged to claim Child Benefit now to get payments in time for Christmas.",
+   "categories": [
+    "general"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-09T10:13:50+00:00",
+   "ai": {
+    "summary": "HMRC urges new parents to claim Child Benefit immediately via the app or online to receive payments before Christmas, noting back‑dating limits and potential high‑income charges. Prompt claims also secure NI credits and proof for other benefits.",
+    "whoAffected": "Parents or carers with a newborn (especially those with babies born in December), including self‑employed and high‑income earners who may face the High Income Child Benefit Charge",
+    "effectiveDate": "2026-12-09",
+    "actions": [
+     "Advise clients to submit a Child Benefit claim now using the free HMRC app or online service",
+     "Collect required documents: birth/adoption certificate, bank details, and NI numbers for parent and partner",
+     "Check if either parent’s income exceeds £60,000 and inform them about the High Income Child Benefit Charge and the PAYE digital service option",
+     "Explain the NI credit benefits and how the Child Benefit Award Notice can support other benefit claims"
+    ],
+    "legislationRefs": [
+     "High Income Child Benefit Charge ( HICBC )",
+     "HICBC PAYE digital service",
+     "Self Assessment tax return"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-09T19:00:41.472Z"
+   }
+  },
+  {
+   "id": "fbdf6af629432f1e",
+   "title": "Offshore penalties reform",
+   "url": "https://www.gov.uk/government/consultations/offshore-penalties-reform",
+   "path": "/government/consultations/offshore-penalties-reform",
+   "date": "2026-12-09T10:07:34Z",
+   "type": "open_consultation",
+   "source": "HMRC (GOV.UK)",
+   "description": "Seeking views on options to reform offshore tax penalties so they remain effective, proportionate and fit for today's compliance environment.",
+   "categories": [
+    "compliance"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-09T10:07:35+00:00",
+   "ai": {
+    "summary": "Consultation on reforming offshore tax penalties for inaccuracies, failures to notify and late returns, targeting those with offshore interests and tax compliance professionals.",
+    "whoAffected": "Taxpayers with offshore interests, tax advisers, representative bodies, businesses, legal and accountancy professionals, and others interested in tax compliance",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Monitor the consultation and note key reform proposals",
+     "Review clients' offshore filing and penalty exposure",
+     "Prepare briefing notes for affected clients",
+     "Consider submitting feedback on proposed changes"
+    ],
+    "legislationRefs": [],
+    "relevance": "medium",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-09T19:00:44.090Z"
+   }
+  },
+  {
+   "id": "e14c11c3e9bf1004",
+   "title": "Employer Bulletin: December 2026",
+   "url": "https://www.gov.uk/government/publications/employer-bulletin-december-2026",
+   "path": "/government/publications/employer-bulletin-december-2026",
+   "date": "2026-12-09T10:00:01Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "A bi-monthly magazine for employers and agents that gives up-to-date information on payroll topics. ",
+   "categories": [
+    "paye"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-09T10:00:01+00:00",
+   "ai": {
+    "summary": "The December 2026 Employer Bulletin outlines new payroll guidance, open registration for tax adviser status, updates to benefits‑in‑kind payrolling, upcoming Employment Rights Act 2025 changes from 1 Jan 2027, tax refund claims and festive starter support, and how to sign up for HMRC email alerts.",
+    "whoAffected": "Employers and payroll agents, including SMEs and owner‑managed businesses",
+    "effectiveDate": "1 January 2027",
+    "actions": [
+     "Register for HMRC’s employer email alert service to receive future bulletins",
+     "Review the Guidelines for Compliance (GfC22) to prevent payroll errors and RTI disputed charges",
+     "Update clients on the mandatory payrolling of benefits in kind guidance",
+     "Advise clients of the Employment Rights Act 2025 changes effective 1 Jan 2027 and prepare compliance measures"
+    ],
+    "legislationRefs": [
+     "Employment Rights Act 2025"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-09T19:00:47.599Z"
+   }
+  },
+  {
+   "id": "4aaae771186cd4c1",
+   "title": "Research into awareness of MTD and campaign effectiveness",
+   "url": "https://www.gov.uk/government/publications/research-into-awareness-of-mtd-and-campaign-effectiveness",
+   "path": "/government/publications/research-into-awareness-of-mtd-and-campaign-effectiveness",
+   "date": "2026-12-09T09:30:00Z",
+   "type": "research",
+   "source": "HMRC (GOV.UK)",
+   "description": "Quantitative research with customers to understand awareness and preparedness for Making Tax Digital whilst evaluating the impact of HMRC's campaign.",
+   "categories": [
+    "mtd"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-09T09:30:00+00:00",
+   "ai": {
+    "summary": "Research shows HMRC surveyed ~800 sole traders and landlords (£50k+ turnover) in Dec 2025, Mar 2026 and Jun 2026 to gauge awareness and readiness for Making Tax Digital for Income Tax ahead of the first mandation phase in April 2026.",
+    "whoAffected": "Sole traders and landlords with annual turnover above £50,000",
+    "effectiveDate": "April 2026",
+    "actions": [
+     "Check each client’s awareness of Making Tax Digital requirements",
+     "Confirm that clients above the £50,000 turnover threshold are preparing for the April 2026 mandation",
+     "Review HMRC’s communications campaign messages with clients",
+     "Develop a compliance timetable to meet the first phase deadline"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-09T19:00:50.780Z"
+   }
+  },
+  {
+   "id": "d9587d2f4c8a8161",
+   "title": "MTD for Income Tax Baseline Survey (£50,000+) ",
+   "url": "https://www.gov.uk/government/publications/mtd-for-income-tax-baseline-survey-50000",
+   "path": "/government/publications/mtd-for-income-tax-baseline-survey-50000",
+   "date": "2026-12-09T09:30:00Z",
+   "type": "research",
+   "source": "HMRC (GOV.UK)",
+   "description": "Quantitative research with sole trader and landlords to evaluate the impact of Making Tax Digital for Income Tax",
+   "categories": [
+    "personal",
+    "selfemployed",
+    "mtd"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-09T09:30:00+00:00",
+   "ai": {
+    "summary": "Making Tax Digital for Income Tax will require sole traders and landlords earning over £50,000 to keep digital records and send regular updates to HMRC before filing their annual return, becoming mandatory in 2026.",
+    "whoAffected": "Sole traders and landlords with annual income above £50,000",
+    "effectiveDate": "2026",
+    "actions": [
+     "Advise clients to switch to MTD‑compatible accounting software",
+     "Set up processes for regular digital record‑keeping and HMRC updates",
+     "Schedule periodic checks to ensure compliance before the 2026 deadline",
+     "Provide training or resources on submitting digital updates",
+     ""
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-09T19:00:53.572Z"
+   }
+  },
+  {
+   "id": "60e1af6cbe0e906b",
+   "title": "MTD for Income Tax Baseline Survey (£30,000 to £50,000)",
+   "url": "https://www.gov.uk/government/publications/mtd-for-income-tax-baseline-survey-30000-to-50000",
+   "path": "/government/publications/mtd-for-income-tax-baseline-survey-30000-to-50000",
+   "date": "2026-12-09T09:30:00Z",
+   "type": "research",
+   "source": "HMRC (GOV.UK)",
+   "description": "Quantitative research with sole trader and landlords to understand current record keeping practices, perceptions of MTD, and wider benefits.  ",
+   "categories": [
+    "personal",
+    "selfemployed",
+    "mtd"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-09T09:30:00+00:00",
+   "ai": {
+    "summary": "MTD for Income Tax will require sole traders and landlords with turnover £30‑50k to send regular digital updates to HMRC before filing their return, with the mandate starting in April 2027. A survey of 1,525 such taxpayers was conducted in 2026.",
+    "whoAffected": "Sole traders and landlords with an annual turnover between £30,000 and £50,000.",
+    "effectiveDate": "April 2027",
+    "actions": [
+     "Advise clients to adopt MTD‑compatible software for regular updates",
+     "Review current record‑keeping practices and align them with digital requirements",
+     "Set up a schedule for submitting updates to HMRC throughout the tax year",
+     "Inform clients of the April 2027 mandation deadline and prepare them early"
+    ],
+    "legislationRefs": [
+     "Making Tax Digital (MTD) for Income Tax"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-09T19:00:57.015Z"
+   }
+  },
+  {
+   "id": "937168069ac25859",
+   "title": "Software developers supporting presentation of goods notifications",
+   "url": "https://www.gov.uk/guidance/software-developers-supporting-presentation-of-goods-notifications",
+   "path": "/guidance/software-developers-supporting-presentation-of-goods-notifications",
+   "date": "2026-12-09T08:44:29Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Find software developers that can provide software to let you submit presentation of goods notifications for the safety and security process when goods arrive in Northern Ireland.",
+   "categories": [
+    "general"
+   ],
+   "hasBody": true,
+   "changeNote": "Contact details in the 'CustomsLink Ltd' and 'Get added to this list if you’re a software developer’ sections have been updated.",
+   "firstPublished": "2026-01-13T00:00:00+00:00"
+  },
   {
    "id": "4fd6f4defbc0fe30",
    "title": "HMRC email updates, videos and webinars for money laundering supervision",
@@ -239,37 +519,6 @@
     "relevance": "low",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-12-08T16:44:35.948Z"
-   }
-  },
-  {
-   "id": "080ba8a87ff0d2c9",
-   "title": "HMRC email updates, videos and webinars for Self Assessment",
-   "url": "https://www.gov.uk/guidance/help-and-support-for-self-assessment",
-   "path": "/guidance/help-and-support-for-self-assessment",
-   "date": "2026-12-08T09:42:15Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "Learn more about getting started with Self Assessment including registration, tax returns, tax bills and payments.",
-   "categories": [
-    "personal"
-   ],
-   "hasBody": true,
-   "changeNote": "Youtube video for ‘Understand your Self Assessment statement’ has been updated. Youtube videos for ‘Use the HMRC app to make a Self Assessment payment’, ‘Set up a Time to Pay arrangement online for Self Assessment’ and ‘How to store your National Insurance number to your Apple or Google wallet’ have been removed.",
-   "firstPublished": "2017-09-06T00:00:00+01:00",
-   "ai": {
-    "summary": "HMRC offers an email subscription service and a range of free YouTube videos and live or recorded webinars covering all aspects of Self Assessment, from registration and filing to budgeting, payments and specific sections for self‑employment, property and foreign income.",
-    "whoAffected": "Individuals, businesses, employers, agents and self‑employed persons who need to register for, complete or manage a Self Assessment tax return",
-    "effectiveDate": "Not stated in source",
-    "actions": [
-     "Subscribe to the HMRC help‑and‑support email service for clients and set their topic preferences",
-     "Direct clients to relevant YouTube videos for step‑by‑step guidance on registration, filing and payments",
-     "Register clients for live webinars that match their Self Assessment stage (e.g., first return, self‑employment, property)",
-     "Use recorded webinars and videos as teaching tools when advising clients on record‑keeping, budgeting and dealing with penalties"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-12-08T23:31:06.699Z"
    }
   },
   {
