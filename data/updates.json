@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-10T02:57:08.466Z",
+ "generatedAt": "2026-12-10T20:55:03.271Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -72,8 +72,374 @@
    "label": "Other"
   }
  ],
- "count": 691,
+ "count": 700,
  "items": [
+  {
+   "id": "74fa9c32e8bb72f7",
+   "title": "Manage your Companies House credit account",
+   "url": "https://www.gov.uk/guidance/manage-your-companies-house-credit-account",
+   "path": "/guidance/manage-your-companies-house-credit-account",
+   "date": "2026-12-10T17:20:00Z",
+   "type": "detailed_guide",
+   "source": "Companies House (GOV.UK)",
+   "description": "How to access and manage your Companies House credit account using our online eBilling service.",
+   "categories": [
+    "reporting"
+   ],
+   "hasBody": true,
+   "changeNote": "Account numbers starting with 002 are no longer used.",
+   "firstPublished": "2019-06-19T09:52:00+01:00",
+   "ai": {
+    "summary": "Companies House now provides eBilling, letting you view invoices online and manage your account. Register with name, email, password and latest invoice details, use lower‑case email to log in, and contact enquiries@companieshouse.gov.uk if locked.",
+    "whoAffected": "Businesses that have a Companies House credit account (including SMEs and owner‑managed firms)",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Advise clients to register for eBilling using their name, email, password and details from the latest invoice",
+     "Tell clients to always log in with their email address in lower case",
+     "If a client’s account is locked, have them email enquiries@companieshouse.gov.uk with their 8‑digit account number",
+     "Remind clients to check their email for notifications when a new invoice is available"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-10T20:54:26.413Z"
+   }
+  },
+  {
+   "id": "6459679e2258e3e5",
+   "title": "New UK-India mayoral partnership for West Midlands to bring investment and growth",
+   "url": "https://www.gov.uk/government/news/new-uk-india-mayoral-partnership-for-west-midlands-to-bring-investment-and-growth",
+   "path": "/government/news/new-uk-india-mayoral-partnership-for-west-midlands-to-bring-investment-and-growth",
+   "date": "2026-12-10T16:14:58Z",
+   "type": "news_story",
+   "source": "HM Treasury (GOV.UK)",
+   "description": "First ever partnership between The West Midlands and Gujarat announced during Chancellor’s visit as devolution plays key role in international diplomacy.",
+   "categories": [
+    "selfemployed"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-10T16:14:58+00:00",
+   "ai": {
+    "summary": "The West Midlands and Gujarat have formed a mayoral partnership to boost trade, investment and jobs, focusing on sectors like advanced manufacturing, batteries, life sciences and creative industries, building on the UK‑India Free Trade Agreement.",
+    "whoAffected": "SMEs, larger businesses and investors in the West Midlands, Liverpool City Region and other UK regions seeking trade and investment links with Indian states such as Gujarat and Bengaluru",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Brief clients on new UK‑India partnership opportunities and relevant sectors",
+     "Assess clients' readiness for cross‑border investment or export to Gujarat/Bengaluru",
+     "Advise on tax and regulatory implications under the UK‑India Free Trade Agreement",
+     "Link clients with regional trade missions, business networks or university collaborations"
+    ],
+    "legislationRefs": [
+     "UK-India Free Trade Agreement",
+     "14th Economic and Financial Dialogue"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-10T20:54:29.306Z"
+   }
+  },
+  {
+   "id": "d8b8964d55975ed2",
+   "title": "Filing your Companies House accounts",
+   "url": "https://www.gov.uk/government/publications/filing-your-companies-house-accounts",
+   "path": "/government/publications/filing-your-companies-house-accounts",
+   "date": "2026-12-10T16:02:18Z",
+   "type": "guidance",
+   "source": "Companies House (GOV.UK)",
+   "description": "How to prepare and file annual accounts with Companies House for your UK registered company.",
+   "categories": [
+    "reporting"
+   ],
+   "hasBody": true,
+   "changeNote": "You can now file revised community interest company (CIC) accounts using the online service to file package accounts with Companies House.",
+   "firstPublished": "2014-08-01T00:00:00+01:00",
+   "ai": {
+    "summary": "All UK‑registered companies must file annual accounts with Companies House. The online filing service closed on 31 Mar 2026, so future filings require commercial software. Certain iXBRL package accounts (e.g., CIC, group, audit‑exempt) can be submitted via software in ZIP format.",
+    "whoAffected": "All UK‑registered companies – trading, dormant, micro, small, medium, large, community interest companies and their owners or advisers",
+    "effectiveDate": "31 March 2026",
+    "actions": [
+     "Confirm each client has their company authentication code",
+     "Advise clients to use approved commercial software for filing accounts",
+     "Identify if the client needs to file iXBRL package accounts and ensure software can produce the required ZIP file",
+     "Monitor filing deadlines to avoid penalties"
+    ],
+    "legislationRefs": [
+     "section 400",
+     "section 401"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-10T20:54:32.472Z"
+   }
+  },
+  {
+   "id": "106091aa5b7466c2",
+   "title": "Find out if you can get an exemption from Making Tax Digital for Income Tax",
+   "url": "https://www.gov.uk/guidance/find-out-if-you-can-get-an-exemption-from-making-tax-digital-for-income-tax",
+   "path": "/guidance/find-out-if-you-can-get-an-exemption-from-making-tax-digital-for-income-tax",
+   "date": "2026-12-10T14:56:45Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Check if you can get an exemption from Making Tax Digital for Income Tax and how it applies.",
+   "categories": [
+    "personal",
+    "selfemployed",
+    "mtd"
+   ],
+   "hasBody": true,
+   "changeNote": "Information about exemptions mentioned at Autumn Budget 2026 have been added.",
+   "firstPublished": "2021-09-23T00:00:00+01:00",
+   "ai": {
+    "summary": "Exemptions from Making Tax Digital for Income Tax include qualifying care relief, non‑UK resident entertainers, lack of digital service, low income, no NI number, certain trusts, role‑based cases and specific SA form claims, with some automatic until April 2027 and others permanent.",
+    "whoAffected": "SMEs, owner‑managed businesses and self‑employed individuals who meet any listed exemption criteria such as low‑income earners, carers, non‑resident entertainers, digitally excluded persons, partnerships, trusts, personal representatives or those with relevant SA form claims.",
+    "effectiveDate": "2026 to 2027 tax year (temporary exemptions) and permanent where specified",
+    "actions": [
+     "Review each client’s situation against automatic exemption criteria (e.g., qualifying income ≤£20,000, no NI number, qualifying care relief).",
+     "Check the client’s 2024‑2025 Self Assessment return for the SA form pages or claims that grant exemption until April 2027.",
+     "If exemption is not automatic, help the client apply for a digitally‑excluded exemption, providing required evidence.",
+     "Remind clients to continue filing Self Assessment returns and monitor changes (income, residence, digital capability) that could end the exemption."
+    ],
+    "legislationRefs": [
+     "SA700",
+     "SA900",
+     "SA103L",
+     "SA104",
+     "SA107",
+     "SA109",
+     "SA102M"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-10T20:54:36.318Z"
+   }
+  },
+  {
+   "id": "1ace804503660064",
+   "title": "Check if a business is registered for money laundering supervision",
+   "url": "https://www.gov.uk/guidance/money-laundering-regulations-supervised-business-register",
+   "path": "/guidance/money-laundering-regulations-supervised-business-register",
+   "date": "2026-12-10T12:46:06Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Find out if a business has registered with HMRC under the money laundering regulations and report them if they have not.",
+   "categories": [
+    "general"
+   ],
+   "hasBody": true,
+   "changeNote": "The Supervised Business Register has been updated.",
+   "firstPublished": "2014-05-23T00:00:00+01:00",
+   "ai": {
+    "summary": "The Supervised Business Register lists businesses registered with HMRC for money‑laundering supervision. Check the register to confirm a business’s status; unregistered businesses can be reported to HMRC.",
+    "whoAffected": "Businesses that must register for supervision under the money laundering regulations and anyone checking their registration status, such as accountants and other parties dealing with them",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Search the Supervised Business Register to verify a business’s registration",
+     "If the business is not listed, contact the business directly to confirm its registration status",
+     "If the business should be registered but is not, report it to HMRC as tax fraud or avoidance",
+     "Advise clients to register for supervision to receive guidance on money‑laundering, terrorist finance and proliferation financing risks"
+    ],
+    "legislationRefs": [
+     "money laundering regulations"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-10T20:54:40.585Z"
+   }
+  },
+  {
+   "id": "d61342569674f695",
+   "title": "HMRC email updates, videos and webinars for the Construction Industry Scheme",
+   "url": "https://www.gov.uk/guidance/help-and-support-for-the-construction-industry-scheme",
+   "path": "/guidance/help-and-support-for-the-construction-industry-scheme",
+   "date": "2026-12-10T12:05:43Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Learn more about paying tax and record keeping for the Construction Industry Scheme if you're a contractor or subcontractor.",
+   "categories": [
+    "personal"
+   ],
+   "hasBody": true,
+   "changeNote": "The Youtube video for ‘How to store your National Insurance number to your Apple or Google wallet’ has been removed.",
+   "firstPublished": "2017-09-01T00:00:00+01:00"
+  },
+  {
+   "id": "b1b9d17b1092e0da",
+   "title": "Exploring customer perceptions of incentivising HMRC app use",
+   "url": "https://www.gov.uk/government/publications/exploring-customer-perceptions-of-incentivising-hmrc-app-use",
+   "path": "/government/publications/exploring-customer-perceptions-of-incentivising-hmrc-app-use",
+   "date": "2026-12-10T11:00:03Z",
+   "type": "research",
+   "source": "HMRC (GOV.UK)",
+   "description": "Quantitative research exploring customer perceptions of a hypothetical cash prize draw to encourage engagement with the HMRC app.",
+   "categories": [
+    "general"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-10T11:00:03+00:00"
+  },
+  {
+   "id": "f0b7e4c62cb790f3",
+   "title": "HMRC Stakeholder Research 2026",
+   "url": "https://www.gov.uk/government/publications/hmrc-stakeholder-research-2026",
+   "path": "/government/publications/hmrc-stakeholder-research-2026",
+   "date": "2026-12-10T10:00:00Z",
+   "type": "research",
+   "source": "HMRC (GOV.UK)",
+   "description": "This report describes the main findings from HMRC's annual stakeholder research.",
+   "categories": [
+    "general"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-10T10:00:00+00:00",
+   "ai": {
+    "summary": "HMRC uses stakeholder research to gauge core stakeholders’ experience, perceptions, awareness and views of its engagement, helping assess its communications.",
+    "whoAffected": "Core stakeholders interacting with HMRC",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Review HMRC stakeholder research reports regularly",
+     "Use insights to understand client perceptions of HMRC",
+     "Adjust client communication strategies based on research findings",
+     "Provide feedback to HMRC on stakeholder experience where appropriate"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-10T20:54:47.306Z"
+   }
+  },
+  {
+   "id": "df10b42a381d1de2",
+   "title": "Ceased or suspended Authorised Corporate Service Providers (ACSPs)",
+   "url": "https://www.gov.uk/government/publications/ceased-or-suspended-authorised-corporate-service-providers-acsps",
+   "path": "/government/publications/ceased-or-suspended-authorised-corporate-service-providers-acsps",
+   "date": "2026-12-10T09:37:14Z",
+   "type": "guidance",
+   "source": "Companies House (GOV.UK)",
+   "description": "This list includes details of businesses and sole traders that have had their ACSP status either suspended or ceased (removed).",
+   "categories": [
+    "reporting",
+    "agents"
+   ],
+   "hasBody": true,
+   "changeNote": "Updated ceased and suspended list of ACSPs.",
+   "firstPublished": "2025-10-10T00:00:00+01:00"
+  },
+  {
+   "id": "89234ab4a254c6f0",
+   "title": "List of Authorised Corporate Service Providers (ACSPs)",
+   "url": "https://www.gov.uk/government/publications/list-of-authorised-corporate-service-providers-acsps",
+   "path": "/government/publications/list-of-authorised-corporate-service-providers-acsps",
+   "date": "2026-12-10T09:36:59Z",
+   "type": "guidance",
+   "source": "Companies House (GOV.UK)",
+   "description": "This list includes details of businesses and sole traders that have registered as an Authorised Corporate Service Provider (ACSP). This is also known as an authorised agent.",
+   "categories": [
+    "reporting",
+    "agents"
+   ],
+   "hasBody": true,
+   "changeNote": "Updated list of ACSPs.",
+   "firstPublished": "2025-10-31T00:00:00+00:00"
+  },
+  {
+   "id": "99e3e1f27ef3d8ca",
+   "title": "Awareness and understanding of National Insurance rules for temporary overseas workers",
+   "url": "https://www.gov.uk/government/publications/awareness-and-understanding-of-national-insurance-rules-for-temporary-overseas-workers",
+   "path": "/government/publications/awareness-and-understanding-of-national-insurance-rules-for-temporary-overseas-workers",
+   "date": "2026-12-10T09:30:07Z",
+   "type": "research",
+   "source": "HMRC (GOV.UK)",
+   "description": "This research explores how UK businesses manage National Insurance and social security obligations when employees work temporarily overseas, including their awareness and understanding of the relevant rules and the challenges they face in meeting their obligations. ",
+   "categories": [
+    "nic"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-10T09:30:07+00:00"
+  },
+  {
+   "id": "967796a1308c6d3f",
+   "title": "Education Campaign Tracking research report",
+   "url": "https://www.gov.uk/government/publications/education-campaign-tracking-research-report",
+   "path": "/government/publications/education-campaign-tracking-research-report",
+   "date": "2026-12-10T09:30:06Z",
+   "type": "research",
+   "source": "HMRC (GOV.UK)",
+   "description": "Research to evaluate the effectiveness of the 2026 Education Communication advertising campaign. ",
+   "categories": [
+    "iht"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-10T09:30:06+00:00",
+   "ai": {
+    "summary": "HMRC commissioned YouGov to research the 2026 Education Communication advertising campaign, measuring its impact on awareness, trust of the Tax Confident website, and basic tax knowledge among the general public, pensioners and small business leaders.",
+    "whoAffected": "Small business leaders (owner‑managed businesses), pensioners and the general public",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Review the YouGov research findings on campaign effectiveness",
+     "Assess clients' awareness and trust of the Tax Confident website",
+     "Evaluate clients' understanding of basic tax information as measured in the study",
+     "Apply identified learnings to advise on future tax communication strategies"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-10T20:54:55.232Z"
+   }
+  },
+  {
+   "id": "38ade9034e5de7d5",
+   "title": "Digital Channel Shift campaign tracking report 2025 to 2026 ",
+   "url": "https://www.gov.uk/government/publications/digital-channel-shift-campaign-tracking-report-2025-to-2026",
+   "path": "/government/publications/digital-channel-shift-campaign-tracking-report-2025-to-2026",
+   "date": "2026-12-10T09:30:06Z",
+   "type": "research",
+   "source": "HMRC (GOV.UK)",
+   "description": "Research to evaluate the effectiveness of the 2025 to 2026 Digital Channel Shift advertising campaign. ",
+   "categories": [
+    "general"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-10T09:30:06+00:00"
+  },
+  {
+   "id": "c43f5886998fbc34",
+   "title": "Income Tax: company car tax rates for 2030 to 2031",
+   "url": "https://www.gov.uk/government/publications/income-tax-company-car-tax-rates-for-2030-to-2031",
+   "path": "/government/publications/income-tax-company-car-tax-rates-for-2030-to-2031",
+   "date": "2026-12-10T09:13:24Z",
+   "type": "policy_paper",
+   "source": "HMRC (GOV.UK)",
+   "description": "This tax information and impact note is about changes to the appropriate percentage used to calculate company car tax for tax years 2030 to 2031.",
+   "categories": [
+    "personal",
+    "budget"
+   ],
+   "hasBody": true,
+   "changeNote": "This guidance has been updated to only show the changes to company car tax rates for the tax year 2030 to 2031. The maximum percentage increase amount has also been updated.",
+   "firstPublished": "2026-10-28T17:34:00+00:00"
+  },
+  {
+   "id": "d21dc43c14e9a042",
+   "title": "How VAT affects charities (VAT Notice 701/1)",
+   "url": "https://www.gov.uk/guidance/how-vat-affects-charities-notice-7011",
+   "path": "/guidance/how-vat-affects-charities-notice-7011",
+   "date": "2026-12-10T08:42:58Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Find out what a charity is, how VAT affects charities, how to treat a charity's income for VAT and what VAT reliefs a charity can get on what it buys.",
+   "categories": [
+    "vat"
+   ],
+   "hasBody": true,
+   "changeNote": "Information has been updated within section 1.1, section 6.1.4, and section 10.2 to confirm that charities should contact the VAT general enquiries team for VAT enquiries.",
+   "firstPublished": "2014-10-28T00:00:00+00:00"
+  },
   {
    "id": "080ba8a87ff0d2c9",
    "title": "HMRC email updates, videos and webinars for Self Assessment",
@@ -179,7 +545,7 @@
    "title": "Offshore penalties reform",
    "url": "https://www.gov.uk/government/consultations/offshore-penalties-reform",
    "path": "/government/consultations/offshore-penalties-reform",
-   "date": "2026-12-09T10:07:34Z",
+   "date": "2026-12-09T10:07:00Z",
    "type": "open_consultation",
    "source": "HMRC (GOV.UK)",
    "description": "Seeking views on options to reform offshore tax penalties so they remain effective, proportionate and fit for today's compliance environment.",
@@ -188,22 +554,7 @@
    ],
    "hasBody": true,
    "changeNote": "First published.",
-   "firstPublished": "2026-12-09T10:07:35+00:00",
-   "ai": {
-    "summary": "Consultation on reforming offshore tax penalties for inaccuracies, failures to notify and late returns, targeting those with offshore interests and tax compliance professionals.",
-    "whoAffected": "Taxpayers with offshore interests, tax advisers, representative bodies, businesses, legal and accountancy professionals, and others interested in tax compliance",
-    "effectiveDate": "Not stated in source",
-    "actions": [
-     "Monitor the consultation and note key reform proposals",
-     "Review clients' offshore filing and penalty exposure",
-     "Prepare briefing notes for affected clients",
-     "Consider submitting feedback on proposed changes"
-    ],
-    "legislationRefs": [],
-    "relevance": "medium",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-12-09T19:00:44.090Z"
-   }
+   "firstPublished": "2026-12-09T10:07:35+00:00"
   },
   {
    "id": "e14c11c3e9bf1004",
@@ -910,70 +1261,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-12-04T20:47:04.744Z"
-   }
-  },
-  {
-   "id": "89234ab4a254c6f0",
-   "title": "List of Authorised Corporate Service Providers (ACSPs)",
-   "url": "https://www.gov.uk/government/publications/list-of-authorised-corporate-service-providers-acsps",
-   "path": "/government/publications/list-of-authorised-corporate-service-providers-acsps",
-   "date": "2026-12-03T15:45:34Z",
-   "type": "guidance",
-   "source": "Companies House (GOV.UK)",
-   "description": "This list includes details of businesses and sole traders that have registered as an Authorised Corporate Service Provider (ACSP). This is also known as an authorised agent.",
-   "categories": [
-    "reporting",
-    "agents"
-   ],
-   "hasBody": true,
-   "changeNote": "Updated list of ACSPs.",
-   "firstPublished": "2025-10-31T00:00:00+00:00",
-   "ai": {
-    "summary": "ACSPs are agents like accountants or solicitors registered with Companies House to act for clients. They must be supervised by a UK AML supervisory body. Practices should verify agents are on the current list, not ceased or suspended, and assess their reputation, services and fees.",
-    "whoAffected": "SMEs, owner‑managed businesses and self‑employed clients who use accountants, solicitors or other agents to file or complete Companies House activities",
-    "effectiveDate": "2026-12-03",
-    "actions": [
-     "Check the ACSP is on the official list and not listed as ceased or suspended",
-     "Confirm the ACSP is supervised by a UK AML supervisory body",
-     "Research the agent’s reputation, services, fees and terms before recommending",
-     "Advise clients to follow Companies House guidance on identity verification when using an ACSP"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-12-04T05:58:22.766Z"
-   }
-  },
-  {
-   "id": "df10b42a381d1de2",
-   "title": "Ceased or suspended Authorised Corporate Service Providers (ACSPs)",
-   "url": "https://www.gov.uk/government/publications/ceased-or-suspended-authorised-corporate-service-providers-acsps",
-   "path": "/government/publications/ceased-or-suspended-authorised-corporate-service-providers-acsps",
-   "date": "2026-12-03T15:45:21Z",
-   "type": "guidance",
-   "source": "Companies House (GOV.UK)",
-   "description": "This list includes details of businesses and sole traders that have had their ACSP status either suspended or ceased (removed).",
-   "categories": [
-    "reporting",
-    "agents"
-   ],
-   "hasBody": true,
-   "changeNote": "Updated ceased and suspended list of ACSPs.",
-   "firstPublished": "2025-10-10T00:00:00+01:00",
-   "ai": {
-    "summary": "The UK regulator can suspend an ACSP while investigating AML supervision, Companies House filings, or identity verification, and can cease an ACSP if it withdraws or breaches legal duties. The list of ceased or suspended ACSPs is refreshed every two weeks.",
-    "whoAffected": "Authorised Corporate Service Providers (ACSPs) – businesses and sole traders – and their SME/owner‑managed clients",
-    "effectiveDate": "2026-12-03T15:45:21Z",
-    "actions": [
-     "Check the published ceased/suspended ACSP list regularly (at least every two weeks)",
-     "Advise clients to confirm their ACSP is active before relying on its services",
-     "If an ACSP is suspended or ceased, recommend an alternative compliant provider",
-     "Document any changes in ACSP status for client records"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-12-04T05:58:25.798Z"
    }
   },
   {
@@ -1732,37 +2019,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-12-01T23:54:29.214Z"
-   }
-  },
-  {
-   "id": "1ace804503660064",
-   "title": "Check if a business is registered for money laundering supervision",
-   "url": "https://www.gov.uk/guidance/money-laundering-regulations-supervised-business-register",
-   "path": "/guidance/money-laundering-regulations-supervised-business-register",
-   "date": "2026-12-01T10:15:39Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "Find out if a business has registered with HMRC under the money laundering regulations and report them if they have not.",
-   "categories": [
-    "general"
-   ],
-   "hasBody": true,
-   "changeNote": "The Supervised Business Register has been updated.",
-   "firstPublished": "2014-05-23T00:00:00+01:00",
-   "ai": {
-    "summary": "The HMRC Supervised Business Register lists businesses registered for money‑laundering supervision. Practices should check the register for clients or partners, note possible delays, contact businesses not listed, and report unregistered entities to HMRC.",
-    "whoAffected": "SMEs, owner‑managed businesses and self‑employed individuals who need to verify whether a counterparties or service providers are registered for money‑laundering supervision",
-    "effectiveDate": "2026-12-01",
-    "actions": [
-     "Search the HMRC Supervised Business Register for the business name or registration number",
-     "If the business is not found, contact the business directly to confirm its registration status",
-     "If the business should be registered but is not, advise the client to report it to HMRC",
-     "Record the check and any communications for client files"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-12-02T10:47:31.231Z"
    }
   },
   {
@@ -5114,50 +5370,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-11-12T13:47:00.197Z"
-   }
-  },
-  {
-   "id": "106091aa5b7466c2",
-   "title": "Find out if you can get an exemption from Making Tax Digital for Income Tax",
-   "url": "https://www.gov.uk/guidance/find-out-if-you-can-get-an-exemption-from-making-tax-digital-for-income-tax",
-   "path": "/guidance/find-out-if-you-can-get-an-exemption-from-making-tax-digital-for-income-tax",
-   "date": "2026-11-12T11:02:14Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "Check if you can get an exemption from Making Tax Digital for Income Tax and how it applies.",
-   "categories": [
-    "personal",
-    "selfemployed",
-    "mtd"
-   ],
-   "hasBody": true,
-   "changeNote": "The guidance has been updated to say if you used the SA104 supplementary page to claim averaging relief in your 2024 to 2025 tax return, you are automatically exempt.",
-   "firstPublished": "2021-09-23T00:00:00+01:00",
-   "ai": {
-    "summary": "Exemptions from Making Tax Digital for Income Tax include automatic permanent ones (e.g., qualifying income ≤£20,000, no NI number, partnerships, certain trusts) and temporary ones (e.g., averaging or care relief claims in 2024‑25). Digitally excluded persons must apply, while others continue filing Self Assessment as normal.",
-    "whoAffected": "Self‑employed individuals, partners in partnerships, trustees, personal representatives, and anyone with qualifying income ≤£20,000 or without a National Insurance number, plus those who claimed specific reliefs or used certain SA supplementary pages in their 2024‑25 return.",
-    "effectiveDate": "2026‑2027 tax year (temporary exemptions last until April 2027; permanent exemptions apply unless circumstances change)",
-    "actions": [
-     "Check each client’s qualifying income and NI status to see if they qualify for the permanent automatic exemption",
-     "Review the client’s 2024‑25 Self Assessment return for SA103L, SA104, SA107, SA109, SA102M, averaging relief, qualifying care relief, Married Couple’s Allowance or Blind Person’s Allowance to confirm temporary or longer‑term exemption",
-     "If a client is digitally excluded, help them prepare and submit an exemption application, ensuring reasons are not among the excluded grounds listed by HMRC",
-     "For clients with a VAT exemption, confirm with HMRC that the same digital‑exclusion status applies to Income Tax and update records accordingly"
-    ],
-    "legislationRefs": [
-     "SA104",
-     "SA103L",
-     "SA700",
-     "SA900",
-     "SA107",
-     "SA109",
-     "SA102M",
-     "SA103",
-     "Married Couple’s Allowance",
-     "Blind Person’s Allowance"
-    ],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-12T13:47:03.750Z"
    }
   },
   {
@@ -11938,40 +12150,6 @@
    }
   },
   {
-   "id": "d8b8964d55975ed2",
-   "title": "Filing your Companies House accounts",
-   "url": "https://www.gov.uk/government/publications/filing-your-companies-house-accounts",
-   "path": "/government/publications/filing-your-companies-house-accounts",
-   "date": "2026-10-23T10:19:47Z",
-   "type": "guidance",
-   "source": "Companies House (GOV.UK)",
-   "description": "How to prepare and file annual accounts with Companies House for your UK registered company.",
-   "categories": [
-    "reporting"
-   ],
-   "hasBody": true,
-   "changeNote": "Following recommendations of the Small Business Regulatory Taskforce, the government has decided to pause implementing the requirement for small and micro entities to file profit and loss accounts with Companies House from April 2028. Removed all references from the guidance.",
-   "firstPublished": "2014-08-01T00:00:00+01:00",
-   "ai": {
-    "summary": "Companies must file annual accounts with Companies House each year, even if dormant. Filing must be done via commercial software; the online service ended 31 Mar 2026. Small and micro entities will not need to file profit‑and‑loss statements from Apr 2028.",
-    "whoAffected": "All UK‑registered companies, including dormant, small, micro, and larger entities that need to file annual accounts.",
-    "effectiveDate": "April 2028 (pause for small and micro entities)",
-    "actions": [
-     "Confirm the client has a valid company authentication code",
-     "Advise use of commercial filing software as the online service closed 31 Mar 2026",
-     "Check filing deadlines to avoid penalties",
-     "Inform small and micro entities that profit‑and‑loss accounts filing is paused from Apr 2028"
-    ],
-    "legislationRefs": [
-     "section 400",
-     "section 401"
-    ],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-10-23T17:03:59.121Z"
-   }
-  },
-  {
    "id": "b3c5d04eb52fbdae",
    "title": "Companies House update to accounts filing from April 2028",
    "url": "https://www.gov.uk/government/news/companies-house-update-to-accounts-filing-from-april-2028",
@@ -12468,41 +12646,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-10-19T18:43:19.746Z"
-   }
-  },
-  {
-   "id": "d21dc43c14e9a042",
-   "title": "How VAT affects charities (VAT Notice 701/1)",
-   "url": "https://www.gov.uk/guidance/how-vat-affects-charities-notice-7011",
-   "path": "/guidance/how-vat-affects-charities-notice-7011",
-   "date": "2026-10-19T10:45:15Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "Find out what a charity is, how VAT affects charities, how to treat a charity's income for VAT and what VAT reliefs a charity can get on what it buys.",
-   "categories": [
-    "vat"
-   ],
-   "hasBody": true,
-   "changeNote": "The guidance in ‘Charity acting as an agent’ within section 10 (Charity challenge events) has been updated to show the correct rate of VAT due from the charity as output tax.",
-   "firstPublished": "2014-10-28T00:00:00+00:00",
-   "ai": {
-    "summary": "VAT Notice 701/1 explains what qualifies as a charity, when charities must register for VAT, the categories of supplies (taxable, exempt, zero‑rated), reliefs on purchases, and rules for trading subsidiaries and VAT groups.",
-    "whoAffected": "Charities, their trading subsidiaries, businesses that supply to charities, charity fundraisers and users of charity services",
-    "effectiveDate": "2026-10-19T10:45:15Z",
-    "actions": [
-     "Confirm the organisation meets the statutory definition of a charity and has HMRC recognition",
-     "Check the charity’s taxable sales against the VAT registration threshold and advise on compulsory or voluntary registration",
-     "Identify which of the charity’s purchases qualify for VAT reliefs under Schedule 7A, 8 or 9 and ensure proper documentation",
-     "If the charity has a trading subsidiary, assess whether a VAT group registration is beneficial"
-    ],
-    "legislationRefs": [
-     "Value Added Tax Act 1994 Section 29A",
-     "Value Added Tax Act 1994 Section 30",
-     "Value Added Tax Act 1994 Section 31"
-    ],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-10-19T10:48:22.780Z"
    }
   },
   {
