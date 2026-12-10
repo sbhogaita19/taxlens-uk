@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-09T19:01:00.071Z",
+ "generatedAt": "2026-12-10T02:57:08.466Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -352,7 +352,22 @@
    ],
    "hasBody": true,
    "changeNote": "Contact details in the 'CustomsLink Ltd' and 'Get added to this list if you’re a software developer’ sections have been updated.",
-   "firstPublished": "2026-01-13T00:00:00+00:00"
+   "firstPublished": "2026-01-13T00:00:00+00:00",
+   "ai": {
+    "summary": "Businesses importing goods into Northern Ireland must submit a presentation of goods notification and can use listed software developers to do so; HMRC provides contact details but does not endorse any product.",
+    "whoAffected": "Importers of goods into Northern Ireland, including SMEs, owner‑managed businesses and self‑employed traders who need to submit presentation of goods notifications",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Identify clients who need to submit presentation of goods notifications when goods arrive in Northern Ireland",
+     "Provide the list of software developers with their contact details to the client",
+     "Explain that HMRC does not recommend any specific software and is not liable for issues",
+     "If the client is a software developer, advise them on the information required to be added to the list"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-10T02:57:06.965Z"
+   }
   },
   {
    "id": "4fd6f4defbc0fe30",
