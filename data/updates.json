@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-10T20:55:03.271Z",
+ "generatedAt": "2026-12-11T05:49:58.909Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -72,7 +72,7 @@
    "label": "Other"
   }
  ],
- "count": 700,
+ "count": 699,
  "items": [
   {
    "id": "74fa9c32e8bb72f7",
@@ -261,7 +261,22 @@
    ],
    "hasBody": true,
    "changeNote": "The Youtube video for ‘How to store your National Insurance number to your Apple or Google wallet’ has been removed.",
-   "firstPublished": "2017-09-01T00:00:00+01:00"
+   "firstPublished": "2017-09-01T00:00:00+01:00",
+   "ai": {
+    "summary": "HMRC offers email updates, webinars and video guides covering Self Assessment, the Construction Industry Scheme for contractors and subcontractors, and the VAT reverse charge. Resources help businesses understand registration, returns, deduction rates, record‑keeping and compliance requirements.",
+    "whoAffected": "Construction contractors, subcontractors, VAT‑registered construction businesses, self‑employed individuals and SMEs using the Construction Industry Scheme",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Subscribe to the HMRC help and support email service for updates",
+     "Register and attend relevant live or recorded webinars for CIS and VAT reverse charge guidance",
+     "Advise clients to watch the specific CIS contractor or subcontractor webinars to understand registration, returns and record‑keeping",
+     "Ensure clients apply the VAT reverse charge correctly on invoices and VAT returns"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-11T05:49:36.695Z"
+   }
   },
   {
    "id": "b1b9d17b1092e0da",
@@ -277,7 +292,22 @@
    ],
    "hasBody": true,
    "changeNote": "First published.",
-   "firstPublished": "2026-12-10T11:00:03+00:00"
+   "firstPublished": "2026-12-10T11:00:03+00:00",
+   "ai": {
+    "summary": "HMRC aims for 90% digital interactions by 2030 and researched how a cash‑prize incentive might boost HMRC app use, surveying 1,003 UK adults in June 2026.",
+    "whoAffected": "UK adults, including business owners and self‑employed who use or could use the HMRC app",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Inform clients about HMRC’s digital‑first strategy and the importance of using the HMRC app",
+     "Monitor client engagement with the app and encourage regular use",
+     "Stay updated on any future incentive schemes HMRC may introduce",
+     "Advise clients to keep contact details current to receive any potential communications about incentives"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-11T05:49:39.302Z"
+   }
   },
   {
    "id": "f0b7e4c62cb790f3",
@@ -325,7 +355,22 @@
    ],
    "hasBody": true,
    "changeNote": "Updated ceased and suspended list of ACSPs.",
-   "firstPublished": "2025-10-10T00:00:00+01:00"
+   "firstPublished": "2025-10-10T00:00:00+01:00",
+   "ai": {
+    "summary": "HMRC suspends ACSP status when under investigation or needing more AML, filing or identity info, and ceases it if the provider withdraws or breaches legal duties. The list of ceased or suspended ACSPs is refreshed bi‑weekly, with up to a two‑week lag for new changes.",
+    "whoAffected": "Authorised Corporate Service Providers (ACSPs) and their clients, including SMEs that use their services",
+    "effectiveDate": "2026-12-10",
+    "actions": [
+     "Check the HMRC ceased/suspended ACSP list at least every two weeks",
+     "Confirm an ACSP’s current status before recommending them to clients",
+     "If an ACSP is suspended, advise clients of the investigation risk and suggest alternatives",
+     "Record any status changes that affect client engagements"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-11T05:49:42.372Z"
+   }
   },
   {
    "id": "89234ab4a254c6f0",
@@ -342,7 +387,22 @@
    ],
    "hasBody": true,
    "changeNote": "Updated list of ACSPs.",
-   "firstPublished": "2025-10-31T00:00:00+00:00"
+   "firstPublished": "2025-10-31T00:00:00+00:00",
+   "ai": {
+    "summary": "ACSPs are accountants or solicitors registered with Companies House to act for clients, must be supervised by a UK AML supervisory body, and may appear on a list that can be incomplete or outdated. Check the ceased/suspended list and conduct due‑diligence before using them.",
+    "whoAffected": "SMEs, owner‑managed businesses and self‑employed individuals who need an agent to file or complete Companies House activities",
+    "effectiveDate": "2026-12-10",
+    "actions": [
+     "Check the ceased and suspended ACSP list before recommending an agent",
+     "Confirm the ACSP is supervised by a UK AML supervisory body",
+     "Research the ACSP’s reputation, services, fees and terms (e.g., via their website)",
+     "Advise clients to read Companies House guidance on using an ACSP for identity verification"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-11T05:49:45.193Z"
+   }
   },
   {
    "id": "99e3e1f27ef3d8ca",
@@ -358,7 +418,22 @@
    ],
    "hasBody": true,
    "changeNote": "First published.",
-   "firstPublished": "2026-12-10T09:30:07+00:00"
+   "firstPublished": "2026-12-10T09:30:07+00:00",
+   "ai": {
+    "summary": "Research shows UK businesses often lack awareness of Social Security Agreements, Certificates of Coverage and A1 certificates when employees work temporarily overseas, highlighting administrative challenges and a need for clearer guidance.",
+    "whoAffected": "UK businesses with temporary overseas workers and their agents, including SMEs and owner‑managed firms",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Check client awareness and understanding of Social Security Agreements, Certificates of Coverage and A1 certificates",
+     "Assess the frequency, duration and reasons for any temporary overseas assignments",
+     "Identify administrative processes and potential challenges in managing NI and social security contributions abroad",
+     "Direct clients to HMRC guidance and support for overseas working arrangements"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-11T05:49:47.763Z"
+   }
   },
   {
    "id": "967796a1308c6d3f",
@@ -405,7 +480,22 @@
    ],
    "hasBody": true,
    "changeNote": "First published.",
-   "firstPublished": "2026-12-10T09:30:06+00:00"
+   "firstPublished": "2026-12-10T09:30:06+00:00",
+   "ai": {
+    "summary": "HMRC commissioned YouGov to research the 2025‑26 Digital Channel Shift campaign, measuring its impact on customer awareness, perceived benefit, and intent to use digital services, plus channel effectiveness across four post‑campaign phases.",
+    "whoAffected": "HMRC customers (taxpayers)",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Advise clients to use HMRC digital services via GOV.UK or the HMRC app as first choice",
+     "Highlight the benefits of digital services to improve client awareness",
+     "Monitor HMRC updates on digital channel effectiveness for future guidance",
+     "Incorporate research findings when recommending digital compliance solutions"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-11T05:49:50.346Z"
+   }
   },
   {
    "id": "c43f5886998fbc34",
@@ -422,7 +512,22 @@
    ],
    "hasBody": true,
    "changeNote": "This guidance has been updated to only show the changes to company car tax rates for the tax year 2030 to 2031. The maximum percentage increase amount has also been updated.",
-   "firstPublished": "2026-10-28T17:34:00+00:00"
+   "firstPublished": "2026-10-28T17:34:00+00:00",
+   "ai": {
+    "summary": "Company car tax percentages rise by 1 percentage point for all emission bands, with a cap of a 40% increase for tax year 2030‑31.",
+    "whoAffected": "Employers providing company cars, including SMEs, owner‑managed businesses and self‑employed who offer vehicles to staff",
+    "effectiveDate": "Tax year 2030 to 2031",
+    "actions": [
+     "Check each client’s current company‑car percentage rates",
+     "Apply a 1‑percentage‑point increase to all emission bands",
+     "Ensure the increase does not exceed the 40% maximum cap",
+     "Notify clients of the higher taxable benefit and adjust payroll calculations"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-11T05:49:52.990Z"
+   }
   },
   {
    "id": "d21dc43c14e9a042",
@@ -554,7 +659,22 @@
    ],
    "hasBody": true,
    "changeNote": "First published.",
-   "firstPublished": "2026-12-09T10:07:35+00:00"
+   "firstPublished": "2026-12-09T10:07:35+00:00",
+   "ai": {
+    "summary": "The government is consulting on reforming offshore tax penalties for offshore inaccuracies, failures to notify and late returns, seeking views from taxpayers and professionals.",
+    "whoAffected": "Taxpayers with offshore tax affairs, tax advisers, professional bodies, businesses, legal and accountancy professionals, academics, civil society organisations and anyone involved in tax compliance and administration",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Review the consultation documents",
+     "Assess how proposed changes could affect your offshore clients",
+     "Prepare and submit your practice’s comments",
+     "Inform affected clients of the consultation and any potential impacts"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-11T05:49:57.408Z"
+   }
   },
   {
    "id": "e14c11c3e9bf1004",
@@ -21638,44 +21758,6 @@
    "categories": [
     "legislation"
    ]
-  },
-  {
-   "id": "fc6996a9a711bbb2",
-   "title": "Nine million pensioners to receive Winter Fuel Payments this winter",
-   "url": "https://www.gov.uk/government/news/nine-million-pensioners-to-receive-winter-fuel-payments-this-winter",
-   "path": "/government/news/nine-million-pensioners-to-receive-winter-fuel-payments-this-winter",
-   "date": "2025-06-08T23:00:00Z",
-   "type": "press_release",
-   "source": "HM Treasury (GOV.UK)",
-   "description": "Everyone over the State Pension age in England and Wales with an income of, or below, £35,000 a year will benefit from a Winter Fuel Payment this winter.",
-   "categories": [
-    "personal"
-   ],
-   "hasBody": true,
-   "changeNote": "First published.",
-   "firstPublished": "2025-06-09T00:00:00+01:00",
-   "ai": {
-    "summary": "From winter 2025/26, all pensioners in England and Wales earning £35,000 or less will automatically receive a Winter Fuel Payment (£200 or £300). Those earning above the threshold will have the amount recovered via PAYE or Self‑Assessment, with an opt‑out option.",
-    "whoAffected": "Pensioners over State Pension age residing in England and Wales – those with taxable income at or below £35,000 are eligible for the payment; those with income above £35,000 will have the payment recovered via tax mechanisms.",
-    "effectiveDate": "Winter 2025/26 (qualifying week 15‑21 September 2025)",
-    "actions": [
-     "Inform pensioner clients that the payment is automatic and no registration is required",
-     "Check clients' taxable income to determine if recovery via PAYE or Self‑Assessment will apply",
-     "Advise clients on the opt‑out process and any implications for their tax return",
-     "Ensure any recovery is correctly reflected in clients' PAYE records or Self‑Assessment filings"
-    ],
-    "legislationRefs": [
-     "Winter Fuel Payments",
-     "Office for Budget Responsibility (OBR)",
-     "HMRC",
-     "PAYE",
-     "Self‑Assessment",
-     "DWP"
-    ],
-    "relevance": "medium",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-10-20T10:06:39.657Z"
-   }
   }
  ]
 }
