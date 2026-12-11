@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-11T05:49:58.909Z",
+ "generatedAt": "2026-12-11T21:59:18.210Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -72,8 +72,135 @@
    "label": "Other"
   }
  ],
- "count": 699,
+ "count": 701,
  "items": [
+  {
+   "id": "a922c0f8fb51556c",
+   "title": "VAT Treatment of Taxi and Private Hire Vehicle Operators",
+   "url": "https://www.gov.uk/government/consultations/vat-treatment-of-taxi-and-private-hire-vehicle-operators",
+   "path": "/government/consultations/vat-treatment-of-taxi-and-private-hire-vehicle-operators",
+   "date": "2026-12-11T13:09:08Z",
+   "type": "open_consultation",
+   "source": "HM Treasury (GOV.UK)",
+   "description": "Consultation on proposals to apply a consistent VAT treatment to larger taxi and private hire vehicle operators across the UK.",
+   "categories": [
+    "vat",
+    "budget"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-11T13:09:08+00:00",
+   "ai": {
+    "summary": "The government proposes that larger taxi and private hire operators acting as agents will be treated as VAT‑liable on the full fare value, applying to those above a set turnover threshold, with a lead option of over £50 million, to start 2 January 2028.",
+    "whoAffected": "Larger taxi and private hire vehicle operators in the UK that act as agents and exceed the annual fare turnover threshold.",
+    "effectiveDate": "2 January 2028",
+    "actions": [
+     "Identify client operators and calculate annual fare turnover to see if they exceed the threshold",
+     "Advise affected clients they may become liable for VAT on the full fare value and need to register if not already registered",
+     "Review and adjust accounting and pricing systems to record full fare revenue for VAT reporting",
+     "Monitor forthcoming guidance and prepare implementation plans before the 2 January 2028 start date"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-11T21:59:05.994Z"
+   }
+  },
+  {
+   "id": "ed53b441b4265825",
+   "title": "PAYE draft forms: specifications for substitute forms P60",
+   "url": "https://www.gov.uk/government/publications/paye-draft-forms-specifications-for-substitute-forms-p60",
+   "path": "/government/publications/paye-draft-forms-specifications-for-substitute-forms-p60",
+   "date": "2026-12-11T11:20:43Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "Use this guide to design employer substitute forms P60 for tax years 2025 to 2026 and 2026 to 2027.",
+   "categories": [
+    "paye"
+   ],
+   "hasBody": true,
+   "changeNote": "The ‘Specifications for substitute forms P60: RD1’ has been added for 2027 to 2028.",
+   "firstPublished": "2016-11-02T00:00:00+00:00",
+   "ai": {
+    "summary": "Guidance on designing employer substitute P60 forms, including adapting for pension schemes and issuing electronically.",
+    "whoAffected": "Employers who need to produce substitute P60 End of Year Certificates, such as SMEs and owner‑managed businesses.",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Review the specifications to ensure your substitute P60 design complies with the guide",
+     "Adapt the substitute P60 format if you operate a pension fund scheme",
+     "Follow the electronic issuance guidance if you plan to issue P60s digitally",
+     "Confirm the forms cover tax years 2025‑2026 and 2026‑2027"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-11T21:59:08.886Z"
+   }
+  },
+  {
+   "id": "9897155374528922",
+   "title": "HMRC email updates, videos and webinars for tax agents and advisers",
+   "url": "https://www.gov.uk/guidance/help-and-support-for-agents",
+   "path": "/guidance/help-and-support-for-agents",
+   "date": "2026-12-11T09:13:31Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Learn more about the support available to tax agents and advisers which will help you and your clients.",
+   "categories": [
+    "agents"
+   ],
+   "hasBody": true,
+   "changeNote": "Live webinars for ‘Capital allowances and vehicles for the self-employed’, ‘Income from property for individual landlords’ and ‘Trading Losses for Individuals subject to Income tax rules’ have been added.\r\n \r\nRecorded webinars for ‘The Trust Registration Service and reporting discrepancies’, ‘Transfer of assets abroad’, ‘Off-payroll working rules from April 2021’, ‘Status determinations and disagreements’, ‘VAT on private school fees’, ‘Contracted out services and Statements of Work’ and ‘Trust or company service providers’ have been updated.\r\n \r\nRecorded webinars for ‘Enhancing HMRC’s ability to tackle tax advisers facilitating non-compliance’, ‘Basis period reform’ and ‘Making Tax Digital for Income Tax for agents’ have been removed.",
+   "firstPublished": "2017-11-30T00:00:00+00:00",
+   "ai": {
+    "summary": "HMRC offers email updates and a range of live and recorded webinars covering topics like Making Tax Digital, CBAM, Pillar 2, MFA and various tax reliefs to help agents advise their SME and self‑employed clients.",
+    "whoAffected": "Tax agents and advisers, and the SMEs, owner‑managed businesses and self‑employed clients they support",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Subscribe to the HMRC help and support email service and set topic preferences",
+     "Register for live webinars relevant to your client base (e.g., Making Tax Digital, CBAM, Pillar 2)",
+     "Watch recorded webinars to keep up‑to‑date on new compliance requirements (e.g., MFA, capital allowances)",
+     "Apply the knowledge gained to set up Agent Services Accounts, advise on compliance and claim applicable reliefs for clients"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-11T21:59:12.016Z"
+   }
+  },
+  {
+   "id": "24bfc81d1c267e62",
+   "title": "HMRC videos and webinars for Making Tax Digital for Income Tax",
+   "url": "https://www.gov.uk/guidance/help-and-support-for-making-tax-digital",
+   "path": "/guidance/help-and-support-for-making-tax-digital",
+   "date": "2026-12-11T09:13:27Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Learn more about Making Tax Digital for Income Tax if you're an agent, sole trader or landlord.",
+   "categories": [
+    "personal",
+    "selfemployed",
+    "mtd"
+   ],
+   "hasBody": true,
+   "changeNote": "Recorded webinar links about ‘Making Tax Digital for Income Tax for businesses’ and ‘Making Tax Digital for Income Tax for agents’ have been removed. The YouTube video link for ‘Introduction to Making Tax Digital for Income Tax for agents’ has been removed.",
+   "firstPublished": "2018-05-31T00:00:00+01:00",
+   "ai": {
+    "summary": "HMRC provides videos and webinars to help sole traders, landlords and agents prepare for Making Tax Digital for Income Tax, covering who is affected, software choice, signing up, authorising agents and benefits, and points to further support resources.",
+    "whoAffected": "Sole traders, landlords (including joint owners) and agents who act for them",
+    "effectiveDate": "2026-12-11T09:13:27Z",
+    "actions": [
+     "Direct clients to watch the introductory videos and live/recorded webinars for their group (sole trader, landlord or agent)",
+     "Assist clients in selecting recognised MTD software that supports all their income sources",
+     "Help agents and clients sign up and add authorisations via the agent services account",
+     "Subscribe to the HMRC help and support email service for updates and ensure records are kept using compatible software"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-11T21:59:15.138Z"
+   }
+  },
   {
    "id": "74fa9c32e8bb72f7",
    "title": "Manage your Companies House credit account",
@@ -3197,39 +3324,6 @@
    }
   },
   {
-   "id": "24bfc81d1c267e62",
-   "title": "HMRC videos and webinars for Making Tax Digital for Income Tax",
-   "url": "https://www.gov.uk/guidance/help-and-support-for-making-tax-digital",
-   "path": "/guidance/help-and-support-for-making-tax-digital",
-   "date": "2026-11-24T11:50:16Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "Learn more about Making Tax Digital for Income Tax if you're an agent, sole trader or landlord.",
-   "categories": [
-    "personal",
-    "selfemployed",
-    "mtd"
-   ],
-   "hasBody": true,
-   "changeNote": "The recorded webinar link for 'Making Tax Digital for Income Tax — sole traders and landlords without an accountant or bookkeeper' has been updated.",
-   "firstPublished": "2018-05-31T00:00:00+01:00",
-   "ai": {
-    "summary": "HMRC now requires sole traders, landlords and businesses with qualifying self‑employment or property income to use Making Tax Digital (MTD) software, with start dates from 6 April 2026 depending on income levels, and provides videos, webinars and guidance for agents and clients.",
-    "whoAffected": "Sole traders, landlords (including joint owners), agents, and businesses with qualifying self‑employment or property income over the thresholds",
-    "effectiveDate": "6 April 2026 (earliest start date for qualifying income over £50,000)",
-    "actions": [
-     "Identify clients whose income exceeds the MTD thresholds and note the applicable start date",
-     "Recommend HMRC‑recognised MTD software that covers all their income sources",
-     "Assist clients or agents to sign up and authorise via the agent services account",
-     "Set up digital record‑keeping and quarterly update processes for each client"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-24T15:55:26.827Z"
-   }
-  },
-  {
    "id": "203a1eb297a80263",
    "title": "Tax code notices go online for millions",
    "url": "https://www.gov.uk/government/news/tax-code-notices-go-online-for-millions",
@@ -4429,43 +4523,6 @@
     "relevance": "low",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-11-17T20:51:51.564Z"
-   }
-  },
-  {
-   "id": "9897155374528922",
-   "title": "HMRC email updates, videos and webinars for tax agents and advisers",
-   "url": "https://www.gov.uk/guidance/help-and-support-for-agents",
-   "path": "/guidance/help-and-support-for-agents",
-   "date": "2026-11-17T15:54:22Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "Learn more about the support available to tax agents and advisers which will help you and your clients.",
-   "categories": [
-    "agents"
-   ],
-   "hasBody": true,
-   "changeNote": "Recorded webinars have been added for ‘general Carbon Border Adjustment Mechanism (CBAM) overview’, ‘Carbon Border Adjustment (CBAM) — Monitoring, Reporting and Verification (MRV) overview’ and ‘Carbon Border Adjustment (CBAM) — Carbon Price Relief (CPR)’. Recorded webinars have been updated for ‘The merged scheme for R&D expenditure credit (RDEC)’ and ‘Compliance Professional Standards’. The YouTube video has been removed for ‘Get help with basis period reform (moving to the new tax year basis)’.",
-   "firstPublished": "2017-11-30T00:00:00+00:00",
-   "ai": {
-    "summary": "HMRC offers email updates and a range of live and recorded webinars for tax agents on topics like Making Tax Digital for Income Tax, CBAM, Pillar 2, MFA and various reliefs, helping agents support SME, owner‑managed and self‑employed clients.",
-    "whoAffected": "Tax agents and advisers, and the SME, owner‑managed and self‑employed clients they serve",
-    "effectiveDate": "6 April 2026 (first MTD income‑tax threshold)",
-    "actions": [
-     "Subscribe to the HMRC help‑and‑support email service",
-     "Register for and attend relevant live or recorded webinars (e.g., MTD ASA, MFA, CBAM)",
-     "Check client income against the MTD thresholds of 6 April 2026, 2027 and 2028",
-     "Prepare the agent services account and enable multi‑factor authentication"
-    ],
-    "legislationRefs": [
-     "Making Tax Digital for Income Tax",
-     "Carbon Border Adjustment Mechanism (CBAM)",
-     "OECD Pillar 2",
-     "Theatre Tax Relief",
-     "Guidelines for Compliance 13"
-    ],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-17T20:51:54.814Z"
    }
   },
   {
