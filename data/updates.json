@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-11T21:59:18.210Z",
+ "generatedAt": "2026-12-12T05:50:04.240Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -670,7 +670,26 @@
    ],
    "hasBody": true,
    "changeNote": "Information has been updated within section 1.1, section 6.1.4, and section 10.2 to confirm that charities should contact the VAT general enquiries team for VAT enquiries.",
-   "firstPublished": "2014-10-28T00:00:00+00:00"
+   "firstPublished": "2014-10-28T00:00:00+00:00",
+   "ai": {
+    "summary": "VAT Notice 701/1 explains what qualifies as a charity, when charities must register for VAT, the types of reliefs available, and how income and purchases are treated for VAT purposes, plus guidance on contacting HMRC for queries.",
+    "whoAffected": "Charities, businesses that supply goods or services to charities, charity fundraisers, and users of charity services",
+    "effectiveDate": "2026-12-10T08:42:58Z",
+    "actions": [
+     "Confirm the charity is recognised by HMRC and meets the statutory definition",
+     "Check whether the charity’s taxable sales exceed the VAT registration threshold and advise on registration",
+     "Identify applicable VAT reliefs (reduced, zero or exempt) for the charity’s purchases",
+     "If unsure, direct the client to contact HMRC’s VAT general enquiries team"
+    ],
+    "legislationRefs": [
+     "Value Added Tax Act 1994 Section 29A",
+     "Value Added Tax Act 1994 Section 30",
+     "Value Added Tax Act 1994 Section 31"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-12T05:50:02.739Z"
+   }
   },
   {
    "id": "080ba8a87ff0d2c9",
