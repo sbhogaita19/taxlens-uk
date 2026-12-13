@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-12T20:45:28.404Z",
+ "generatedAt": "2026-12-13T19:57:34.839Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -74,6 +74,37 @@
  ],
  "count": 701,
  "items": [
+  {
+   "id": "46dd874b6a8f0945",
+   "title": "Incorporation and names",
+   "url": "https://www.gov.uk/government/publications/incorporation-and-names",
+   "path": "/government/publications/incorporation-and-names",
+   "date": "2026-12-13T00:01:04Z",
+   "type": "guidance",
+   "source": "Companies House (GOV.UK)",
+   "description": "Sets out the main requirements for incorporating and naming a company in the UK, including business names and charitable incorporated organisations (CIOs).",
+   "categories": [
+    "compliance"
+   ],
+   "hasBody": true,
+   "changeNote": "Added 'Anaesthesia Associate' and 'Physician Associate' to Annex C.",
+   "firstPublished": "2013-06-01T00:00:00+01:00",
+   "ai": {
+    "summary": "The guide outlines requirements for incorporating a limited company, selecting its type, appointing officers, choosing a name within controls, and disclosing the name and address, which becomes public.",
+    "whoAffected": "SMEs, owner‑managed businesses and self‑employed individuals planning to set up a limited company or choose a company name.",
+    "effectiveDate": "2026-12-13",
+    "actions": [
+     "Confirm the client’s desired company type and ensure it matches a limited company structure",
+     "Verify officer details and advise on service address implications",
+     "Check the proposed company name against naming controls and restrictions",
+     "Inform the client that any home address used will be publicly visible"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-13T19:57:33.339Z"
+   }
+  },
   {
    "id": "a922c0f8fb51556c",
    "title": "VAT Treatment of Taxi and Private Hire Vehicle Operators",
@@ -12842,37 +12873,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-10-19T18:43:19.746Z"
-   }
-  },
-  {
-   "id": "46dd874b6a8f0945",
-   "title": "Incorporation and names",
-   "url": "https://www.gov.uk/government/publications/incorporation-and-names",
-   "path": "/government/publications/incorporation-and-names",
-   "date": "2026-10-19T10:39:28Z",
-   "type": "guidance",
-   "source": "Companies House (GOV.UK)",
-   "description": "Sets out the main requirements for incorporating and naming a company in the UK, including business names and charitable incorporated organisations (CIOs).",
-   "categories": [
-    "compliance"
-   ],
-   "hasBody": true,
-   "changeNote": "'Chancery Division of the High Court' has been updated to 'Business and Property Division of the High Court' in Annex B. In Annex A, under heading 'University', subheading 'England and Wales' has been updated to 'England and Wales (except Welsh companies within section 88 Companies Act 2006)'. Subheading 'Wales (a Welsh company as specified in section 88 Companies Act 2006)' has become 'Wales (Welsh companies within section 88 Companies Act 2006)'.",
-   "firstPublished": "2013-06-01T00:00:00+01:00",
-   "ai": {
-    "summary": "Guide outlines steps to set up a limited company, covering company type, officers, name rules and public disclosure of addresses.",
-    "whoAffected": "Individuals and entities planning to incorporate a limited company in the UK",
-    "effectiveDate": "Not stated in source",
-    "actions": [
-     "Determine the appropriate type of limited company for the client",
-     "Identify and record the required company officers",
-     "Assist in selecting a company name that meets the stated controls and restrictions",
-     "Inform the client that any home address used as a service or registered address will be publicly available"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-10-19T10:48:25.413Z"
    }
   },
   {
