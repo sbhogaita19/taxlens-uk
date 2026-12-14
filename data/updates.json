@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-13T19:57:34.839Z",
+ "generatedAt": "2026-12-14T22:42:09.838Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -72,8 +72,434 @@
    "label": "Other"
   }
  ],
- "count": 701,
+ "count": 716,
  "items": [
+  {
+   "id": "4495e04f90aed71c",
+   "title": "Penalty reform: increase in Schedule 26 penalty percentages",
+   "url": "https://www.gov.uk/government/publications/penalty-reform-increase-in-schedule-26-penalty-percentages",
+   "path": "/government/publications/penalty-reform-increase-in-schedule-26-penalty-percentages",
+   "date": "2026-12-14T16:06:29Z",
+   "type": "policy_paper",
+   "source": "HMRC (GOV.UK)",
+   "description": "This tax information and impact note is about the increase and extension to first late payment penalties charged under penalty reform.",
+   "categories": [
+    "compliance",
+    "budget"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-14T16:06:29+00:00",
+   "ai": {
+    "summary": "From 1 April 2027 the percentage used to calculate first late‑payment penalties for VAT and Income Tax Self Assessment will increase, and penalty reform will be extended to all individual ITSA taxpayers for the 2027‑2028 tax year.",
+    "whoAffected": "VAT taxpayers and Income Tax Self Assessment (ITSA) taxpayers, particularly individual ITSA clients (including SMEs, owner‑managed businesses and the self‑employed).",
+    "effectiveDate": "1 April 2027",
+    "actions": [
+     "Check client VAT and ITSA filing/payment dates and note the higher penalty rates from 1 April 2027",
+     "Advise clients to make payments on time to avoid the increased first‑late‑payment penalties",
+     "Update internal penalty calculators and client guidance to reflect the new percentages (once published)",
+     "Inform all individual ITSA clients that penalty reform will apply to them for the 2027‑2028 tax year"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-14T22:41:27.159Z"
+   }
+  },
+  {
+   "id": "c58deec4c696d76c",
+   "title": "Pay money laundering regulations fees",
+   "url": "https://www.gov.uk/guidance/pay-money-laundering-regulations-fees-and-penalty-charges",
+   "path": "/guidance/pay-money-laundering-regulations-fees-and-penalty-charges",
+   "date": "2026-12-14T13:30:37Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "How to pay money laundering fees, and the time it takes for your payment to reach HMRC.",
+   "categories": [
+    "compliance",
+    "agents"
+   ],
+   "hasBody": true,
+   "changeNote": "Information has been updated to clarify that if you registered or renewed online then you need to use your 8-digit money laundering regulations registration number when you make a payment. If you did not register or renew online, you need to use your 14-character payment reference number from the online service.",
+   "firstPublished": "2014-10-30T00:00:00+00:00",
+   "ai": {
+    "summary": "HMRC requires payment of anti‑money‑laundering supervision fees when registering or annually renewing. Payments must use the correct reference (14‑character for online registrations, 8‑digit for offline) and be timed to meet deadlines, otherwise penalties may apply.",
+    "whoAffected": "Businesses and individuals required to register for anti‑money‑laundering supervision (e.g., SMEs, owner‑managed firms, self‑employed)",
+    "effectiveDate": "2026-12-14",
+    "actions": [
+     "Confirm whether the client registered/renewed online or offline to determine the correct reference number",
+     "Ensure the payment uses the 14‑character reference starting with X for online cases or the 8‑digit registration number for offline cases",
+     "Advise on suitable payment methods and timing (e.g., CHAPS/Faster Payments for same‑day, Bacs allowing 3 working days) to meet deadlines",
+     "If reference details are missing or incorrect, instruct the client to email MLRCIT@hmrc.gov.uk and monitor for any penalty or interest notices"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-14T22:41:30.446Z"
+   }
+  },
+  {
+   "id": "f9f3efa85b2dd16d",
+   "title": "Tell HMRC about Capital Gains Tax on UK property or land if you’re not a UK resident",
+   "url": "https://www.gov.uk/guidance/capital-gains-tax-for-non-residents-uk-residential-property",
+   "path": "/guidance/capital-gains-tax-for-non-residents-uk-residential-property",
+   "date": "2026-12-14T12:19:52Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "When and how to report disposals of UK property or land to HMRC and pay Capital Gains Tax if you're not a resident in the UK.",
+   "categories": [
+    "cgt"
+   ],
+   "hasBody": true,
+   "changeNote": "Information about what is classed as an indirect disposal and how gains are calculated for indirect disposals have been updated. Direct disposals of land or property do not have different rates of Capital Gains Tax depending on if they are residential or non-residential. Deadlines for reporting a disposal and paying what you owe have also been updated.",
+   "firstPublished": "2015-04-06T00:00:00+01:00",
+   "ai": {
+    "summary": "Non‑resident owners must report any UK property or land disposal, even with no tax due, within 60 days, using the online CGT on UK property service, providing property details and calculations; indirect disposals are taxed based on asset value. Must register if a company or trust.",
+    "whoAffected": "Individuals, trustees, personal representatives, non‑resident companies and non‑resident trusts that dispose of UK residential or non‑residential property or land, including joint owners and agents acting on their behalf.",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Determine whether the disposal is direct or indirect and calculate any taxable gain or loss",
+     "Register for an online Capital Gains Tax on UK property account (or obtain the paper form) if not already registered",
+     "Submit the disposal details within 60 days, including address, dates, values, costs and any reliefs",
+     "Keep full records of calculations and the 14‑digit payment reference; ensure non‑resident companies or trusts also register for Corporation Tax or a CGT account"
+    ],
+    "legislationRefs": [
+     "CG73934",
+     "CG73936",
+     "CG73995P",
+     "CG73946",
+     "CG73942",
+     "HS278",
+     "HS307"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-14T22:41:37.182Z"
+   }
+  },
+  {
+   "id": "8e217836d43d9bc6",
+   "title": "Directions under section 43E of the Taxes Management Act 1970 and regulation 65A(5) and (6) of the Income Tax (Pay As You Earn) Regulations 2003 and Regulation 189 of the Income Tax (Pay As You Earn) Regulations 2003",
+   "url": "https://www.gov.uk/government/publications/directions-under-section-43e-of-the-taxes-management-act-1970-and-regulation-65a5-and-6-of-the-income-tax-pay-as-you-earn-regulations-2003-and-r",
+   "path": "/government/publications/directions-under-section-43e-of-the-taxes-management-act-1970-and-regulation-65a5-and-6-of-the-income-tax-pay-as-you-earn-regulations-2003-and-r",
+   "date": "2026-12-14T12:17:41Z",
+   "type": "policy_paper",
+   "source": "HMRC (GOV.UK)",
+   "description": "Directions for employees who need to notify HMRC of deductible job expenses and claim Income Tax relief on them.",
+   "categories": [
+    "personal"
+   ],
+   "hasBody": true,
+   "changeNote": "Commissioners' Directions under section 43E of the Taxes Management Act 1970 and regulation 65A(5) and (6) of the Income Tax (Pay As You Earn) Regulations 2003 and Regulation 189 of the Income Tax (Pay As You Earn) Regulations 2003 have been updated with directions that come into force on 11 December 2026.",
+   "firstPublished": "2026-03-20T09:18:00+00:00",
+   "ai": {
+    "summary": "New directions require employees to provide HMRC with specified information to claim deductible job expense tax relief.",
+    "whoAffected": "Employees who need to notify HMRC of deductible job expenses and claim Income Tax relief (including those working for SMEs and owner‑managed businesses)",
+    "effectiveDate": "11 December 2026",
+    "actions": [
+     "Identify employees with deductible job expenses",
+     "Collect the required expense information for each employee",
+     "Submit the specified information to HMRC under the new directions",
+     "Advise clients on how to claim the Income Tax relief"
+    ],
+    "legislationRefs": [
+     "section 43E of the Taxes Management Act 1970",
+     "regulation 65A(5) and (6) of the Income Tax (Pay As You Earn) Regulations 2003",
+     "Regulation 189 of the Income Tax (Pay As You Earn) Regulations 2003"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-14T22:41:40.659Z"
+   }
+  },
+  {
+   "id": "8aef64e0a7cf4d00",
+   "title": "Claim tax relief for your job expenses by post",
+   "url": "https://www.gov.uk/guidance/send-an-income-tax-relief-claim-for-job-expenses-by-post-or-phone",
+   "path": "/guidance/send-an-income-tax-relief-claim-for-job-expenses-by-post-or-phone",
+   "date": "2026-12-14T12:15:48Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Claim Income Tax relief on your job expenses by post using form P87.",
+   "categories": [
+    "personal"
+   ],
+   "hasBody": true,
+   "changeNote": "The tax relief for expenses of employment (P87) form has been updated.",
+   "firstPublished": "2023-09-05T00:00:00+01:00",
+   "ai": {
+    "summary": "Clients can claim Income Tax relief for job expenses by post using HMRC form P87. Claims must be within four years, total ≤£2,500 per year, and the client must have paid tax. No relief for working‑from‑home expenses in the 2026‑27 tax year. Evidence for each expense type is required.",
+    "whoAffected": "Employees and self‑employed individuals who incur allowable work‑related expenses and wish to claim tax relief by post, including SME owners and their staff",
+    "effectiveDate": "6 April 2026",
+    "actions": [
+     "Confirm the client meets the basic eligibility (own money, used only for work, paid tax) and the claim is within four years and ≤£2,500 per year",
+     "Advise the client to download form P87, complete it on‑screen or on paper and gather all required evidence (receipts, mileage logs, contracts, etc.)",
+     "Print and post the completed form with the supporting evidence to the address on the form",
+     "If the client needs an accessible version of the form, arrange a request via email as instructed"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-14T22:41:43.280Z"
+   }
+  },
+  {
+   "id": "07ca79989c81e7e8",
+   "title": "Apply for permission to opt to tax land or buildings",
+   "url": "https://www.gov.uk/guidance/apply-for-permission-to-opt-to-tax-land-or-buildings",
+   "path": "/guidance/apply-for-permission-to-opt-to-tax-land-or-buildings",
+   "date": "2026-12-14T12:13:00Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Apply to HMRC for permission to opt to tax land or buildings for VAT purposes, using form VAT1614H.",
+   "categories": [
+    "vat"
+   ],
+   "hasBody": true,
+   "changeNote": "Added translation",
+   "firstPublished": "2026-12-14T12:13:00+00:00"
+  },
+  {
+   "id": "61a27316f44ec1e8",
+   "title": "Working over Christmas? Check your pay",
+   "url": "https://www.gov.uk/government/news/working-over-christmas-check-your-pay--2",
+   "path": "/government/news/working-over-christmas-check-your-pay--2",
+   "date": "2026-12-14T11:29:32Z",
+   "type": "press_release",
+   "source": "HMRC (GOV.UK)",
+   "description": "Seasonal workers on short-term contracts are being reminded to check they’re getting the correct pay over the Christmas period.",
+   "categories": [
+    "paye"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-14T11:29:32+00:00"
+  },
+  {
+   "id": "c88c6e723e0cab09",
+   "title": "HMRC Trusts and Estates newsletters",
+   "url": "https://www.gov.uk/government/publications/hm-revenue-and-customs-trusts-and-estates-newsletters",
+   "path": "/government/publications/hm-revenue-and-customs-trusts-and-estates-newsletters",
+   "date": "2026-12-14T11:01:43Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "Newsletters published by HMRC, giving updates and guidance on Inheritance Tax and trusts.",
+   "categories": [
+    "iht"
+   ],
+   "hasBody": true,
+   "changeNote": "The HMRC Trusts and Estates Newsletter for December 2026 has been added.",
+   "firstPublished": "2014-08-08T00:00:00+01:00",
+   "ai": {
+    "summary": "HMRC issues newsletters to inform trusts and estates practitioners of current news and views; they are not legally binding.",
+    "whoAffected": "Trusts and estates practitioners, including advisers to SMEs, owner‑managed businesses and the self‑employed who deal with trust or estate matters",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Subscribe to the HMRC Trusts and Estates newsletters to stay updated",
+     "Note that the content is advisory and not legally binding when advising clients",
+     "Check the National Archives for older newsletters when needed",
+     "Document any guidance taken from the newsletters in client files"
+    ],
+    "legislationRefs": [],
+    "relevance": "low",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-14T22:41:49.351Z"
+   }
+  },
+  {
+   "id": "644774b2b9664fec",
+   "title": "Opting to tax land and buildings (VAT Notice 742A)",
+   "url": "https://www.gov.uk/guidance/opting-to-tax-land-and-buildings-notice-742a",
+   "path": "/guidance/opting-to-tax-land-and-buildings-notice-742a",
+   "date": "2026-12-14T10:55:48Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "What happens when you opt to tax (charge VAT on) land and buildings, when you need permission and when to notify HMRC about your decision.",
+   "categories": [
+    "vat"
+   ],
+   "hasBody": true,
+   "changeNote": "Section 4 has been updated to advise that the relevant VAT1614 forms should now be completed online and to advise no acknowledgement letter will be issued — the summary page should be printed as proof. Section 6 has been updated to clarify that you may need to register for VAT if the total value of taxable supplies, including those related to opted land or property exceeds the VAT registration threshold.",
+   "firstPublished": "2014-04-16T00:00:00+01:00"
+  },
+  {
+   "id": "ecf4f91cd770d6c0",
+   "title": "Disapply the option to tax land sold to housing associations",
+   "url": "https://www.gov.uk/guidance/disapply-the-option-to-tax-land-sold-to-housing-associations",
+   "path": "/guidance/disapply-the-option-to-tax-land-sold-to-housing-associations",
+   "date": "2026-12-14T10:00:01Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Disapply the option to tax land sold to housing associations using form VAT1614G.",
+   "categories": [
+    "vat"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-14T10:00:01+00:00"
+  },
+  {
+   "id": "4fe7cffe1e3a3393",
+   "title": "Disapply the option to tax buildings",
+   "url": "https://www.gov.uk/guidance/disapply-the-option-to-tax-buildings",
+   "path": "/guidance/disapply-the-option-to-tax-buildings",
+   "date": "2026-12-14T10:00:01Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Disapply the option to tax buildings for conversion into dwellings using form VAT1614D.",
+   "categories": [
+    "vat"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-14T10:00:01+00:00"
+  },
+  {
+   "id": "c6bfc70063f84c8d",
+   "title": "Exclude a new building from an option to tax",
+   "url": "https://www.gov.uk/guidance/exclude-a-new-building-from-an-option-to-tax",
+   "path": "/guidance/exclude-a-new-building-from-an-option-to-tax",
+   "date": "2026-12-14T10:00:01Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Apply to exclude a new building that's been built on land you opted to tax for VAT purposes, using form VAT1614F.",
+   "categories": [
+    "vat"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-14T10:00:01+00:00",
+   "ai": {
+    "summary": "Use form VAT1614F to exclude a newly constructed building from a previously opted‑to‑tax land parcel. Notify HMRC within 30 days of the effective period, providing VAT number, addresses, land‑registry titles and relevant dates.",
+    "whoAffected": "Directors, company secretaries, sole traders, partners, trustees, insolvency practitioners and authorised agents acting for them who have begun building on land previously opted to tax.",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Confirm the client has started construction on land previously opted to tax and is eligible to use the form",
+     "Collect VAT registration number, original and new building addresses, land‑registry title numbers and the dates the original option and exclusion took effect",
+     "If the client is an agent, obtain a signed letter of authority from an authorised signatory",
+     "Submit the VAT1614F form online within 30 days of the effective period and save/print a PDF record of the submission"
+    ],
+    "legislationRefs": [
+     "section 7.6 of Opting to tax land and buildings (VAT Notice 742A)"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-14T22:41:57.459Z"
+   }
+  },
+  {
+   "id": "381ef174e3f9c9df",
+   "title": "Revoke an option to tax after 20 years have passed",
+   "url": "https://www.gov.uk/guidance/revoke-an-option-to-tax-after-20-years-have-passed",
+   "path": "/guidance/revoke-an-option-to-tax-after-20-years-have-passed",
+   "date": "2026-12-14T10:00:01Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Apply to revoke an option to tax land or buildings for VAT purposes after 20 years have passed, using form VAT1614J.",
+   "categories": [
+    "vat"
+   ],
+   "hasBody": true,
+   "changeNote": "Added translation",
+   "firstPublished": "2026-12-14T10:00:01+00:00"
+  },
+  {
+   "id": "cddba9c8e18bf656",
+   "title": "Tell HMRC about a real estate election",
+   "url": "https://www.gov.uk/guidance/tell-hmrc-about-a-real-estate-election",
+   "path": "/guidance/tell-hmrc-about-a-real-estate-election",
+   "date": "2026-12-14T10:00:01Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Tell HMRC about a real estate election for land or buildings that are taxable for VAT purposes, using form VAT1614E.",
+   "categories": [
+    "vat"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-14T10:00:01+00:00"
+  },
+  {
+   "id": "fb21b1a3382ddc71",
+   "title": "Revoke an option to tax for VAT purposes within the first 6 months",
+   "url": "https://www.gov.uk/guidance/revoke-an-option-to-tax-for-vat-purposes-within-the-first-6-months",
+   "path": "/guidance/revoke-an-option-to-tax-for-vat-purposes-within-the-first-6-months",
+   "date": "2026-12-14T10:00:00Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Apply to revoke an option to tax land or buildings within the 6-month ‘cooling off’ period, using form VAT1614C.",
+   "categories": [
+    "vat"
+   ],
+   "hasBody": true,
+   "changeNote": "Added translation",
+   "firstPublished": "2026-12-14T10:00:00+00:00"
+  },
+  {
+   "id": "0d1559d3a1b25d0e",
+   "title": "Stop being a relevant associate to an option to tax",
+   "url": "https://www.gov.uk/guidance/stop-being-a-relevant-associate-to-an-option-to-tax",
+   "path": "/guidance/stop-being-a-relevant-associate-to-an-option-to-tax",
+   "date": "2026-12-14T10:00:00Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Tell HMRC if you want to stop being a relevant associate to an option to tax using form VAT1614B.",
+   "categories": [
+    "vat"
+   ],
+   "hasBody": true,
+   "changeNote": "Added translation",
+   "firstPublished": "2026-12-14T10:00:00+00:00"
+  },
+  {
+   "id": "0920e7829dc5513c",
+   "title": "Notify HMRC of your option to tax on land and buildings",
+   "url": "https://www.gov.uk/guidance/notify-hmrc-of-your-option-to-tax-on-land-and-buildings",
+   "path": "/guidance/notify-hmrc-of-your-option-to-tax-on-land-and-buildings",
+   "date": "2026-12-14T10:00:00Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Tell us about any properties that you want to opt to tax using form VAT1614A.\r\n",
+   "categories": [
+    "vat"
+   ],
+   "hasBody": true,
+   "changeNote": "Added translation",
+   "firstPublished": "2026-12-14T10:00:00+00:00"
+  },
+  {
+   "id": "1ace804503660064",
+   "title": "Check if a business is registered for money laundering supervision",
+   "url": "https://www.gov.uk/guidance/money-laundering-regulations-supervised-business-register",
+   "path": "/guidance/money-laundering-regulations-supervised-business-register",
+   "date": "2026-12-14T08:25:21Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Find out if a business has registered with HMRC under the money laundering regulations and report them if they have not.",
+   "categories": [
+    "general"
+   ],
+   "hasBody": true,
+   "changeNote": "The Supervised Business Register has been updated.",
+   "firstPublished": "2014-05-23T00:00:00+01:00",
+   "ai": {
+    "summary": "Check the HMRC Supervised Business Register to confirm a business is registered for money‑laundering supervision; if not, verify directly and report unregistered firms to HMRC.",
+    "whoAffected": "Businesses that must be supervised under the money‑laundering regulations and anyone (e.g., clients, suppliers) needing to confirm their registration status",
+    "effectiveDate": "2026-12-14",
+    "actions": [
+     "Search the Supervised Business Register for the client’s registration details",
+     "If not listed, contact the business to confirm its registration status",
+     "Advise the business to register if it should be supervised and report the omission to HMRC",
+     "Record the verification process and any reports made"
+    ],
+    "legislationRefs": [
+     "money laundering regulations"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-14T22:42:08.337Z"
+   }
+  },
   {
    "id": "46dd874b6a8f0945",
    "title": "Incorporation and names",
@@ -145,7 +571,7 @@
    "date": "2026-12-11T11:20:43Z",
    "type": "guidance",
    "source": "HMRC (GOV.UK)",
-   "description": "Use this guide to design employer substitute forms P60 for tax years 2025 to 2026 and 2026 to 2027.",
+   "description": "Use this guide to design employer substitute forms P60 for tax years 2026 to 2027 and 2027 to 2028.",
    "categories": [
     "paye"
    ],
@@ -370,39 +796,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-12-10T20:54:36.318Z"
-   }
-  },
-  {
-   "id": "1ace804503660064",
-   "title": "Check if a business is registered for money laundering supervision",
-   "url": "https://www.gov.uk/guidance/money-laundering-regulations-supervised-business-register",
-   "path": "/guidance/money-laundering-regulations-supervised-business-register",
-   "date": "2026-12-10T12:46:06Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "Find out if a business has registered with HMRC under the money laundering regulations and report them if they have not.",
-   "categories": [
-    "general"
-   ],
-   "hasBody": true,
-   "changeNote": "The Supervised Business Register has been updated.",
-   "firstPublished": "2014-05-23T00:00:00+01:00",
-   "ai": {
-    "summary": "The Supervised Business Register lists businesses registered with HMRC for money‑laundering supervision. Check the register to confirm a business’s status; unregistered businesses can be reported to HMRC.",
-    "whoAffected": "Businesses that must register for supervision under the money laundering regulations and anyone checking their registration status, such as accountants and other parties dealing with them",
-    "effectiveDate": "Not stated in source",
-    "actions": [
-     "Search the Supervised Business Register to verify a business’s registration",
-     "If the business is not listed, contact the business directly to confirm its registration status",
-     "If the business should be registered but is not, report it to HMRC as tax fraud or avoidance",
-     "Advise clients to register for supervision to receive guidance on money‑laundering, terrorist finance and proliferation financing risks"
-    ],
-    "legislationRefs": [
-     "money laundering regulations"
-    ],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-12-10T20:54:40.585Z"
    }
   },
   {
@@ -5175,38 +5568,6 @@
     "relevance": "low",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-11-14T12:13:16.544Z"
-   }
-  },
-  {
-   "id": "c58deec4c696d76c",
-   "title": "Pay money laundering regulations fees",
-   "url": "https://www.gov.uk/guidance/pay-money-laundering-regulations-fees-and-penalty-charges",
-   "path": "/guidance/pay-money-laundering-regulations-fees-and-penalty-charges",
-   "date": "2026-11-13T12:57:07Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "How to pay money laundering fees, and the time it takes for your payment to reach HMRC.\r\n\r\n\r\n",
-   "categories": [
-    "compliance",
-    "agents"
-   ],
-   "hasBody": true,
-   "changeNote": "‘Account details to use if your account is overseas’ has been updated to include pay HMRC in pounds sterling (GBP) and what happens if you pay in any other currency.",
-   "firstPublished": "2014-10-30T00:00:00+00:00",
-   "ai": {
-    "summary": "You must pay AML supervision fees to HMRC when registering and each year. Use the correct reference number, pay before the deadline (adjust for weekends/holidays), and choose an approved method (online bank, debit/corporate card, CHAPS/Faster, or BACS). Overseas payments must be in GBP using the listed IBAN/BIC.",
-    "whoAffected": "Businesses and self‑employed individuals required to register for anti‑money‑laundering supervision",
-    "effectiveDate": "2026-11-13T12:57:07Z",
-    "actions": [
-     "Obtain and keep the 14‑character reference number (or 8‑digit ML regulation number) for each client",
-     "Pay fees when first applying and at each annual supervision, ensuring payment reaches HMRC by the deadline (account for weekends/holidays)",
-     "Select an approved payment method and follow processing time guidance (online bank approval, debit/corporate card, CHAPS/Faster Payments, or BACS)",
-     "If paying from overseas, use the provided IBAN/BIC details and pay in GBP to avoid conversion losses"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-14T12:13:20.085Z"
    }
   },
   {
@@ -17043,37 +17404,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-10-09T11:55:45.724Z"
-   }
-  },
-  {
-   "id": "c88c6e723e0cab09",
-   "title": "HMRC Trusts and Estates newsletters",
-   "url": "https://www.gov.uk/government/publications/hm-revenue-and-customs-trusts-and-estates-newsletters",
-   "path": "/government/publications/hm-revenue-and-customs-trusts-and-estates-newsletters",
-   "date": "2026-08-13T14:35:29Z",
-   "type": "guidance",
-   "source": "HMRC (GOV.UK)",
-   "description": "Newsletters published by HMRC, giving updates and guidance on Inheritance Tax and trusts.",
-   "categories": [
-    "iht"
-   ],
-   "hasBody": true,
-   "changeNote": "The HMRC Trusts and Estates Newsletter for August 2026 has been added.",
-   "firstPublished": "2014-08-08T00:00:00+01:00",
-   "ai": {
-    "summary": "HMRC newsletters provide trusts and estates practitioners with the latest non‑binding news and views as of their publication date, with older issues available via the National Archives.",
-    "whoAffected": "trusts and estates practitioners (including advisers to SMEs, owner‑managed businesses and the self‑employed)",
-    "effectiveDate": "2026-08-13",
-    "actions": [
-     "Subscribe to the HMRC Trusts and Estates newsletters",
-     "Review each issue for updates relevant to client trusts or estates",
-     "Remember the content is not legally binding and confirm against current legislation",
-     "Access older newsletters through the National Archives when needed"
-    ],
-    "legislationRefs": [],
-    "relevance": "medium",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-10-04T11:08:54.478Z"
    }
   },
   {
