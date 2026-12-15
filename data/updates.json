@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-14T22:42:09.838Z",
+ "generatedAt": "2026-12-15T10:02:38.622Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -74,6 +74,69 @@
  ],
  "count": 716,
  "items": [
+  {
+   "id": "3fd5d9da5a8343da",
+   "title": "Self Assessment commercial software suppliers",
+   "url": "https://www.gov.uk/government/publications/self-assessment-commercial-software-suppliers",
+   "path": "/government/publications/self-assessment-commercial-software-suppliers",
+   "date": "2026-12-15T09:21:55Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "Find software suppliers for tax returns, supplementary pages and attachments.",
+   "categories": [
+    "personal"
+   ],
+   "hasBody": true,
+   "changeNote": "The list of Self Assessment commercial software suppliers has been updated with one amendment.",
+   "firstPublished": "2014-01-01T00:00:00+00:00",
+   "ai": {
+    "summary": "The list shows approved commercial software you can use to file Self Assessment returns, supplementary pages and attachments. Some products can pull data from HMRC for agents or individuals. Using GOV.UK One Login requires a unique ID/password, and developers can get technical support.",
+    "whoAffected": "Tax agents, individual taxpayers, and Self Assessment software developers (including practices advising SMEs and the self‑employed)",
+    "effectiveDate": "2026-12-15T09:21:55Z",
+    "actions": [
+     "Check that your chosen software includes the HMRC data‑pull feature for client or personal returns",
+     "Verify the software is on the official supplier list before use",
+     "If using GOV.UK One Login, create a unique user ID and password for submissions",
+     "Contact the software supplier or HMRC for technical support if you develop or customise software"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-15T10:02:10.865Z"
+   }
+  },
+  {
+   "id": "280594d00bb3e5d7",
+   "title": "Check the recognised overseas pension schemes notification list",
+   "url": "https://www.gov.uk/guidance/check-the-recognised-overseas-pension-schemes-notification-list",
+   "path": "/guidance/check-the-recognised-overseas-pension-schemes-notification-list",
+   "date": "2026-12-15T09:00:01Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Find schemes that have told HMRC they meet the conditions to be a recognised overseas pension scheme (ROPS).",
+   "categories": [
+    "personal",
+    "pensions"
+   ],
+   "hasBody": true,
+   "changeNote": "The recognised overseas pension schemes notification list has been updated with 28 schemes added and 23 schemes removed.",
+   "firstPublished": "2018-06-15T00:00:00+01:00",
+   "ai": {
+    "summary": "The HMRC list shows schemes that claim to meet recognised overseas pension scheme (ROPS) conditions. It’s updated twice monthly, but HMRC does not guarantee tax‑free status and will pursue charges for non‑compliant transfers. Clients must verify tax liability and seek professional advice before moving pension assets abroad.",
+    "whoAffected": "UK individuals and business owners (including SMEs, owner‑managed businesses and the self‑employed) who are considering transferring pension savings to an overseas scheme",
+    "effectiveDate": "2026-12-15",
+    "actions": [
+     "Check the latest ROPS notification list on the 1st or 15th of each month before advising any transfer",
+     "Confirm with the client that HMRC does not guarantee tax‑free treatment and assess potential UK tax charges",
+     "Advise the client to obtain professional advice from a regulated financial adviser",
+     "Monitor short‑notice updates or removals from the list and inform clients promptly"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-15T10:02:13.783Z"
+   }
+  },
   {
    "id": "4495e04f90aed71c",
    "title": "Penalty reform: increase in Schedule 26 penalty percentages",
@@ -257,7 +320,26 @@
    ],
    "hasBody": true,
    "changeNote": "Added translation",
-   "firstPublished": "2026-12-14T12:13:00+00:00"
+   "firstPublished": "2026-12-14T12:13:00+00:00",
+   "ai": {
+    "summary": "Use form VAT1614H to request HMRC permission to opt to tax land or buildings when you’ve made exempt supplies in the past 10 years or don’t meet automatic conditions. Only authorised signatories can submit, providing detailed financial and ownership information.",
+    "whoAffected": "Owners of land or buildings who have made exempt supplies in the last 10 years or who do not meet the automatic conditions, and authorised signatories (directors, company secretaries, sole traders, partners, trustees, insolvency practitioners) or their appointed agents.",
+    "effectiveDate": "2026-12-14",
+    "actions": [
+     "Confirm whether the client needs permission by checking exempt supplies in the previous 10 years and automatic condition status",
+     "Collect all required details: VAT number, title number, values of exempt supplies, premiums, future supply forecasts, input tax estimates, connected parties and funding information, plus any authority letters",
+     "Complete and submit form VAT1614H online as an authorised signatory, attaching supporting information and saving a PDF record of the submission",
+     "Advise the client on post‑submission requirements, such as providing original invoices if requested and maintaining records for future VAT accounting"
+    ],
+    "legislationRefs": [
+     "section D of opting to tax land and buildings (VAT Notice 742A)",
+     "section 7.6 of Opting to tax land and buildings (VAT Notice 742A)",
+     "section 13.7 of Opting to tax land and buildings (VAT Notice 742A)"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-15T10:02:17.695Z"
+   }
   },
   {
    "id": "61a27316f44ec1e8",
@@ -273,7 +355,27 @@
    ],
    "hasBody": true,
    "changeNote": "First published.",
-   "firstPublished": "2026-12-14T11:29:32+00:00"
+   "firstPublished": "2026-12-14T11:29:32+00:00",
+   "ai": {
+    "summary": "HMRC reminds seasonal, student and other short‑term workers to ensure they receive at least the National Minimum or Living Wage, checking for unpaid time or deductions that can cause underpayment, and to report any shortfall.",
+    "whoAffected": "Seasonal workers, students, temporary workers, apprentices and other employees on short‑term contracts; also their employers (SMEs, owner‑managed businesses).",
+    "effectiveDate": "2026-12-14",
+    "actions": [
+     "Advise clients to compare hourly rates with the current National Minimum/Living Wage rates for the worker’s age or apprenticeship status",
+     "Review contracts for unpaid working time, mandatory training, travel or uniform deductions that could reduce pay below the minimum",
+     "Encourage use of the GOV.UK ‘check your pay’ tool or HMRC app and, if underpayment is found, guide clients to report it to HMRC",
+     "Prepare clients for the April 2027 changes – rate increases and transfer of enforcement to the Fair Work Agency – by updating payroll systems now"
+    ],
+    "legislationRefs": [
+     "National Minimum Wage legislation",
+     "National Minimum Wage",
+     "National Living Wage",
+     "Fair Work Agency (FWA)"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-15T10:02:20.918Z"
+   }
   },
   {
    "id": "c88c6e723e0cab09",
@@ -336,7 +438,22 @@
    ],
    "hasBody": true,
    "changeNote": "First published.",
-   "firstPublished": "2026-12-14T10:00:01+00:00"
+   "firstPublished": "2026-12-14T10:00:01+00:00",
+   "ai": {
+    "summary": "Use form VAT1614G to disapply the option to tax when selling land to housing associations. Complete online or print, give the certificate to the buyer before the price is fixed, and keep a copy; no HMRC filing required.",
+    "whoAffected": "VAT‑registered businesses selling land to housing associations",
+    "effectiveDate": "2026-12-14T10:00:01Z",
+    "actions": [
+     "Gather all required information before starting the form",
+     "Complete VAT1614G online (or print and fill in by hand)",
+     "Provide the completed certificate to the buyer before the price is legally fixed",
+     "Retain the certificate; no need to send a copy to HMRC"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-15T10:02:25.850Z"
+   }
   },
   {
    "id": "4fe7cffe1e3a3393",
@@ -417,7 +534,27 @@
    ],
    "hasBody": true,
    "changeNote": "First published.",
-   "firstPublished": "2026-12-14T10:00:01+00:00"
+   "firstPublished": "2026-12-14T10:00:01+00:00",
+   "ai": {
+    "summary": "Use form VAT1614E to notify HMRC of a real estate election to tax land or buildings, either opting to tax future acquisitions or splitting a global option, by eligible persons and providing VAT number and property list.",
+    "whoAffected": "Directors, company secretaries, sole traders, partners, trustees, insolvency practitioners (with appointment confirmation), and agents with a signed authority letter from an authorised signatory.",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Confirm client is an eligible person (director, secretary, sole trader, partner, trustee, insolvency practitioner or authorised agent).",
+     "Gather the client’s VAT registration number and a list of all relevant properties containing the information required in section K of VAT Notice 742A.",
+     "Complete and submit form VAT1614E online, signing in with appropriate credentials (email confirmation code for insolvency practitioners).",
+     "Save or print the PDF record of the final submission page for your records."
+    ],
+    "legislationRefs": [
+     "section 7.6 of Opting to tax land and buildings (VAT Notice 742A)",
+     "section K of Opting to tax land and buildings (VAT Notice 742A)",
+     "VAT Notice 742A",
+     "form VAT1614E"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-15T10:02:32.393Z"
+   }
   },
   {
    "id": "fb21b1a3382ddc71",
@@ -1923,37 +2060,6 @@
    }
   },
   {
-   "id": "3fd5d9da5a8343da",
-   "title": "Self Assessment commercial software suppliers",
-   "url": "https://www.gov.uk/government/publications/self-assessment-commercial-software-suppliers",
-   "path": "/government/publications/self-assessment-commercial-software-suppliers",
-   "date": "2026-12-04T10:38:36Z",
-   "type": "guidance",
-   "source": "HMRC (GOV.UK)",
-   "description": "Find software suppliers for tax returns, supplementary pages and attachments.",
-   "categories": [
-    "personal"
-   ],
-   "hasBody": true,
-   "changeNote": "The list of Self Assessment commercial software suppliers has been updated with one addition.",
-   "firstPublished": "2014-01-01T00:00:00+00:00",
-   "ai": {
-    "summary": "Use the listed commercial software to file Self Assessment returns and attachments; check if the software includes HMRC data features, set up a unique GOV.UK One Login ID/password, and get technical support if you develop software.",
-    "whoAffected": "Agents, individual taxpayers and Self Assessment software developers using commercial software",
-    "effectiveDate": "Not stated in source",
-    "actions": [
-     "Check the approved software supplier list",
-     "Confirm with the supplier that their product includes the HMRC data feature for client or personal returns",
-     "Create a unique user ID and password via GOV.UK One Login before submitting returns",
-     "Contact technical support if you are a software developer"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-12-04T20:47:04.744Z"
-   }
-  },
-  {
    "id": "12ae22a952175157",
    "title": "Companies House data products",
    "url": "https://www.gov.uk/guidance/companies-house-data-products",
@@ -2709,38 +2815,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-12-01T23:54:29.214Z"
-   }
-  },
-  {
-   "id": "280594d00bb3e5d7",
-   "title": "Check the recognised overseas pension schemes notification list",
-   "url": "https://www.gov.uk/guidance/check-the-recognised-overseas-pension-schemes-notification-list",
-   "path": "/guidance/check-the-recognised-overseas-pension-schemes-notification-list",
-   "date": "2026-12-01T09:29:47Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "Find schemes that have told HMRC they meet the conditions to be a recognised overseas pension scheme (ROPS).",
-   "categories": [
-    "personal",
-    "pensions"
-   ],
-   "hasBody": true,
-   "changeNote": "The recognised overseas pension schemes notification list has been updated with 26 schemes added, 6 schemes removed one scheme amended.",
-   "firstPublished": "2018-06-15T00:00:00+01:00",
-   "ai": {
-    "summary": "HMRC publishes a list of schemes claiming recognised overseas pension scheme (ROPS) status twice monthly. The list may change at short notice and does not guarantee tax‑free transfers. Advisors must confirm tax liability, monitor updates, and advise clients accordingly.",
-    "whoAffected": "SMEs, owner‑managed businesses and self‑employed individuals considering transferring UK pension savings abroad",
-    "effectiveDate": "1st and 15th of each month (or next working day if weekend/public holiday)",
-    "actions": [
-     "Check the latest ROPS list before recommending any overseas pension transfer",
-     "Confirm with the client whether a transfer would attract UK tax using the list and current rules",
-     "Advise clients to seek professional financial advice and consider the age‑55 rule for pension access",
-     "Monitor the HMRC list for short‑notice changes and update client records accordingly"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-12-03T05:03:03.522Z"
    }
   },
   {
