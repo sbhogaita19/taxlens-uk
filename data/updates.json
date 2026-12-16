@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-16T16:00:01.483Z",
+ "generatedAt": "2026-12-16T21:01:14.930Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -72,8 +72,39 @@
    "label": "Other"
   }
  ],
- "count": 728,
+ "count": 729,
  "items": [
+  {
+   "id": "920d7b02d4db05cd",
+   "title": "HMRC email updates, videos and webinars about creative industries reliefs and expenditure credits",
+   "url": "https://www.gov.uk/guidance/hmrc-email-updates-videos-and-webinars-about-creative-industries-reliefs-and-expenditure-credits",
+   "path": "/guidance/hmrc-email-updates-videos-and-webinars-about-creative-industries-reliefs-and-expenditure-credits",
+   "date": "2026-12-16T16:02:41Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Learn more about Corporation Tax creative industries reliefs and expenditure credits you may be able to claim.",
+   "categories": [
+    "corptax"
+   ],
+   "hasBody": true,
+   "changeNote": "The YouTube video link for ‘Redeeming the value of your expenditure credit’ has been updated.",
+   "firstPublished": "2026-02-17T14:12:00+00:00",
+   "ai": {
+    "summary": "HMRC offers webinars and videos on creative industry tax reliefs and expenditure credits, covering certified, cultural, and theatre reliefs, claim processes, calculations, and redemption steps, plus an email update service.",
+    "whoAffected": "Companies in the creative industries (including SMEs) and their agents, as well as other businesses, employers and individuals interested in creative industry tax reliefs",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Register clients for upcoming webinars and advise joining 5 minutes early",
+     "Watch HMRC videos to understand reliefs and guide clients through claim preparation",
+     "Assist clients in calculating and claiming expenditure credits and amending claims as needed",
+     "Help clients redeem credits and subscribe to HMRC email updates"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-16T21:00:58.651Z"
+   }
+  },
   {
    "id": "6506dd451f5f023c",
    "title": "Payroll Giving agencies approved by HMRC",
@@ -346,7 +377,22 @@
    ],
    "hasBody": true,
    "changeNote": "Updated guidance about the information you’ll need to apply and what to do if you have lost your claim reference.",
-   "firstPublished": "2026-03-31T14:04:00+01:00"
+   "firstPublished": "2026-03-31T14:04:00+01:00",
+   "ai": {
+    "summary": "If HMRC has sent a letter saying you may have overpaid National Insurance, you can apply online (or by paper) for a refund using the claim reference and required details.",
+    "whoAffected": "Individuals or businesses who have received an HMRC letter indicating an overpayment or error in National Insurance contributions, excluding personal representatives handling someone else’s affairs.",
+    "effectiveDate": "2026-12-16",
+    "actions": [
+     "Confirm the client has an HMRC refund letter that includes a claim reference.",
+     "Collect the claim reference, bank details, employer name, PAYE reference and any Class 2/3 contributions or NI credits shown on the letter.",
+     "Submit the refund claim online via the HMRC service, or complete the paper form if online access isn’t possible.",
+     "If the claim reference is missing or lost, advise the client to follow the instructions in the letter or contact the National Insurance helpline."
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-16T21:01:01.356Z"
+   }
   },
   {
    "id": "f9dd76b9099420b9",
@@ -363,7 +409,24 @@
    ],
    "hasBody": true,
    "changeNote": "First published.",
-   "firstPublished": "2026-12-16T09:30:05+00:00"
+   "firstPublished": "2026-12-16T09:30:05+00:00",
+   "ai": {
+    "summary": "From 6 April 2027 most unused pension funds and death benefits will be treated as part of a deceased’s estate for Inheritance Tax, as set out in Finance Act 2026.",
+    "whoAffected": "Pension scheme members, their estates, personal representatives and beneficiaries, including owners of SMEs and self‑employed individuals with pension savings.",
+    "effectiveDate": "6 April 2027",
+    "actions": [
+     "Review clients' pension arrangements for IHT exposure",
+     "Advise on planning steps before the 6 April 2027 change",
+     "Update client communications on withholding, payment notices and intestacy matters",
+     "Monitor forthcoming HMRC secondary legislation and guidance"
+    ],
+    "legislationRefs": [
+     "Finance Act 2026"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-16T21:01:04.272Z"
+   }
   },
   {
    "id": "8cc81bdf2f1507a8",
@@ -1231,7 +1294,23 @@
    ],
    "hasBody": true,
    "changeNote": "Added translation",
-   "firstPublished": "2026-12-14T10:00:00+00:00"
+   "firstPublished": "2026-12-14T10:00:00+00:00",
+   "ai": {
+    "summary": "Use form VAT1614B to tell HMRC you no longer wish to be a relevant associate of an option‑to‑tax land or building, either automatically when conditions are met or by notifying HMRC with required details.",
+    "whoAffected": "Directors, company secretaries, sole traders, partners, trustees, insolvency practitioners and authorised agents who are currently relevant associates to an option‑to‑tax land or building.",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Check whether the four automatic‑stop conditions are satisfied; if not, complete form VAT1614B with the required information; gather VAT registration number, land‑registry title, property address and relevant dates; submit the form online and retain a PDF copy of the submission."
+    ],
+    "legislationRefs": [
+     "section E of Opting to tax land and buildings (VAT Notice 742A)",
+     "section 7.6 of Opting to tax land and buildings (VAT Notice 742A)",
+     "section 13.7 of Opting to tax land and buildings (VAT Notice 742A)"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-16T21:01:07.430Z"
+   }
   },
   {
    "id": "381ef174e3f9c9df",
@@ -1247,7 +1326,26 @@
    ],
    "hasBody": true,
    "changeNote": "Added translation",
-   "firstPublished": "2026-12-14T10:00:00+00:00"
+   "firstPublished": "2026-12-14T10:00:00+00:00",
+   "ai": {
+    "summary": "Use form VAT1614J to revoke a VAT option to tax land or buildings after 20 years, but only if you’re an authorised signatory (director, company secretary, sole trader, partner, trustee or insolvency practitioner) and meet the required conditions.",
+    "whoAffected": "Directors, company secretaries, sole traders, partners, trustees and insolvency practitioners who previously opted to tax land or buildings and now wish to revoke that option after 20 years.",
+    "effectiveDate": "2026-12-14T10:00:00Z",
+    "actions": [
+     "Confirm the client is an authorised signatory or has a signed letter of authority if acting as an agent",
+     "Collect VAT registration number, land registry title, property address, acquisition date and option start date",
+     "Log in to the online service, complete form VAT1614J and submit the revocation",
+     "Save or print the confirmation PDF before leaving the submission page"
+    ],
+    "legislationRefs": [
+     "section 7.6 of Opting to tax land and buildings (VAT Notice 742A)",
+     "section G of Opting to tax land and buildings (VAT Notice 742A)",
+     "VAT Notice 742A"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-16T21:01:10.432Z"
+   }
   },
   {
    "id": "0920e7829dc5513c",
@@ -2863,37 +2961,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-12-03T15:02:15.998Z"
-   }
-  },
-  {
-   "id": "920d7b02d4db05cd",
-   "title": "HMRC email updates, videos and webinars about creative industries reliefs and expenditure credits",
-   "url": "https://www.gov.uk/guidance/hmrc-email-updates-videos-and-webinars-about-creative-industries-reliefs-and-expenditure-credits",
-   "path": "/guidance/hmrc-email-updates-videos-and-webinars-about-creative-industries-reliefs-and-expenditure-credits",
-   "date": "2026-12-03T11:33:17Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "Learn more about Corporation Tax creative industries reliefs and expenditure credits you may be able to claim.",
-   "categories": [
-    "corptax"
-   ],
-   "hasBody": true,
-   "changeNote": "The video to 'find out what creative industry tax reliefs and expenditure credits are' has been updated. The 'Theatre Tax Relief' recorded webinar link has been updated.",
-   "firstPublished": "2026-02-17T14:12:00+00:00",
-   "ai": {
-    "summary": "HMRC provides videos and webinars explaining creative industry tax reliefs and expenditure credits, how to claim, calculate and redeem them, plus a specific Theatre Tax Relief session, and offers an email subscription for updates.",
-    "whoAffected": "Companies that may qualify for creative industry tax reliefs (including Theatre Tax Relief) and their agents, as well as other businesses, employers, individuals and self‑employed persons interested in the reliefs.",
-    "effectiveDate": "Not stated in source",
-    "actions": [
-     "Register clients for upcoming webinars and advise joining 5 minutes early",
-     "Direct clients to watch the HMRC videos on claiming, calculating and redeeming creative industry reliefs",
-     "Assist clients in making or amending claims and calculating qualifying expenditure credits",
-     "Subscribe to the HMRC email service and relay any updates to clients"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-12-03T15:02:19.167Z"
    }
   },
   {
@@ -12655,6 +12722,37 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-11-06T12:59:47.242Z"
+   }
+  },
+  {
+   "id": "aef7b0e3a0b62de9",
+   "title": "Northern Growth Strategy: Publications",
+   "url": "https://www.gov.uk/government/publications/northern-growth-strategy-publications",
+   "path": "/government/publications/northern-growth-strategy-publications",
+   "date": "2026-10-28T13:31:04Z",
+   "type": "policy_paper",
+   "source": "HM Treasury (GOV.UK)",
+   "description": "These documents set out the government’s plans to boost economic growth across the North of England, working in partnership with local leaders, businesses and other partners across the North.",
+   "categories": [
+    "selfemployed"
+   ],
+   "hasBody": true,
+   "changeNote": "Northern Growth Strategy: Invitation for Views - Summary of Responses and Government Response added.",
+   "firstPublished": "2026-01-14T12:55:00+00:00",
+   "ai": {
+    "summary": "The government is developing the Northern Growth Strategy with Mayors, businesses and partners to boost growth in the North, including a case for change, next steps, and a response to 131 business views, with a new commissioner appointed to drive delivery and private investment.",
+    "whoAffected": "Businesses, Mayors and local leaders in the North of England",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Monitor updates to the Northern Growth Strategy and Autumn Budget announcements",
+     "Advise clients on any new growth measures or incentives that may arise",
+     "Assist clients in providing evidence or feedback if consultation opportunities are announced",
+     "Help clients identify and access private investment opportunities linked to the strategy"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-16T21:01:13.430Z"
    }
   },
   {
