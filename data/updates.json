@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-16T01:15:14.262Z",
+ "generatedAt": "2026-12-16T05:55:10.128Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -293,7 +293,22 @@
    ],
    "hasBody": true,
    "changeNote": "The list of Self Assessment commercial software suppliers has been updated with one addition.",
-   "firstPublished": "2014-01-01T00:00:00+00:00"
+   "firstPublished": "2014-01-01T00:00:00+00:00",
+   "ai": {
+    "summary": "Use approved commercial software to file Self Assessment returns and attachments. Verify the software can pull HMRC data, ensure you have a unique GOV.UK One Login ID/password, and seek supplier support if needed.",
+    "whoAffected": "Tax agents, individual taxpayers, and Self Assessment software developers (including SME accountants)",
+    "effectiveDate": "2026-12-15",
+    "actions": [
+     "Check that your software is on the approved supplier list",
+     "Confirm the product includes the HMRC data‑retrieval feature for client or personal returns",
+     "Create a unique user ID and password via GOV.UK One Login before submitting",
+     "Contact the software supplier for technical support if you are a developer"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-16T05:54:46.195Z"
+   }
   },
   {
    "id": "e0b0d53fff36315b",
@@ -309,7 +324,22 @@
    ],
    "hasBody": true,
    "changeNote": "Information has been updated to clarify that if your company is in a members' voluntary liquidation then you must file your Company Tax Return (CT600) online. Information about what you need to do if you're an insolvency practitioner for company in an MVL and how accounting periods apply for solvent companies has been added.",
-   "firstPublished": "2011-06-13T00:00:00+01:00"
+   "firstPublished": "2011-06-13T00:00:00+01:00",
+   "ai": {
+    "summary": "When a company ends, insolvent firms may be exempt from the mandatory online filing of their Company Tax Return, while others must still file CT600 online.",
+    "whoAffected": "Companies winding up, especially insolvent ones, and their insolvency practitioners",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Determine if the company is insolvent",
+     "Check whether the legal exemption for online filing applies",
+     "If exempt, you do not need to file the return online",
+     "If not exempt, ensure the Company Tax Return (CT600) is filed online"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-16T05:54:49.083Z"
+   }
   },
   {
    "id": "254765c2dc5b6d2a",
@@ -338,7 +368,26 @@
    ],
    "hasBody": true,
    "changeNote": "'Who this guide is for' section updated to clarify that this guide does not support data access requests from individuals, and to signpost to the appropriate GOV.UK guidance.",
-   "firstPublished": "2025-12-15T00:00:00+00:00"
+   "firstPublished": "2025-12-15T00:00:00+00:00",
+   "ai": {
+    "summary": "Guidance for UK government departments, devolved administrations, public bodies and local authorities on requesting HMRC data, covering problem definition, existing data checks, cost and timing, data held, legal requirements and the request process via the Data Sharing Front Door team.",
+    "whoAffected": "UK government departments, devolved governments, public bodies and local authorities",
+    "effectiveDate": "2026-12-15",
+    "actions": [
+     "Define the data need and check if it’s already available; consider any costs and plan timing",
+     "Prepare a request using HMRC’s standard template and submit it to the Data Sharing Front Door team",
+     "Ensure the request includes the appropriate legal gateway, MOU and data protection assessment",
+     "Confirm compliance with the Commissioners of Revenue and Customs Act 2005, UK GDPR and the Data Protection Act 2018"
+    ],
+    "legislationRefs": [
+     "Commissioners of Revenue and Customs Act 2005",
+     "UK GDPR",
+     "Data Protection Act 2018"
+    ],
+    "relevance": "low",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-16T05:54:51.740Z"
+   }
   },
   {
    "id": "39f25ab136bee9bc",
@@ -354,7 +403,22 @@
    ],
    "hasBody": true,
    "changeNote": "First published.",
-   "firstPublished": "2026-12-15T11:35:29+00:00"
+   "firstPublished": "2026-12-15T11:35:29+00:00",
+   "ai": {
+    "summary": "HMRC provides payroll test data for developers to use in testing and to verify their software against HMRC guidance and specifications.",
+    "whoAffected": "Software developers creating payroll software",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Download the payroll test data from the HMRC publication",
+     "Run the test data through the payroll software you develop or support",
+     "Compare the software output with HMRC guidance and specifications",
+     "Document any mismatches and address them before client use"
+    ],
+    "legislationRefs": [],
+    "relevance": "medium",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-16T05:54:54.338Z"
+   }
   },
   {
    "id": "280594d00bb3e5d7",
@@ -673,7 +737,25 @@
    ],
    "hasBody": true,
    "changeNote": "Section 4 has been updated to advise that the relevant VAT1614 forms should now be completed online and to advise no acknowledgement letter will be issued — the summary page should be printed as proof. Section 6 has been updated to clarify that you may need to register for VAT if the total value of taxable supplies, including those related to opted land or property exceeds the VAT registration threshold.",
-   "firstPublished": "2014-04-16T00:00:00+01:00"
+   "firstPublished": "2014-04-16T00:00:00+01:00",
+   "ai": {
+    "summary": "The notice explains how to opt to tax land or buildings, the scope of the option, when you can exclude new buildings, and the need to notify HMRC, allowing VAT recovery on supplies that would otherwise be exempt.",
+    "whoAffected": "Businesses or individuals that make or intend to make supplies of any interest in land, buildings or civil engineering works, including SMEs, owner‑managed businesses and the self‑employed.",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Determine whether the client wants to opt to tax land or a specific building and define the area to be covered.",
+     "Notify HMRC of the option using the appropriate VAT1614 form (online) and keep the printed summary page as proof.",
+     "If a new building is to be excluded, submit an exclusion notice to HMRC and retain evidence of the exclusion.",
+     "Maintain records of the option, any exclusions or revocations, and advise on VAT recovery of related costs."
+    ],
+    "legislationRefs": [
+     "Schedule 10 of the VAT Act 1994",
+     "Group 1 of Schedule 9 to the Value Added Tax Act 1994"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-16T05:54:58.317Z"
+   }
   },
   {
    "id": "ecf4f91cd770d6c0",
@@ -822,7 +904,27 @@
    ],
    "hasBody": true,
    "changeNote": "Added translation",
-   "firstPublished": "2026-12-14T10:00:00+00:00"
+   "firstPublished": "2026-12-14T10:00:00+00:00",
+   "ai": {
+    "summary": "Use form VAT1614C to revoke an option to tax land/buildings within six months if no tax charged, no transfer of going concern and other conditions are met; must be signed by an authorised signatory or an agent with authority.",
+    "whoAffected": "Directors, company secretaries, sole traders, partners, trustees, insolvency practitioners and agents acting on their behalf who have opted to tax land or buildings.",
+    "effectiveDate": "2026-12-14",
+    "actions": [
+     "Confirm the client meets all revocation conditions (under 6 months, no tax charged, no transfer of a going concern, and meets any additional condition in section F of VAT Notice 742A).",
+     "Collect required details: VAT registration number, land registry title number, property address, acquisition date, option effective date, and any signed letter of authority or EIS reference if applicable.",
+     "Complete and submit form VAT1614C online, signing in with appropriate credentials (email confirmation code for insolvency practitioners).",
+     "Save or print the PDF confirmation of submission as a record before leaving the final submission page."
+    ],
+    "legislationRefs": [
+     "VAT Notice 742A",
+     "section 7.6 of Opting to tax land and buildings (VAT Notice 742A)",
+     "section F of Opting to tax land and buildings (VAT Notice 742A)",
+     "form VAT1614C"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-16T05:55:01.995Z"
+   }
   },
   {
    "id": "0d1559d3a1b25d0e",
@@ -870,7 +972,26 @@
    ],
    "hasBody": true,
    "changeNote": "Added translation",
-   "firstPublished": "2026-12-14T10:00:00+00:00"
+   "firstPublished": "2026-12-14T10:00:00+00:00",
+   "ai": {
+    "summary": "Use form VAT1614A to notify HMRC of opting to tax land or buildings; only authorised signatories (directors, secretaries, sole traders, partners, trustees, insolvency practitioners) may submit, with agents needing a letter of authority. Provide VAT number, title number, start date, exempt supplies details, and required confirmations.",
+    "whoAffected": "Directors, company secretaries, sole traders, partners, trustees, insolvency practitioners and agents acting for them who wish to opt to tax land or buildings.",
+    "effectiveDate": "2026-12-14",
+    "actions": [
+     "Confirm the client is an authorised signatory or has a signed letter of authority if acting as an agent",
+     "Collect the VAT registration number, land registry title number, intended option start date and details of any exempt supplies in the previous 10 years",
+     "Complete and submit form VAT1614A online via the HMRC portal, using appropriate sign‑in method (email code for insolvency practitioners)",
+     "Save or print the PDF confirmation of submission for the client’s records"
+    ],
+    "legislationRefs": [
+     "VAT Notice 742A",
+     "form VAT1614A",
+     "form VAT1614H"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-16T05:55:08.626Z"
+   }
   },
   {
    "id": "46dd874b6a8f0945",
