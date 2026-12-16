@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-16T05:55:10.128Z",
+ "generatedAt": "2026-12-16T16:00:01.483Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -72,8 +72,299 @@
    "label": "Other"
   }
  ],
- "count": 722,
+ "count": 728,
  "items": [
+  {
+   "id": "6506dd451f5f023c",
+   "title": "Payroll Giving agencies approved by HMRC",
+   "url": "https://www.gov.uk/government/publications/payroll-giving-approved-agencies",
+   "path": "/government/publications/payroll-giving-approved-agencies",
+   "date": "2026-12-16T15:58:03Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "Find a list of organisations approved and monitored by HMRC for Payroll Giving purposes.",
+   "categories": [
+    "paye"
+   ],
+   "hasBody": true,
+   "changeNote": "The approved agencies list for Payroll Giving has been updated with one amendment.",
+   "firstPublished": "2014-12-05T00:00:00+00:00",
+   "ai": {
+    "summary": "The HMRC list shows agencies that have opted to be listed for Payroll Giving; it isn’t exhaustive and some agencies limit which employers they serve. Unlisted agencies can supply an HMRC approval letter if needed.",
+    "whoAffected": "Employers and payroll staff in SMEs/owner‑managed businesses who want to set up Payroll Giving",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Check the current HMRC approved agencies list when advising clients",
+     "Tell clients the list is not exhaustive and unlisted agencies can provide an HMRC approval letter",
+     "Confirm any agency’s employer restrictions before recommending it",
+     "Refer clients to HMRC for further Payroll Giving guidance"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-16T15:59:30.286Z"
+   }
+  },
+  {
+   "id": "a7112ed3e2b8d12e",
+   "title": "HMRC email updates, videos and webinars for off-payroll working",
+   "url": "https://www.gov.uk/guidance/help-and-support-for-off-payroll-working",
+   "path": "/guidance/help-and-support-for-off-payroll-working",
+   "date": "2026-12-16T15:49:37Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Learn more about off-payroll working rules, often known as IR35.",
+   "categories": [
+    "paye"
+   ],
+   "hasBody": true,
+   "changeNote": "Recorded webinar links for ‘Status determinations and disagreements’, ‘Contracted out services and statements of work’ have been updated. The recorded webinar for clients and agents for ‘Changes to off-payroll working rules from April 2021’ has also been updated.",
+   "firstPublished": "2020-02-24T00:00:00+00:00",
+   "ai": {
+    "summary": "HMRC offers email updates, webinars and recorded sessions on the off‑payroll (IR35) rules that changed in April 2021, covering how the changes affect businesses using contractors, client organisations, agencies, tax agents and contractors themselves, plus communication tools.",
+    "whoAffected": "Businesses that engage contractors, client organisations, employment agencies, tax agents and contractors",
+    "effectiveDate": "April 2021",
+    "actions": [
+     "Subscribe to HMRC’s email updates for off‑payroll guidance",
+     "Register for upcoming webinars and join early",
+     "Watch the relevant recorded webinars for clients, agents and contractors",
+     "Use the communication resources (factsheets, flow charts, case studies) to inform clients and workers"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-16T15:59:33.102Z"
+   }
+  },
+  {
+   "id": "35e504b411b65052",
+   "title": "HMRC email updates, videos and webinars for VAT",
+   "url": "https://www.gov.uk/guidance/hmrc-email-updates-videos-and-webinars-for-vat",
+   "path": "/guidance/hmrc-email-updates-videos-and-webinars-for-vat",
+   "date": "2026-12-16T15:36:22Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Learn more about VAT including accounting schemes, VAT Returns and keeping records.",
+   "categories": [
+    "vat"
+   ],
+   "hasBody": true,
+   "changeNote": "The live webinar for ‘VAT accounting schemes’ has been updated. The recorded webinar about ‘VAT on private school fees — what you need to do and when and how to register’ has been updated. A YouTube video link for ‘What is HMRC Assist’ has been added.",
+   "firstPublished": "2017-09-29T00:00:00+01:00",
+   "ai": {
+    "summary": "HMRC offers email updates and a range of live and recorded webinars covering VAT topics such as registration, accounting schemes, the Flat Rate Scheme, construction reverse charge, private‑school fees and using HMRC Assist, plus videos on adding taxes and fraud awareness, to help businesses stay compliant.",
+    "whoAffected": "SMEs, owner‑managed businesses, self‑employed and other VAT‑registered entities, including education providers and construction firms",
+    "effectiveDate": "2026-12-16T15:36:22Z",
+    "actions": [
+     "Subscribe to the HMRC help and support email service for VAT updates",
+     "Register for live webinars relevant to client needs and advise clients to attend",
+     "Watch recorded webinars to guide clients on registration, schemes and compliance",
+     "Use the VAT Registration Estimator and HMRC Assist resources when assisting clients"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-16T15:59:37.291Z"
+   }
+  },
+  {
+   "id": "762c681d2e5f0788",
+   "title": "Child Trust Fund providers guidance",
+   "url": "https://www.gov.uk/government/publications/child-trust-fund-guidance-notes-for-providers",
+   "path": "/government/publications/child-trust-fund-guidance-notes-for-providers",
+   "date": "2026-12-16T15:24:14Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "Guidance for Child Trust Fund (CTF) providers on how to operate a Child Trust Fund scheme.",
+   "categories": [
+    "iht"
+   ],
+   "hasBody": true,
+   "changeNote": "The ‘Qualifying investments for the CTF’ section of ‘Child Trust Fund guidance notes for providers’ has been updated to confirm the transition period end date for funds recognised under the Temporary Marketing Permissions Regime and the changes to qualifying funds from 1 January 2028.",
+   "firstPublished": "2013-11-11T00:00:00+00:00",
+   "ai": {
+    "summary": "Guidance for Child Trust Fund providers outlines who can become a provider and how to run a scheme, with updates on qualifying investments, the end of the Temporary Marketing Permissions Regime transition period, and changes effective from 1 January 2028.",
+    "whoAffected": "Child Trust Fund providers and advisers handling CTF schemes",
+    "effectiveDate": "1 January 2028",
+    "actions": [
+     "Review the updated guidance notes for providers",
+     "Identify any funds affected by the Temporary Marketing Permissions Regime transition end",
+     "Confirm that client CTF investments meet the new qualifying‑fund criteria from the effective date",
+     "Subscribe to the tax‑free savings newsletters for further updates"
+    ],
+    "legislationRefs": [],
+    "relevance": "medium",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-16T15:59:40.343Z"
+   }
+  },
+  {
+   "id": "48b0abac0730d36e",
+   "title": "Start or end an exception to mandatory payrolling of benefits",
+   "url": "https://www.gov.uk/guidance/start-or-end-an-exception-to-mandatory-payrolling-of-benefits",
+   "path": "/guidance/start-or-end-an-exception-to-mandatory-payrolling-of-benefits",
+   "date": "2026-12-16T15:19:22Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Use this form to ask HMRC to start or end an exception for globally mobile employees from mandatory payrolling of benefits in kind.",
+   "categories": [
+    "paye"
+   ],
+   "hasBody": true,
+   "changeNote": "A link to examples to understand if you have enough information to payroll benefits has been added. A section has been added on what to do if there are delays in getting information.",
+   "firstPublished": "2026-11-05T10:00:00+00:00",
+   "ai": {
+    "summary": "Employers must payroll company cars, vans and medical insurance from 6 April 2027, but can apply for an HMRC exception for globally mobile staff to report these benefits on P11D at year‑end if they lack information.",
+    "whoAffected": "Employers of globally mobile employees, especially SMEs and owner‑managed businesses that provide company cars, vans or medical insurance.",
+    "effectiveDate": "6 April 2027",
+    "actions": [
+     "Identify globally mobile employees who meet the eligibility criteria (benefits in at least two tax periods and insufficient information).",
+     "Submit the online exception form to HMRC before the payroll start date, providing required employee and employer details.",
+     "If the exception is granted, stop payroll of the specified benefits and report them on P11D and P11D(b) at the end of the tax year.",
+     "Keep records of the application, employee details, submission dates and any HMRC correspondence."
+    ],
+    "legislationRefs": [
+     "P11D",
+     "P11D(b)",
+     "PAYE"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-16T15:59:44.341Z"
+   }
+  },
+  {
+   "id": "f927cf9b20b66c10",
+   "title": "Agent Update: issue 150",
+   "url": "https://www.gov.uk/government/publications/agent-update-issue-150",
+   "path": "/government/publications/agent-update-issue-150",
+   "date": "2026-12-16T12:00:00Z",
+   "type": "correspondence",
+   "source": "HMRC (GOV.UK)",
+   "description": "Use the Agent Update to get updates and information from HMRC if you're a tax agent or adviser.",
+   "categories": [
+    "agents"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-16T12:00:00+00:00",
+   "ai": {
+    "summary": "HMRC’s Agent Update provides tax agents and advisers with news, reminders and links to services; the next edition arrives in January 2027 and covers tax, borders, Making Tax Digital and more.",
+    "whoAffected": "Tax agents and advisers, including those advising SMEs, owner‑managed businesses and the self‑employed",
+    "effectiveDate": "January 2027",
+    "actions": [
+     "Sign up for email reminders to know when future editions are published",
+     "Monitor the January 2027 edition for updates on tax, borders, Making Tax Digital and HMRC agent services",
+     "Review the highlighted topics to ensure your advice reflects the latest HMRC guidance",
+     "Use the links provided in the update to access relevant HMRC services and support"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-16T15:59:47.019Z"
+   }
+  },
+  {
+   "id": "7c0f9c706f97f245",
+   "title": "Technical interface specifications for Companies House software",
+   "url": "https://www.gov.uk/government/publications/technical-interface-specifications-for-companies-house-software",
+   "path": "/government/publications/technical-interface-specifications-for-companies-house-software",
+   "date": "2026-12-16T11:31:21Z",
+   "type": "guidance",
+   "source": "Companies House (GOV.UK)",
+   "description": "Technical specifications for developing software to send information to Companies House digitally.",
+   "categories": [
+    "reporting"
+   ],
+   "hasBody": true,
+   "changeNote": "Updated the Companies House technical interface specification (TIS) for accounts.",
+   "firstPublished": "2023-09-14T00:00:00+01:00",
+   "ai": {
+    "summary": "The specification outlines technical requirements for software that files information to Companies House, requiring XML, iXBRL, zip handling knowledge and understanding of file structures and validation rules.",
+    "whoAffected": "Software developers and package accounts filers creating filing software for Companies House",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Identify clients developing Companies House filing software",
+     "Confirm they have XML (and iXBRL for accounts) expertise",
+     "Advise them to study the file structure and validation rules",
+     "Direct any queries to xml@companieshouse.gov.uk"
+    ],
+    "legislationRefs": [],
+    "relevance": "medium",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-16T15:59:50.228Z"
+   }
+  },
+  {
+   "id": "1621f94abc328758",
+   "title": "Make a disclosure about misusing your till system",
+   "url": "https://www.gov.uk/guidance/make-a-disclosure-about-misusing-your-till-system",
+   "path": "/guidance/make-a-disclosure-about-misusing-your-till-system",
+   "date": "2026-12-16T10:45:46Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Use this form to tell HMRC that you've been using your till system to reduce your tax bill.",
+   "categories": [
+    "compliance"
+   ],
+   "hasBody": true,
+   "changeNote": "When reporting someone else for the misuse of till systems, ‘Electronic sales suppression’ should now be chosen as the type of activity.",
+   "firstPublished": "2023-01-06T00:00:00+00:00",
+   "ai": {
+    "summary": "The form lets individuals, nominated partners, company officers or agents disclose using till systems to reduce tax (electronic sales suppression). Disclosure can reduce penalties; not disclosing may lead to investigations and higher fines.",
+    "whoAffected": "Individuals, nominated partners, company officers and agents who have used or know of till‑system misuse to under‑declare sales, especially in SMEs and owner‑managed businesses.",
+    "effectiveDate": "2026-12-16",
+    "actions": [
+     "Gather the required personal and business details (name, NI number, VAT reference, sales figures, dates of till use)",
+     "Complete and submit the HMRC disclosure form for electronic sales suppression",
+     "Advise the client on potential penalties and interest and the benefit of early disclosure",
+     "If the client cannot use the form due to health or personal circumstances, arrange a call to HMRC helpline"
+    ],
+    "legislationRefs": [
+     "CC/FS68A — Compliance checks: Electronic sales suppression — possession of tools",
+     "CC/FS7A — Compliance checks for penalties of inaccuracies in returns or documents",
+     "CC/FS9 — Compliance checks: The Human Rights Act and penalties",
+     "CC/FS11 — Compliance checks: penalties for failure to notify",
+     "CC/FS17 — Compliance checks: penalties for offshore non‑compliance"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-16T15:59:53.805Z"
+   }
+  },
+  {
+   "id": "9735bf5df7ed658e",
+   "title": "Apply for a refund of National Insurance contributions",
+   "url": "https://www.gov.uk/guidance/apply-for-a-refund-of-national-insurance-contributions",
+   "path": "/guidance/apply-for-a-refund-of-national-insurance-contributions",
+   "date": "2026-12-16T10:00:11Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "If HMRC has sent you a letter about too much National Insurance being paid, you can apply for a refund.",
+   "categories": [
+    "nic"
+   ],
+   "hasBody": true,
+   "changeNote": "Updated guidance about the information you’ll need to apply and what to do if you have lost your claim reference.",
+   "firstPublished": "2026-03-31T14:04:00+01:00"
+  },
+  {
+   "id": "f9dd76b9099420b9",
+   "title": "Inheritance Tax on Pensions: Technical note 3",
+   "url": "https://www.gov.uk/government/publications/inheritance-tax-on-pensions-technical-note-3",
+   "path": "/government/publications/inheritance-tax-on-pensions-technical-note-3",
+   "date": "2026-12-16T09:30:05Z",
+   "type": "policy_paper",
+   "source": "HMRC (GOV.UK)",
+   "description": "This third and final technical note provides further information to that provided in technical notes 1 and 2 which cover the changes to Inheritance Tax on pensions announced at Autumn Budget 2024.",
+   "categories": [
+    "iht",
+    "budget"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-16T09:30:05+00:00"
+  },
   {
    "id": "8cc81bdf2f1507a8",
    "title": "Further information on Budget 2026 policy costings",
@@ -2967,42 +3258,6 @@
    }
   },
   {
-   "id": "48b0abac0730d36e",
-   "title": "Start or end an exception to mandatory payrolling of benefits",
-   "url": "https://www.gov.uk/guidance/start-or-end-an-exception-to-mandatory-payrolling-of-benefits",
-   "path": "/guidance/start-or-end-an-exception-to-mandatory-payrolling-of-benefits",
-   "date": "2026-12-01T14:41:10Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "Use this form to ask HMRC to start or end an exception for globally mobile employees from mandatory payrolling of benefits in kind.",
-   "categories": [
-    "paye"
-   ],
-   "hasBody": true,
-   "changeNote": "Guidance has been corrected to say that to be eligible for an exception, globally mobile employees need to be likely to receive benefits or expenses in at least 2 tax periods in a tax year.",
-   "firstPublished": "2026-11-05T10:00:00+00:00",
-   "ai": {
-    "summary": "From 6 April 2027 employers must payroll company cars, vans and medical insurance. An exception can be applied for eligible globally‑mobile staff who will receive benefits in at least two tax periods, allowing reporting on P11D/P11D(b) instead. The exception lasts until an end date is given or the employee ceases to qualify.",
-    "whoAffected": "Employers with globally‑mobile employees who receive benefits or expenses in kind, including SMEs and owner‑managed businesses with such staff",
-    "effectiveDate": "6 April 2027",
-    "actions": [
-     "Identify globally‑mobile employees and confirm they will receive benefits in at least two tax periods in a tax year",
-     "Complete and submit HMRC’s online exception form with required employer and employee details before the intended start date",
-     "Stop payroll reporting of the employee’s benefits from the exception start date and report them on P11D and P11D(b) at year‑end",
-     "Maintain records of the form submission, reference numbers and monitor employee circumstances to submit an end‑exception form when eligibility changes"
-    ],
-    "legislationRefs": [
-     "P11D",
-     "P11D(b)",
-     "PAYE",
-     "EP Appendix"
-    ],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-12-01T23:54:17.688Z"
-   }
-  },
-  {
    "id": "2a1411689586c1b6",
    "title": "Insolvency practitioner bulletin 3 (2026): changes to how post deregistration VAT is claimed and repaid",
    "url": "https://www.gov.uk/government/publications/insolvency-practitioner-bulletin-3-2026-changes-to-how-post-deregistration-vat-is-claimed-and-repaid",
@@ -5060,37 +5315,6 @@
    }
   },
   {
-   "id": "6506dd451f5f023c",
-   "title": "Payroll Giving agencies approved by HMRC",
-   "url": "https://www.gov.uk/government/publications/payroll-giving-approved-agencies",
-   "path": "/government/publications/payroll-giving-approved-agencies",
-   "date": "2026-11-18T13:34:46Z",
-   "type": "guidance",
-   "source": "HMRC (GOV.UK)",
-   "description": "Find a list of organisations approved and monitored by HMRC for Payroll Giving purposes.",
-   "categories": [
-    "paye"
-   ],
-   "hasBody": true,
-   "changeNote": "The approved agencies list for Payroll Giving has been updated with one amendment.",
-   "firstPublished": "2014-12-05T00:00:00+00:00",
-   "ai": {
-    "summary": "The HMRC list shows agencies that have opted to be listed for Payroll Giving; it isn’t exhaustive, and some agencies limit which employers they serve. Unlisted agencies can supply an HMRC approval letter if needed.",
-    "whoAffected": "Employers, including SMEs and owner‑managed businesses, who want to set up Payroll Giving for staff",
-    "effectiveDate": "2026-11-18T13:34:46Z",
-    "actions": [
-     "Check the current HMRC approved agencies list when advising clients on Payroll Giving",
-     "Tell clients the list is not exhaustive and that unlisted agencies can provide an HMRC approval letter",
-     "Confirm any agency’s restrictions on which employers they can serve",
-     "Refer clients to HMRC for further guidance"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-18T14:00:21.283Z"
-   }
-  },
-  {
    "id": "6e5203bb5744fd83",
    "title": "Tax adviser registration opens for payroll professionals",
    "url": "https://www.gov.uk/government/news/tax-adviser-registration-opens-for-payroll-professionals",
@@ -7074,37 +7298,6 @@
    }
   },
   {
-   "id": "7c0f9c706f97f245",
-   "title": "Technical interface specifications for Companies House software",
-   "url": "https://www.gov.uk/government/publications/technical-interface-specifications-for-companies-house-software",
-   "path": "/government/publications/technical-interface-specifications-for-companies-house-software",
-   "date": "2026-11-09T10:12:33Z",
-   "type": "guidance",
-   "source": "Companies House (GOV.UK)",
-   "description": "Technical specifications for developing software to send information to Companies House digitally.",
-   "categories": [
-    "reporting"
-   ],
-   "hasBody": true,
-   "changeNote": "Uploaded most recent version of Companies House technical interface specification (TIS) for accounts. ",
-   "firstPublished": "2023-09-14T00:00:00+01:00",
-   "ai": {
-    "summary": "The specification details technical requirements for software that files company accounts digitally, requiring XML, iXBRL, zip handling knowledge, and understanding of file structures and validation rules.",
-    "whoAffected": "Software developers of accounts packages, package accounts filers, and firms that provide or use accounting software for filing with Companies House",
-    "effectiveDate": "Not stated in source",
-    "actions": [
-     "Identify clients who develop or use accounts filing software",
-     "Confirm they have XML and iXBRL expertise as required",
-     "Review the file structure and validation rules against the TIS",
-     "Contact Companies House at xml@companieshouse.gov.uk for clarification"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-09T13:55:51.056Z"
-   }
-  },
-  {
    "id": "6d5b73e46efc137d",
    "title": "National Minimum Wage information for employers",
    "url": "https://www.gov.uk/government/publications/national-minimum-wage-information-for-employers-nmw-fs1",
@@ -7315,37 +7508,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-11-06T12:58:54.926Z"
-   }
-  },
-  {
-   "id": "35e504b411b65052",
-   "title": "HMRC email updates, videos and webinars for VAT",
-   "url": "https://www.gov.uk/guidance/hmrc-email-updates-videos-and-webinars-for-vat",
-   "path": "/guidance/hmrc-email-updates-videos-and-webinars-for-vat",
-   "date": "2026-11-06T10:28:11Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "Learn more about VAT including accounting schemes, VAT Returns and keeping records.",
-   "categories": [
-    "vat"
-   ],
-   "hasBody": true,
-   "changeNote": "The recorded webinar for 'The reduced rate of VAT during the children's summer holidays' has been removed. The recorded webinar for 'VAT on private school fees — checking if you need to register' has been updated.",
-   "firstPublished": "2017-09-29T00:00:00+01:00",
-   "ai": {
-    "summary": "HMRC offers email updates and a range of live and recorded webinars covering VAT registration, schemes, private school fees, construction reverse charge, and other VAT matters, plus guidance on adding taxes to Business Tax Account and reporting fraud.",
-    "whoAffected": "Businesses and agents dealing with VAT – including SMEs, owner‑managed firms, self‑employed educators, construction companies, and anyone needing to register, charge or reclaim VAT.",
-    "effectiveDate": "2026-11-06",
-    "actions": [
-     "Subscribe to HMRC email updates to stay informed on VAT topics.",
-     "Register for and attend live webinars relevant to client sectors (e.g., accounting schemes, reverse charge).",
-     "Watch recorded webinars to advise clients on specific issues such as private school fees or VAT registration.",
-     "Use the VAT Registration Estimator and guide clients on adding VAT to their Business Tax Account."
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-06T12:58:58.284Z"
    }
   },
   {
