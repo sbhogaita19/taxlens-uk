@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-17T11:42:36.105Z",
+ "generatedAt": "2026-12-17T17:54:52.249Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -72,8 +72,155 @@
    "label": "Other"
   }
  ],
- "count": 730,
+ "count": 731,
  "items": [
+  {
+   "id": "0b7b4f710cff6694",
+   "title": "Changes to employee share schemes, including Company Share Option Plan and Enterprise Management Incentives",
+   "url": "https://www.gov.uk/government/publications/changes-to-employee-share-schemes-including-company-share-option-plan-and-enterprise-management-incentives",
+   "path": "/government/publications/changes-to-employee-share-schemes-including-company-share-option-plan-and-enterprise-management-incentives",
+   "date": "2026-12-17T16:14:04Z",
+   "type": "policy_paper",
+   "source": "HMRC (GOV.UK)",
+   "description": "This tax information and impact note is about changes to the rules for employee share schemes.",
+   "categories": [
+    "cgt",
+    "budget"
+   ],
+   "hasBody": true,
+   "changeNote": "Information about the commencement of the removal of the interaction between Company Share Option Plan (CSOP) options and the Enterprise Management Incentive (EMI) option limit has been amended in the section ‘Operative date’. This is to clarify the position following a government amendment.",
+   "firstPublished": "2026-10-28T17:36:00+00:00",
+   "ai": {
+    "summary": "The measure increases CSOP individual option limits, removes CSOP‑EMI limit interaction, extends CSOP exercise periods, lengthens exemptions from disguised remuneration rules, expands the Employee Ownership Trusts exception, and lengthens EMI exercise windows after disqualifying events, effective 6 April 2027.",
+    "whoAffected": "Employers that run Company Share Option Plans (CSOP) or Enterprise Management Incentives (EMI) schemes, including SMEs and owner‑managed businesses",
+    "effectiveDate": "6 April 2027",
+    "actions": [
+     "Review client CSOP option limits and advise on the higher individual caps",
+     "Recalculate EMI option limits now that the CSOP‑EMI interaction is removed",
+     "Update client documentation on the longer CSOP exercise period and the extended EMI exercise window after disqualifying events",
+     "Advise clients on the extended exemption period from disguised remuneration rules and the broader Employee Ownership Trusts exception"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-17T17:54:41.407Z"
+   }
+  },
+  {
+   "id": "ecaf8ae7b5846e60",
+   "title": "Pay taxes, penalties or enquiry settlements",
+   "url": "https://www.gov.uk/guidance/pay-taxes-penalties-or-enquiry-settlements",
+   "path": "/guidance/pay-taxes-penalties-or-enquiry-settlements",
+   "date": "2026-12-17T15:49:32Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "How to pay taxes, penalties and enquiry settlements to HMRC if you cannot find instructions in other ‘paying HMRC’ guides, or if your payment reference starts with X.",
+   "categories": [
+    "compliance"
+   ],
+   "hasBody": true,
+   "changeNote": "Guidance on how to request a paying-in slip from HMRC has been added to the section ‘If you do not have a paying-in slip’.",
+   "firstPublished": "2014-11-05T00:00:00+00:00",
+   "ai": {
+    "summary": "This guide explains how to pay taxes, penalties or enquiry settlements to HMRC when the payment reference starts with X, covering online methods, bank transfers, cheque or cash, and how to obtain a paying‑in slip if needed.",
+    "whoAffected": "Clients who need to pay HMRC taxes, penalties or enquiry settlements and have a payment reference beginning with X, including SMEs, owner‑managed businesses and the self‑employed.",
+    "effectiveDate": "2026-12-17T15:49:32Z",
+    "actions": [
+     "Confirm the client’s 14‑ or 15‑character X‑reference from their payslip or Notice to Pay",
+     "Choose an appropriate payment method (online bank approval, Direct Debit, card, bank transfer, cheque or cash) and ensure the reference is entered correctly",
+     "If the client lacks a paying‑in slip, email manualpayslip@hmrc.gov.uk with the reference to request one and allow up to 4 weeks for delivery",
+     "Advise the client on timing (e.g., set up Direct Debit 5 working days in advance, allow processing times for Bacs or CHAPS)"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-17T17:54:44.223Z"
+   }
+  },
+  {
+   "id": "ef0d8fd09d1b3a4b",
+   "title": "Finance Bill 2026-27: Public Bill Committee",
+   "url": "https://www.gov.uk/government/publications/finance-bill-2026-27-public-bill-committee",
+   "path": "/government/publications/finance-bill-2026-27-public-bill-committee",
+   "date": "2026-12-17T15:47:52Z",
+   "type": "policy_paper",
+   "source": "HMRC (GOV.UK)",
+   "description": "Explanatory Notes for government amendments in Public Bill Committee of Finance Bill 2026-27.",
+   "categories": [
+    "budget"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-17T15:47:52+00:00",
+   "ai": {
+    "summary": "The government has tabled several Finance Bill 2026‑27 amendments covering income‑tax relief for entrepreneurs, foreign permanent‑establishment exemption, Pillar Two, settled‑property valuation, reverse charge on imports and vehicle excise duty for zero‑emission/plug‑in hybrids.",
+    "whoAffected": "Entrepreneurs, businesses with foreign permanent establishments, multinational groups (Pillar Two), owners of settled property, importers of foreign supplies, owners of zero‑emission or plug‑in hybrid vehicles (including SMEs and self‑employed).",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Monitor the detailed amendment texts when they are published",
+     "Assess which clients are impacted by each amendment",
+     "Update advice and compliance procedures accordingly",
+     "Communicate potential changes and preparatory steps to affected clients"
+    ],
+    "legislationRefs": [
+     "Clause 18",
+     "Schedule 3",
+     "Clause 33",
+     "Schedule 6",
+     "Clause 35",
+     "Schedule 7",
+     "Clause 42",
+     "New Clause 1",
+     "Clause 51",
+     "Clause 75",
+     "Schedule 11",
+     "Pillar Two"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-17T17:54:47.155Z"
+   }
+  },
+  {
+   "id": "105f8b1536c38b83",
+   "title": "Hotels and holiday accommodation (VAT Notice 709/3)",
+   "url": "https://www.gov.uk/guidance/hotels-holiday-accommodation-and-vat-notice-7093",
+   "path": "/guidance/hotels-holiday-accommodation-and-vat-notice-7093",
+   "date": "2026-12-17T14:11:50Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Find out when you need to pay VAT if you provide holiday accommodation, caravans and camping facilities.",
+   "categories": [
+    "vat"
+   ],
+   "hasBody": true,
+   "changeNote": "A new section (section 8) showing examples of how to calculate reduced VAT value has been added.",
+   "firstPublished": "2013-06-08T00:00:00+01:00",
+   "ai": {
+    "summary": "The notice sets out VAT treatment for hotels, inns, boarding houses and holiday accommodation, including a temporary reduced rate (15 July 2020‑31 Mar 2022) and a reduced‑value rule for stays over 28 days, plus rules for catering, deposits and related charges.",
+    "whoAffected": "Owners of hotels, inns, boarding houses, guesthouses, B&Bs, motels, serviced flats, caravan and camping pitch operators, and any SME providing accommodation or related services in the hospitality sector.",
+    "effectiveDate": "2026-12-17T14:11:50Z",
+    "actions": [
+     "Confirm whether the client’s supply falls within the temporary reduced‑rate period (15 July 2020‑31 Mar 2022) and apply the reduced rate where applicable.",
+     "For guests staying more than 28 consecutive days, calculate the reduced value by apportioning charges and charge VAT only on the non‑accommodation portion from day 29 onward.",
+     "If accommodation is supplied for catering, ensure the temporary reduced rate is applied regardless of who provides the food.",
+     "Review any deposits, cancellations or ancillary charges to ensure they are treated in line with section 7 of the notice."
+    ],
+    "legislationRefs": [
+     "paragraph (d) to Item 1, Group 1, Schedule 9",
+     "paragraph (e) to Item 1, Group 1, Schedule 9",
+     "paragraph (f) to Item 1, Group 1, Schedule 9",
+     "paragraph (g) to Item 1 Group 1, Schedule 9",
+     "paragraph 9 of Schedule 6",
+     "Section 29A of the VAT Act 1994",
+     "The Value Added Tax (Reduced Rate) (Hospitality and Tourism) (Coronavirus) Order 2020",
+     "Schedule 7A, Group 15"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-17T17:54:50.747Z"
+   }
+  },
   {
    "id": "46dd874b6a8f0945",
    "title": "Incorporation and names",
@@ -5990,37 +6137,6 @@
    }
   },
   {
-   "id": "ecaf8ae7b5846e60",
-   "title": "Pay taxes, penalties or enquiry settlements",
-   "url": "https://www.gov.uk/guidance/pay-taxes-penalties-or-enquiry-settlements",
-   "path": "/guidance/pay-taxes-penalties-or-enquiry-settlements",
-   "date": "2026-11-13T13:01:31Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "How to pay taxes, penalties and enquiry settlements to HMRC if you cannot find instructions in other 'paying HMRC' guides, or if your payment reference starts with X.",
-   "categories": [
-    "compliance"
-   ],
-   "hasBody": true,
-   "changeNote": "‘Account details to use if your account is overseas’ has been updated to include pay HMRC in pounds sterling (GBP) and what happens if you pay in any other currency.",
-   "firstPublished": "2014-11-05T00:00:00+00:00",
-   "ai": {
-    "summary": "Guide for paying taxes, penalties or enquiry settlements when the payment reference starts with X. Covers required reference, online, Direct Debit, card, bank transfer and cheque options, UK and overseas account details, and currency considerations.",
-    "whoAffected": "Taxpayers (including SMEs, owner‑managed businesses and the self‑employed) who have a 14‑ or 15‑character payment reference beginning with X and need to pay taxes, penalties or enquiry settlements.",
-    "effectiveDate": "2026-11-13",
-    "actions": [
-     "Confirm the client’s payment reference is 14‑ or 15‑characters and begins with X; if unsure, advise them to contact HMRC.",
-     "Select the most suitable payment method (online bank approval, Direct Debit, debit/corporate card, CHAPS/Faster Payments, BACS, or cheque) and ensure the reference is entered correctly.",
-     "If the client’s bank account is overseas, use the provided IBAN and BIC and pay in GBP; warn that any other currency will be converted with fees and may require an additional payment.",
-     "For Direct Debit, ensure the client is registered for the relevant HMRC online service and set up the Direct Debit at least 5 working days before the intended collection date."
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-13T19:38:28.096Z"
-   }
-  },
-  {
    "id": "065b47cac579e131",
    "title": "Pay Stamp Duty Land Tax",
    "url": "https://www.gov.uk/guidance/pay-stamp-duty-land-tax",
@@ -6536,38 +6652,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-11-12T19:52:42.939Z"
-   }
-  },
-  {
-   "id": "0b7b4f710cff6694",
-   "title": "Changes to employee share schemes, including Company Share Option Plan and Enterprise Management Incentives",
-   "url": "https://www.gov.uk/government/publications/changes-to-employee-share-schemes-including-company-share-option-plan-and-enterprise-management-incentives",
-   "path": "/government/publications/changes-to-employee-share-schemes-including-company-share-option-plan-and-enterprise-management-incentives",
-   "date": "2026-11-12T12:02:04Z",
-   "type": "policy_paper",
-   "source": "HMRC (GOV.UK)",
-   "description": "This tax information and impact note is about changes to the rules for employee share schemes. ",
-   "categories": [
-    "cgt",
-    "budget"
-   ],
-   "hasBody": true,
-   "changeNote": "The summary of impacts table for 2031 to 2032 has been changed from £140 to -140.",
-   "firstPublished": "2026-10-28T17:36:00+00:00",
-   "ai": {
-    "summary": "From 6 April 2027 the CSOP limit is increased, its interaction with EMI limits is removed, the CSOP exercise period and EMI post‑disqualification window are extended, and the disguised‑remuneration and trust exceptions are broadened.",
-    "whoAffected": "Employers that run Company Share Option Plans or Enterprise Management Incentives and their employee participants",
-    "effectiveDate": "6 April 2027",
-    "actions": [
-     "Review client CSOP limits and adjust grant documentation",
-     "Update EMI advice to reflect removal of CSOP‑EMI limit interaction and longer exercise windows",
-     "Check that share options and shares meet the extended disguised‑remuneration exemption periods",
-     "Inform clients of the expanded Employee Ownership Trust exception in EMI rules"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-12T13:46:57.237Z"
    }
   },
   {
@@ -13151,46 +13235,6 @@
     "relevance": "medium",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-10-28T11:21:48.157Z"
-   }
-  },
-  {
-   "id": "105f8b1536c38b83",
-   "title": "Hotels and holiday accommodation (VAT Notice 709/3)",
-   "url": "https://www.gov.uk/guidance/hotels-holiday-accommodation-and-vat-notice-7093",
-   "path": "/guidance/hotels-holiday-accommodation-and-vat-notice-7093",
-   "date": "2026-10-27T14:24:22Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "Find out when you need to pay VAT if you provide holiday accommodation, caravans and camping facilities.",
-   "categories": [
-    "vat"
-   ],
-   "hasBody": true,
-   "changeNote": "Information to help calculate reduced VAT value under the temporary reduced rate has been removed, as the temporary reduced rate which applied to tourism and hospitality ended on 31 March 2022.",
-   "firstPublished": "2013-06-08T00:00:00+01:00",
-   "ai": {
-    "summary": "The notice explains VAT treatment for hotels, inns, boarding houses and holiday accommodation, covering temporary reduced rates (15 July 2020‑31 Mar 2022), the reduced‑value rule for stays over 28 days, and rules for catering, employee accommodation and other supplies.",
-    "whoAffected": "Anyone who makes supplies of accommodation or related services in the hotel, inn, boarding house, holiday accommodation, caravan or camping sector, including owners of SMEs and self‑employed operators.",
-    "effectiveDate": "Not stated in source",
-    "actions": [
-     "Identify whether the client’s premises qualify as a hotel, inn, boarding house or similar establishment or as holiday accommodation under the definitions provided.",
-     "Check if any supplies were made between 15 July 2020 and 31 Mar 2022 to apply the temporary reduced rate where applicable.",
-     "Apply the reduced‑value rule for guests staying more than 28 consecutive days, apportioning charges and charging VAT only on the non‑accommodation element from day 29 onward.",
-     "Ensure employee accommodation and catering charges are treated as inclusive of VAT and accounted for on the VAT return."
-    ],
-    "legislationRefs": [
-     "paragraph (d) to Item 1, Group 1, Schedule 9",
-     "paragraph (e) to Item 1, Group 1, Schedule 9",
-     "paragraph (f) to Item 1, Group 1, Schedule 9",
-     "paragraph (g) to Item 1 Group 1, Schedule 9",
-     "paragraph 9 of Schedule 6",
-     "Section 29A of the VAT Act 1994",
-     "The Value Added Tax (Reduced Rate) (Hospitality and Tourism) (Coronavirus) Order 2020",
-     "Schedule 7A, Group 15"
-    ],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-10-27T17:58:53.404Z"
    }
   },
   {
