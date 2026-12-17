@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-16T21:01:14.930Z",
+ "generatedAt": "2026-12-17T11:42:36.105Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -72,8 +72,131 @@
    "label": "Other"
   }
  ],
- "count": 729,
+ "count": 730,
  "items": [
+  {
+   "id": "46dd874b6a8f0945",
+   "title": "Incorporation and names",
+   "url": "https://www.gov.uk/government/publications/incorporation-and-names",
+   "path": "/government/publications/incorporation-and-names",
+   "date": "2026-12-17T10:47:38Z",
+   "type": "guidance",
+   "source": "Companies House (GOV.UK)",
+   "description": "Sets out the main requirements for incorporating and naming a company in the UK, including business names and charitable incorporated organisations (CIOs).",
+   "categories": [
+    "compliance"
+   ],
+   "hasBody": true,
+   "changeNote": "Updated royalnames@cabinetoffice.gov.uk to royalnames@opmc.gov.uk and Cabinet Office to the Office for the Prime Minister and Cabinet (OPMC) to reflect the name change of their organisation.",
+   "firstPublished": "2013-06-01T00:00:00+01:00",
+   "ai": {
+    "summary": "The guide outlines requirements for forming a UK limited company or CIO, covering company type, officers, name selection with restrictions, and disclosure rules, noting that a home or service address becomes public.",
+    "whoAffected": "Businesses and individuals planning to incorporate a limited company or a charitable incorporated organisation in the UK, including SMEs, owner‑managed businesses and the self‑employed",
+    "effectiveDate": "2026-12-17T10:47:38Z",
+    "actions": [
+     "Determine the appropriate type of company for the client",
+     "Confirm the required officers and their details",
+     "Help choose a company name that complies with controls and restrictions",
+     "Advise on address use, highlighting that home or service addresses are publicly visible"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-17T11:42:22.549Z"
+   }
+  },
+  {
+   "id": "df10b42a381d1de2",
+   "title": "Ceased or suspended Authorised Corporate Service Providers (ACSPs)",
+   "url": "https://www.gov.uk/government/publications/ceased-or-suspended-authorised-corporate-service-providers-acsps",
+   "path": "/government/publications/ceased-or-suspended-authorised-corporate-service-providers-acsps",
+   "date": "2026-12-17T09:10:04Z",
+   "type": "guidance",
+   "source": "Companies House (GOV.UK)",
+   "description": "This list includes details of businesses and sole traders that have had their ACSP status either suspended or ceased (removed).",
+   "categories": [
+    "reporting",
+    "agents"
+   ],
+   "hasBody": true,
+   "changeNote": "Updated list of ceased and suspended ACSPs.",
+   "firstPublished": "2025-10-10T00:00:00+01:00",
+   "ai": {
+    "summary": "The list shows ACSPs whose status has been suspended (due to investigations or missing AML, filing or identity verification information) or ceased (they withdrew or failed legal requirements). Updates occur every two weeks and may lag up to two weeks after a change.",
+    "whoAffected": "Authorised Corporate Service Providers (businesses and sole traders) and the SMEs or owners that use their services",
+    "effectiveDate": "2026-12-17",
+    "actions": [
+     "Check the published ACSP list regularly for any suspensions or cessations",
+     "Advise clients to verify their ACSP’s status before engaging services",
+     "If an ACSP is suspended or ceased, recommend an alternative compliant provider",
+     "Document any ACSP status changes for client records"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-17T11:42:25.316Z"
+   }
+  },
+  {
+   "id": "89234ab4a254c6f0",
+   "title": "List of Authorised Corporate Service Providers (ACSPs)",
+   "url": "https://www.gov.uk/government/publications/list-of-authorised-corporate-service-providers-acsps",
+   "path": "/government/publications/list-of-authorised-corporate-service-providers-acsps",
+   "date": "2026-12-17T09:09:32Z",
+   "type": "guidance",
+   "source": "Companies House (GOV.UK)",
+   "description": "This list includes details of businesses and sole traders that have registered as an Authorised Corporate Service Provider (ACSP). This is also known as an authorised agent.",
+   "categories": [
+    "reporting",
+    "agents"
+   ],
+   "hasBody": true,
+   "changeNote": "Updated list of ACSPs.",
+   "firstPublished": "2025-10-31T00:00:00+00:00",
+   "ai": {
+    "summary": "The list shows authorised corporate service providers (ACSPs) – agents like accountants or solicitors registered with Companies House to file for clients. To be an ACSP they must be supervised by a UK AML supervisory body. The list may be incomplete and isn’t endorsed; check reputation before using.",
+    "whoAffected": "SMEs, owner‑managed businesses and self‑employed individuals who need an agent to file with Companies House",
+    "effectiveDate": "2026-12-17",
+    "actions": [
+     "Verify the ACSP is on the current list and not on the ceased/suspended list",
+     "Confirm the ACSP is supervised by a UK AML supervisory body",
+     "Research the ACSP’s reputation, experience and service details (fees, terms, remote checks)",
+     "Advise clients to read Companies House guidance on identity verification when using an ACSP"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-17T11:42:28.822Z"
+   }
+  },
+  {
+   "id": "6d8774e6a4ede6c0",
+   "title": "About compliance checks: CC/FS1a",
+   "url": "https://www.gov.uk/government/publications/general-information-about-compliance-checks-ccfs1a",
+   "path": "/government/publications/general-information-about-compliance-checks-ccfs1a",
+   "date": "2026-12-17T00:15:01Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "This factsheet provides information about compliance checks. ",
+   "categories": [
+    "compliance"
+   ],
+   "hasBody": true,
+   "changeNote": "The 'About compliance checks: CC/FS1a' factsheet has been updated.",
+   "firstPublished": "2012-08-31T00:00:00+01:00",
+   "ai": {
+    "summary": "The factsheet provides guidance on compliance checks, reflecting HMRC's position at the time of writing.",
+    "whoAffected": "Not stated in source",
+    "effectiveDate": "Not stated in source",
+    "actions": [],
+    "legislationRefs": [
+     "Not stated in source"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-17T11:42:31.556Z"
+   }
+  },
   {
    "id": "920d7b02d4db05cd",
    "title": "HMRC email updates, videos and webinars about creative industries reliefs and expenditure credits",
@@ -811,7 +934,7 @@
    "title": "Penalty reform: increase in Schedule 26 penalty percentages",
    "url": "https://www.gov.uk/government/publications/penalty-reform-increase-in-schedule-26-penalty-percentages",
    "path": "/government/publications/penalty-reform-increase-in-schedule-26-penalty-percentages",
-   "date": "2026-12-14T16:06:29Z",
+   "date": "2026-12-14T16:06:00Z",
    "type": "policy_paper",
    "source": "HMRC (GOV.UK)",
    "description": "This tax information and impact note is about the increase and extension to first late payment penalties charged under penalty reform.",
@@ -821,21 +944,23 @@
    ],
    "hasBody": true,
    "changeNote": "First published.",
-   "firstPublished": "2026-12-14T16:06:29+00:00",
+   "firstPublished": "2026-12-14T16:06:00+00:00",
    "ai": {
     "summary": "From 1 April 2027 the percentage used to calculate first late‑payment penalties for VAT and Income Tax Self Assessment will increase, and penalty reform will be extended to all individual ITSA taxpayers for the 2027‑2028 tax year.",
-    "whoAffected": "VAT taxpayers and Income Tax Self Assessment (ITSA) taxpayers, particularly individual ITSA clients (including SMEs, owner‑managed businesses and the self‑employed).",
-    "effectiveDate": "1 April 2027",
+    "whoAffected": "VAT taxpayers and Income Tax Self Assessment (ITSA) taxpayers, including individual self‑employed and owner‑managed businesses.",
+    "effectiveDate": "1 April 2027 (increase) and tax year 2027‑2028 (extension)",
     "actions": [
-     "Check client VAT and ITSA filing/payment dates and note the higher penalty rates from 1 April 2027",
-     "Advise clients to make payments on time to avoid the increased first‑late‑payment penalties",
-     "Update internal penalty calculators and client guidance to reflect the new percentages (once published)",
-     "Inform all individual ITSA clients that penalty reform will apply to them for the 2027‑2028 tax year"
+     "Review client VAT and ITSA filing/payment schedules for the new penalty rates",
+     "Advise clients to make payments on time to avoid higher penalties",
+     "Update client checklists and communications to note the increased penalty percentages from April 2027",
+     "Monitor for any further guidance on the exact penalty percentages"
     ],
-    "legislationRefs": [],
+    "legislationRefs": [
+     "Schedule 26"
+    ],
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-12-14T22:41:27.159Z"
+    "generatedAt": "2026-12-17T11:42:34.605Z"
    }
   },
   {
@@ -1383,37 +1508,6 @@
    }
   },
   {
-   "id": "46dd874b6a8f0945",
-   "title": "Incorporation and names",
-   "url": "https://www.gov.uk/government/publications/incorporation-and-names",
-   "path": "/government/publications/incorporation-and-names",
-   "date": "2026-12-13T00:01:04Z",
-   "type": "guidance",
-   "source": "Companies House (GOV.UK)",
-   "description": "Sets out the main requirements for incorporating and naming a company in the UK, including business names and charitable incorporated organisations (CIOs).",
-   "categories": [
-    "compliance"
-   ],
-   "hasBody": true,
-   "changeNote": "Added 'Anaesthesia Associate' and 'Physician Associate' to Annex C.",
-   "firstPublished": "2013-06-01T00:00:00+01:00",
-   "ai": {
-    "summary": "The guide outlines requirements for incorporating a limited company, selecting its type, appointing officers, choosing a name within controls, and disclosing the name and address, which becomes public.",
-    "whoAffected": "SMEs, owner‑managed businesses and self‑employed individuals planning to set up a limited company or choose a company name.",
-    "effectiveDate": "2026-12-13",
-    "actions": [
-     "Confirm the client’s desired company type and ensure it matches a limited company structure",
-     "Verify officer details and advise on service address implications",
-     "Check the proposed company name against naming controls and restrictions",
-     "Inform the client that any home address used will be publicly visible"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-12-13T19:57:33.339Z"
-   }
-  },
-  {
    "id": "a922c0f8fb51556c",
    "title": "VAT Treatment of Taxi and Private Hire Vehicle Operators",
    "url": "https://www.gov.uk/government/consultations/vat-treatment-of-taxi-and-private-hire-vehicle-operators",
@@ -1771,70 +1865,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-12-10T20:54:47.306Z"
-   }
-  },
-  {
-   "id": "df10b42a381d1de2",
-   "title": "Ceased or suspended Authorised Corporate Service Providers (ACSPs)",
-   "url": "https://www.gov.uk/government/publications/ceased-or-suspended-authorised-corporate-service-providers-acsps",
-   "path": "/government/publications/ceased-or-suspended-authorised-corporate-service-providers-acsps",
-   "date": "2026-12-10T09:37:14Z",
-   "type": "guidance",
-   "source": "Companies House (GOV.UK)",
-   "description": "This list includes details of businesses and sole traders that have had their ACSP status either suspended or ceased (removed).",
-   "categories": [
-    "reporting",
-    "agents"
-   ],
-   "hasBody": true,
-   "changeNote": "Updated ceased and suspended list of ACSPs.",
-   "firstPublished": "2025-10-10T00:00:00+01:00",
-   "ai": {
-    "summary": "HMRC suspends ACSP status when under investigation or needing more AML, filing or identity info, and ceases it if the provider withdraws or breaches legal duties. The list of ceased or suspended ACSPs is refreshed bi‑weekly, with up to a two‑week lag for new changes.",
-    "whoAffected": "Authorised Corporate Service Providers (ACSPs) and their clients, including SMEs that use their services",
-    "effectiveDate": "2026-12-10",
-    "actions": [
-     "Check the HMRC ceased/suspended ACSP list at least every two weeks",
-     "Confirm an ACSP’s current status before recommending them to clients",
-     "If an ACSP is suspended, advise clients of the investigation risk and suggest alternatives",
-     "Record any status changes that affect client engagements"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-12-11T05:49:42.372Z"
-   }
-  },
-  {
-   "id": "89234ab4a254c6f0",
-   "title": "List of Authorised Corporate Service Providers (ACSPs)",
-   "url": "https://www.gov.uk/government/publications/list-of-authorised-corporate-service-providers-acsps",
-   "path": "/government/publications/list-of-authorised-corporate-service-providers-acsps",
-   "date": "2026-12-10T09:36:59Z",
-   "type": "guidance",
-   "source": "Companies House (GOV.UK)",
-   "description": "This list includes details of businesses and sole traders that have registered as an Authorised Corporate Service Provider (ACSP). This is also known as an authorised agent.",
-   "categories": [
-    "reporting",
-    "agents"
-   ],
-   "hasBody": true,
-   "changeNote": "Updated list of ACSPs.",
-   "firstPublished": "2025-10-31T00:00:00+00:00",
-   "ai": {
-    "summary": "ACSPs are accountants or solicitors registered with Companies House to act for clients, must be supervised by a UK AML supervisory body, and may appear on a list that can be incomplete or outdated. Check the ceased/suspended list and conduct due‑diligence before using them.",
-    "whoAffected": "SMEs, owner‑managed businesses and self‑employed individuals who need an agent to file or complete Companies House activities",
-    "effectiveDate": "2026-12-10",
-    "actions": [
-     "Check the ceased and suspended ACSP list before recommending an agent",
-     "Confirm the ACSP is supervised by a UK AML supervisory body",
-     "Research the ACSP’s reputation, services, fees and terms (e.g., via their website)",
-     "Advise clients to read Companies House guidance on using an ACSP for identity verification"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-12-11T05:49:45.193Z"
    }
   },
   {
