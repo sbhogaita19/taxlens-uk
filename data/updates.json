@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-17T17:54:52.249Z",
+ "generatedAt": "2026-12-18T11:20:57.423Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -72,8 +72,238 @@
    "label": "Other"
   }
  ],
- "count": 731,
+ "count": 736,
  "items": [
+  {
+   "id": "7ef13ca2e48f2bb6",
+   "title": "Help to manage a trust",
+   "url": "https://www.gov.uk/guidance/help-to-manage-a-trust",
+   "path": "/guidance/help-to-manage-a-trust",
+   "date": "2026-12-18T10:10:04Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Find out how to update your trust’s details, get proof of registration, change the taxable status, claim or close a trust or authorise an agent using the Trust Registration Service (TRS).",
+   "categories": [
+    "iht"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-18T10:10:04+00:00",
+   "ai": {
+    "summary": "Trusts must be kept up‑to‑date on the Trust Registration Service. Changes must be reported within 90 days, taxable trusts need an annual update by 31 January and may need an SA900 return. Tax status changes, closures and proof of registration are done online, with penalties for non‑compliance.",
+    "whoAffected": "Trustees (including lead trustees), settlors, beneficiaries and agents who manage or claim a trust",
+    "effectiveDate": "2026-12-18",
+    "actions": [
+     "Notify clients to report any trust detail changes to HMRC within 90 days via the Trust Registration Service",
+     "Remind taxable‑trust clients to complete their annual update by 31 January and file SA900 if Income Tax or CGT applies",
+     "Guide clients on changing tax status, closing a trust or obtaining proof of registration through the online service",
+     "Alert clients to the £5,000 penalty for failing to keep the trust register up to date and assist with any discrepancy letters"
+    ],
+    "legislationRefs": [
+     "SA900"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-18T11:20:35.162Z"
+   }
+  },
+  {
+   "id": "e250b76c1fc11caf",
+   "title": "Sign in to manage a trust",
+   "url": "https://www.gov.uk/guidance/sign-in-to-manage-a-trust",
+   "path": "/guidance/sign-in-to-manage-a-trust",
+   "date": "2026-12-18T10:10:01Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Use this service to manage your trust's details, including what you'll need to sign in, security questions you need to answer, confirming when your trust was registered, and help with changes you cannot make using the Trust Registration Service.",
+   "categories": [
+    "iht"
+   ],
+   "hasBody": true,
+   "changeNote": "We’ve updated this guidance with information on what you need to sign in to the Trust Registration Service. We’ve also added a link to new guidance explaining how to manage a trust online, including making changes, updating details, authorising an agent and closing a trust.",
+   "firstPublished": "2020-04-03T00:00:00+01:00",
+   "ai": {
+    "summary": "Trustees or authorised agents can use the online service to declare up‑to‑date status, make changes, close a trust, report tax status changes and obtain proof of registration, but must report changes within 90 days and write to HMRC for certain updates.",
+    "whoAffected": "Trustees and agents authorised to manage a trust, including those for SME‑owned trusts",
+    "effectiveDate": "2026-12-18T10:10:01Z",
+    "actions": [
+     "Gather the Government Gateway ID, password, UTR/URN and details of trustees, beneficiaries and settlors before signing in",
+     "Remind clients to report any trust detail changes to HMRC within 90 days to avoid penalties",
+     "Advise that changes to trust name, start date, settlor, asset details or lead trustee information must be sent by post to HMRC",
+     "If proof of registration is required, instruct clients to request the digitally signed PDF from the service"
+    ],
+    "legislationRefs": [
+     "TRSM23110"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-18T11:20:38.267Z"
+   }
+  },
+  {
+   "id": "7404cc60533fc0fe",
+   "title": "Inheritance Tax: preventing unintended deductions for liabilities in trust arrangements",
+   "url": "https://www.gov.uk/government/publications/inheritance-tax-preventing-unintended-deductions-for-liabilities-in-trust-arrangements",
+   "path": "/government/publications/inheritance-tax-preventing-unintended-deductions-for-liabilities-in-trust-arrangements",
+   "date": "2026-12-18T09:43:34Z",
+   "type": "policy_paper",
+   "source": "HMRC (GOV.UK)",
+   "description": "This measure will amend the Inheritance Tax rules on liabilities relating to settled property to make sure they operate as intended and provide greater certainty about how liabilities are taken into account for Inheritance Tax purposes.",
+   "categories": [
+    "iht"
+   ],
+   "hasBody": true,
+   "changeNote": "Updated the tax information and impact note to reflect changes made at Public Bill Committee stage. These changes allow certain pre-owned assets Income Tax payments, including interest, to be credited against Inheritance Tax payable on death in certain circumstances. Updated the Exchequer and individual impacts to reflect these changes.",
+   "firstPublished": "2026-10-28T17:35:00+00:00",
+   "ai": {
+    "summary": "The new measure stops avoidance‑related liabilities from lowering Inheritance Tax and sets rules for how trustees’ genuine liabilities are counted when valuing settled property, ensuring consistent application and greater certainty for taxpayers and HMRC.",
+    "whoAffected": "Trustees of settled property and their beneficiaries (including any SME owners using trust structures)",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Review client trust arrangements for any avoidance‑related liabilities",
+     "Confirm that trustees’ legitimate liabilities are included in IHT valuations",
+     "Adjust IHT calculations to exclude disallowed avoidance liabilities",
+     "Advise clients on record‑keeping to support allowable liabilities"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-18T11:20:41.195Z"
+   }
+  },
+  {
+   "id": "9981687648bf67fd",
+   "title": "Apply to protect your details on the Companies House register",
+   "url": "https://www.gov.uk/guidance/apply-to-protect-your-details-on-the-companies-house-register",
+   "path": "/guidance/apply-to-protect-your-details-on-the-companies-house-register",
+   "date": "2026-12-18T09:42:08Z",
+   "type": "detailed_guide",
+   "source": "Companies House (GOV.UK)",
+   "description": "For company directors, LLP members or people with significant control (PSCs) who are at serious risk and want to protect their personal information from the public.",
+   "categories": [
+    "reporting"
+   ],
+   "hasBody": true,
+   "changeNote": "Guidance added. Companies House is required by law to make company information available to the public. Other organisations have the right to make copies of any information available on the company register. If you ask us to remove information, we will remove it from our own services. We cannot change copies that others have already collected.",
+   "firstPublished": "2020-09-16T00:00:00+01:00",
+   "ai": {
+    "summary": "Directors, LLP members and persons with significant control can apply to protect their home address or all personal details from public view if they face serious risk of violence or intimidation, by submitting a paper application with evidence and a £100 fee; protection covers credit reference agencies and lasts until withdrawn.",
+    "whoAffected": "Company directors, LLP members and persons with significant control (PSCs) of SMEs, owner‑managed businesses and self‑employed entities who are at serious risk of violence or intimidation",
+    "effectiveDate": "2026-12-18",
+    "actions": [
+     "Assess whether the client meets the serious‑risk criteria and identify the appropriate protection type (home address only or full details).",
+     "Gather supporting evidence (police incident number, threat documentation, etc.) and complete the correct paper form.",
+     "Submit the application by post with the £100 fee (or £15 for an abbreviated follow‑up) and retain proof of submission.",
+     "Notify the client to update Companies House if details change and monitor the protection status, advising when to request withdrawal if no longer needed."
+    ],
+    "legislationRefs": [
+     "section 243 of the Companies Act 2006",
+     "section 790ZF of the Companies Act 2006",
+     "section 1088 of the Companies Act 2006",
+     "Animal (Scientific Procedures) Act 1986"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-18T11:20:44.364Z"
+   }
+  },
+  {
+   "id": "ab47f800d497b91e",
+   "title": "Removing your personal details from the Companies House register",
+   "url": "https://www.gov.uk/guidance/removing-your-home-address-from-the-companies-house-register",
+   "path": "/guidance/removing-your-home-address-from-the-companies-house-register",
+   "date": "2026-12-18T09:38:30Z",
+   "type": "detailed_guide",
+   "source": "Companies House (GOV.UK)",
+   "description": "How to remove your home address, signature, day of your date of birth, or occupation from the public register.",
+   "categories": [
+    "reporting"
+   ],
+   "hasBody": true,
+   "changeNote": "Guidance added. Companies House is required by law to make company information available to the public. Other organisations have the right to make copies of any information available on the company register. If you ask us to remove information, we will remove it from our own services. We cannot change copies that others have already collected.",
+   "firstPublished": "2020-09-16T00:00:00+01:00"
+  },
+  {
+   "id": "4dd78a182ef3cb6b",
+   "title": "Payroll technical specifications: National Insurance",
+   "url": "https://www.gov.uk/government/publications/payroll-technical-specifications-national-insurance",
+   "path": "/government/publications/payroll-technical-specifications-national-insurance",
+   "date": "2026-12-18T09:30:01Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "National Insurance guidance for software developers working with payroll software.",
+   "categories": [
+    "paye",
+    "nic"
+   ],
+   "hasBody": true,
+   "changeNote": "National Insurance guidance for software developers (2027 to 2028) — effective from 6 April 2027 has been updated.",
+   "firstPublished": "2014-01-01T00:00:00+00:00",
+   "ai": {
+    "summary": "Updated technical specifications provide new National Insurance calculation methods for payroll software developers, effective 6 April 2027.",
+    "whoAffected": "Payroll software developers (and firms using payroll software)",
+    "effectiveDate": "6 April 2027",
+    "actions": [
+     "Review the updated NI technical specifications",
+     "Check that your payroll software incorporates the new calculation methods",
+     "Update any internal payroll processes to align with the new guidance",
+     "Notify SME clients of any changes that may affect their payroll runs"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-18T11:20:48.176Z"
+   }
+  },
+  {
+   "id": "01da8f91ac8aa974",
+   "title": "Digitalisation of ISA reporting: newsletter 1",
+   "url": "https://www.gov.uk/government/publications/digitalisation-of-isa-reporting-newsletter-1",
+   "path": "/government/publications/digitalisation-of-isa-reporting-newsletter-1",
+   "date": "2026-12-18T09:00:07Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "December 2026 newsletter to update stakeholders on the latest news for the digitalisation of ISAs.",
+   "categories": [
+    "personal"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-18T09:00:07+00:00",
+   "ai": {
+    "summary": "HMRC’s newsletter outlines the new Manage ISAs service, covering ISA regulations, participation, file upload options for monthly reports, and user research opportunities for ISA managers.",
+    "whoAffected": "Individual Savings Account (ISA) managers",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Review the ISA regulations mentioned in the Manage ISAs service",
+     "Assess taking part in the Manage ISAs service for reporting",
+     "Choose how to upload files for monthly ISA reports",
+     "Consider joining user research opportunities for the Manage ISAs service"
+    ],
+    "legislationRefs": [
+     "ISA regulations"
+    ],
+    "relevance": "low",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-18T11:20:51.765Z"
+   }
+  },
+  {
+   "id": "f841ec78abde871f",
+   "title": "Approved payers in the middleman scheme",
+   "url": "https://www.gov.uk/government/publications/foreign-entertainers-list-of-approved-payers-in-the-middleman-scheme",
+   "path": "/government/publications/foreign-entertainers-list-of-approved-payers-in-the-middleman-scheme",
+   "date": "2026-12-18T08:52:05Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "Check this list of approved payers for non-UK resident entertainers and find out if you need to deduct withholding tax.",
+   "categories": [
+    "general"
+   ],
+   "hasBody": true,
+   "changeNote": "The list of approved payers in the middleman scheme has been updated with 3 additions.",
+   "firstPublished": "2017-07-31T00:00:00+01:00"
+  },
   {
    "id": "0b7b4f710cff6694",
    "title": "Changes to employee share schemes, including Company Share Option Plan and Enterprise Management Incentives",
@@ -142,7 +372,7 @@
    "title": "Finance Bill 2026-27: Public Bill Committee",
    "url": "https://www.gov.uk/government/publications/finance-bill-2026-27-public-bill-committee",
    "path": "/government/publications/finance-bill-2026-27-public-bill-committee",
-   "date": "2026-12-17T15:47:52Z",
+   "date": "2026-12-17T15:47:00Z",
    "type": "policy_paper",
    "source": "HMRC (GOV.UK)",
    "description": "Explanatory Notes for government amendments in Public Bill Committee of Finance Bill 2026-27.",
@@ -151,18 +381,16 @@
    ],
    "hasBody": true,
    "changeNote": "First published.",
-   "firstPublished": "2026-12-17T15:47:52+00:00",
+   "firstPublished": "2026-12-17T15:47:00+00:00",
    "ai": {
-    "summary": "The government has tabled several Finance Bill 2026‑27 amendments covering income‑tax relief for entrepreneurs, foreign permanent‑establishment exemption, Pillar Two, settled‑property valuation, reverse charge on imports and vehicle excise duty for zero‑emission/plug‑in hybrids.",
-    "whoAffected": "Entrepreneurs, businesses with foreign permanent establishments, multinational groups (Pillar Two), owners of settled property, importers of foreign supplies, owners of zero‑emission or plug‑in hybrid vehicles (including SMEs and self‑employed).",
+    "summary": "The government has tabled several amendments to Finance Bill 2026‑27 covering income‑tax relief for entrepreneurs, foreign permanent establishment exemption, Pillar Two, property valuation, reverse charge on imports and vehicle excise duty for zero‑emission vehicles.",
+    "whoAffected": "Not stated in source",
     "effectiveDate": "Not stated in source",
     "actions": [
-     "Monitor the detailed amendment texts when they are published",
-     "Assess which clients are impacted by each amendment",
-     "Update advice and compliance procedures accordingly",
-     "Communicate potential changes and preparatory steps to affected clients"
+     "Not stated in source"
     ],
     "legislationRefs": [
+     "Finance Bill 2026‑27",
      "Clause 18",
      "Schedule 3",
      "Clause 33",
@@ -173,12 +401,11 @@
      "New Clause 1",
      "Clause 51",
      "Clause 75",
-     "Schedule 11",
-     "Pillar Two"
+     "Schedule 11"
     ],
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-12-17T17:54:47.155Z"
+    "generatedAt": "2026-12-18T11:20:55.922Z"
    }
   },
   {
@@ -11450,37 +11677,6 @@
    }
   },
   {
-   "id": "7404cc60533fc0fe",
-   "title": "Inheritance Tax: preventing unintended deductions for liabilities in trust arrangements",
-   "url": "https://www.gov.uk/government/publications/inheritance-tax-preventing-unintended-deductions-for-liabilities-in-trust-arrangements",
-   "path": "/government/publications/inheritance-tax-preventing-unintended-deductions-for-liabilities-in-trust-arrangements",
-   "date": "2026-10-28T17:35:00Z",
-   "type": "policy_paper",
-   "source": "HMRC (GOV.UK)",
-   "description": "This measure will amend the Inheritance Tax rules on liabilities relating to settled property to make sure they operate as intended and provide greater certainty about how liabilities are taken into account for Inheritance Tax purposes.",
-   "categories": [
-    "iht"
-   ],
-   "hasBody": true,
-   "changeNote": "First published.",
-   "firstPublished": "2026-10-28T17:35:00+00:00",
-   "ai": {
-    "summary": "The measure stops avoidance‑related liabilities from lowering Inheritance Tax and adds clear rules on how trustees’ legitimate liabilities are counted when valuing settled property for IHT, ensuring consistent application and certainty.",
-    "whoAffected": "Trustees and taxpayers with settled property trusts (including owners of SME family trusts)",
-    "effectiveDate": "Not stated in source",
-    "actions": [
-     "Identify any liabilities from avoidance arrangements in client trusts and ensure they are not claimed to reduce IHT",
-     "Review how trustees' properly incurred liabilities are currently reflected in IHT valuations",
-     "Adjust trust valuation calculations to incorporate the new liability rules",
-     "Inform clients of the changes to ensure compliance and certainty"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-02T21:42:46.736Z"
-   }
-  },
-  {
    "id": "aaf81cfd5ab654f8",
    "title": "Updating the tax treatment of certain lease and leaseback arrangements",
    "url": "https://www.gov.uk/government/publications/updating-the-tax-treatment-of-certain-lease-and-leaseback-arrangements",
@@ -14468,37 +14664,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-10-06T18:20:26.497Z"
-   }
-  },
-  {
-   "id": "f841ec78abde871f",
-   "title": "Approved payers in the middleman scheme",
-   "url": "https://www.gov.uk/government/publications/foreign-entertainers-list-of-approved-payers-in-the-middleman-scheme",
-   "path": "/government/publications/foreign-entertainers-list-of-approved-payers-in-the-middleman-scheme",
-   "date": "2026-10-06T11:30:19Z",
-   "type": "guidance",
-   "source": "HMRC (GOV.UK)",
-   "description": "Check this list of approved payers for non-UK resident entertainers and find out if you need to deduct withholding tax.",
-   "categories": [
-    "general"
-   ],
-   "hasBody": true,
-   "changeNote": "The list of approved payers in the middleman scheme has been updated with one removal.",
-   "firstPublished": "2017-07-31T00:00:00+01:00",
-   "ai": {
-    "summary": "Payments to non‑UK resident entertainers over the personal allowance require withholding tax unless the payer is on the approved middleman scheme list.",
-    "whoAffected": "UK businesses and self‑employed individuals who pay non‑UK resident entertainers for appearances or performances in the UK",
-    "effectiveDate": "Not stated in source",
-    "actions": [
-     "Determine if the payment exceeds the personal tax allowance",
-     "Check the approved payer list to see if the payer is part of the middleman scheme",
-     "If the payer is not approved, deduct the required withholding tax",
-     "If the payer is approved, no withholding tax is needed and retain evidence of the check"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-10-06T12:03:26.563Z"
    }
   },
   {
@@ -21703,39 +21868,6 @@
     "legislation",
     "budget"
    ]
-  },
-  {
-   "id": "ab47f800d497b91e",
-   "title": "Removing your personal details from the Companies House register",
-   "url": "https://www.gov.uk/guidance/removing-your-home-address-from-the-companies-house-register",
-   "path": "/guidance/removing-your-home-address-from-the-companies-house-register",
-   "date": "2026-02-23T14:03:42Z",
-   "type": "detailed_guide",
-   "source": "Companies House (GOV.UK)",
-   "description": "How to remove your home address, signature, day of your date of birth, or occupation from the public register.",
-   "categories": [
-    "reporting"
-   ],
-   "hasBody": true,
-   "changeNote": "Applying as a company, or as a person who registers a charge – Removed line about asking for an assessment from a relevant authority. This is no longer part of the process. ",
-   "firstPublished": "2020-09-16T00:00:00+01:00",
-   "ai": {
-    "summary": "Guidance explains how companies, LLPs and individuals can apply to remove home address, signature, occupation or day of birth from the public register, the required forms, fees, evidence, processing times and appeal rights.",
-    "whoAffected": "Directors, secretaries, persons with significant control, LLP members and other officers of UK companies or LLPs, and any individual applying to remove personal details from a Companies House document.",
-    "effectiveDate": "2026-02-23",
-    "actions": [
-     "Determine whether the client is applying as an individual (use form SR01) or as a company/charge registrant (use SR02 or SR03) and confirm eligibility criteria.",
-     "Collect any required replacement address, supporting evidence and, if applicable, a court order under section 117(3).",
-     "Complete the appropriate form, pay the £34 fee for each document, and post the application to the Registrar of Companies in Cardiff.",
-     "Inform the client of the minimum 30‑day processing time, possible requests for additional evidence, and the right to appeal a refusal within 28 days."
-    ],
-    "legislationRefs": [
-     "section 117(3)"
-    ],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-10-17T09:23:50.230Z"
-   }
   },
   {
    "id": "64ace2b9681cfa08",
