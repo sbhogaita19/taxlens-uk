@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-19T10:48:32.329Z",
+ "generatedAt": "2026-12-20T10:51:28.848Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -72,7 +72,7 @@
    "label": "Other"
   }
  ],
- "count": 735,
+ "count": 737,
  "items": [
   {
    "id": "ba4969f30d1e3682",
@@ -22059,6 +22059,19 @@
    }
   },
   {
+   "id": "324c08dba8691ee5",
+   "title": "The Local Government Finance Act 1988 (Calculation of Non-Domestic Rating High-Value Multiplier) (England) Regulations 2026",
+   "url": "https://www.legislation.gov.uk/id/uksi/2026/108",
+   "date": "2026-02-06T13:15:55.788Z",
+   "type": "legislation",
+   "source": "legislation.gov.uk",
+   "description": "Paragraphs A6A and 9B of Schedule 7 to the Local Government Finance Act 1988 (c. 41) (“the Act”) were inserted by the Non-Domestic Rating (Multipliers and Private Schools) Act 2025 (c. 12), enabling the Treasury to make regulations for additional non-domestic rating multipliers for the purpose of the calculation of business rates under the Act. These Regulations specify the high-value multiplier t",
+   "categories": [
+    "legislation",
+    "budget"
+   ]
+  },
+  {
    "id": "9e752aab016a67a6",
    "title": "UK business factory linked to registration of thousands of companies for China-based clients is shut down",
    "url": "https://www.gov.uk/government/news/uk-business-factory-linked-to-registration-of-thousands-of-companies-for-china-based-clients-is-shut-down",
@@ -22695,6 +22708,19 @@
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-10-17T09:24:15.660Z"
    }
+  },
+  {
+   "id": "b1fdfaf381343173",
+   "title": "The Local Government Finance Act 1988 (Calculation of Non-Domestic Rating Multipliers for Retail, Hospitality or Leisure) (England) Regulations 2026",
+   "url": "https://www.legislation.gov.uk/id/uksi/2026/4",
+   "date": "2026-01-07T12:33:58.108Z",
+   "type": "legislation",
+   "source": "legislation.gov.uk",
+   "description": "Paragraphs A6A and 9B of Schedule 7 to the Local Government Finance Act 1988 (c. 41) (“the Act”) were inserted by the Non-Domestic Rating (Multipliers and Private Schools) Act 2025 (c. 12), enabling the Treasury to make regulations for additional non-domestic rating multipliers for the purpose of the calculation of business rates under the Act. These Regulations specify the additional multipliers ",
+   "categories": [
+    "legislation",
+    "budget"
+   ]
   },
   {
    "id": "c0d2fdae4d16f937",
