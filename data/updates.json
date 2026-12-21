@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-20T10:51:28.848Z",
+ "generatedAt": "2026-12-21T13:00:06.545Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -72,8 +72,192 @@
    "label": "Other"
   }
  ],
- "count": 737,
+ "count": 739,
  "items": [
+  {
+   "id": "3c4f4e01eb2db6da",
+   "title": "Correcting your date of birth with Companies House",
+   "url": "https://www.gov.uk/guidance/correcting-your-date-of-birth-with-companies-house",
+   "path": "/guidance/correcting-your-date-of-birth-with-companies-house",
+   "date": "2026-12-21T12:43:24Z",
+   "type": "detailed_guide",
+   "source": "Companies House (GOV.UK)",
+   "description": "How to correct the date of birth for a director or person with significant control (PSC) if it was filed incorrectly with Companies House.",
+   "categories": [
+    "reporting"
+   ],
+   "hasBody": true,
+   "changeNote": "If a director or PSC was added as part of company registration, you must only complete the date of birth sections of the form IN01. Guidance added to the 'replace a document' process.",
+   "firstPublished": "2026-01-30T11:32:00+00:00",
+   "ai": {
+    "summary": "To correct a director’s or PSC’s date of birth, identify the original filing, then submit a replacement filing – online where possible or by post using the required forms and proof – and wait up to 20 working days for processing.",
+    "whoAffected": "Directors and persons with significant control (PSC) of companies, and the companies that employ them, especially SMEs and owner‑managed businesses.",
+    "effectiveDate": "2026-12-21",
+    "actions": [
+     "Check the company’s filing history to see which form was used for the original appointment",
+     "Submit a replacement filing online if the original was AP01 or PSC01; otherwise complete the RP01 form plus the relevant IN01, PSC01 or change‑of‑particulars form and send by post with proof of DOB",
+     "If the company uses PROOF, include the PR03 consent form with the paper filing",
+     "Monitor the filing on WebFiling and allow up to 20 working days for the correction to be processed"
+    ],
+    "legislationRefs": [
+     "IN01",
+     "RP01",
+     "AP01",
+     "PSC01",
+     "CS01",
+     "Form 288c",
+     "Form 296",
+     "Form LLP288c",
+     "PR03"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-21T12:59:54.564Z"
+   }
+  },
+  {
+   "id": "4299f8057444ee1c",
+   "title": "The Social Security (Contributions) (Isle of Man) (Amendment) Order 2026",
+   "url": "https://www.legislation.gov.uk/id/uksi/2026/1377",
+   "date": "2026-12-21T12:32:48.273Z",
+   "type": "legislation",
+   "source": "legislation.gov.uk",
+   "description": "",
+   "categories": [
+    "legislation"
+   ]
+  },
+  {
+   "id": "9897155374528922",
+   "title": "HMRC email updates, videos and webinars for tax agents and advisers",
+   "url": "https://www.gov.uk/guidance/help-and-support-for-agents",
+   "path": "/guidance/help-and-support-for-agents",
+   "date": "2026-12-21T12:03:44Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Learn more about the support available to tax agents and advisers which will help you and your clients.",
+   "categories": [
+    "agents"
+   ],
+   "hasBody": true,
+   "changeNote": "A recorded webinar about ‘trading losses for individuals subject to Income Tax rules’ has been added.",
+   "firstPublished": "2017-11-30T00:00:00+00:00",
+   "ai": {
+    "summary": "HMRC offers email updates and a range of live and recorded webinars covering Making Tax Digital for Income Tax, CBAM, MFA, Pillar 2, Theatre Tax Relief, transfer pricing, and other compliance topics to help agents support their SME, OMB and self‑employed clients.",
+    "whoAffected": "Tax agents and advisers, and the SME, owner‑managed and self‑employed clients they serve",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Subscribe to the HMRC help and support email service",
+     "Register for live webinars relevant to your client base",
+     "Watch recorded webinars to stay updated on Making Tax Digital, CBAM, Pillar 2 and other topics",
+     "Update your agent services account and prepare client authorisations as advised"
+    ],
+    "legislationRefs": [
+     "Making Tax Digital for Income Tax",
+     "Carbon Border Adjustment Mechanism (CBAM)",
+     "Carbon Price Relief (CPR)",
+     "OECD Pillar 2",
+     "Theatre Tax Relief",
+     "Guidelines for Compliance 7 (GfC7)",
+     "Guidelines for Compliance 13 (GfC13)",
+     "Compliance Professional Standards",
+     "Litigation and Settlement Strategy (LSS)"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-21T12:59:57.025Z"
+   }
+  },
+  {
+   "id": "2fc08a7270913cc8",
+   "title": "Machine Games Duty — changing who is liable for the duty",
+   "url": "https://www.gov.uk/government/consultations/machine-games-duty-changing-who-is-liable-for-the-duty",
+   "path": "/government/consultations/machine-games-duty-changing-who-is-liable-for-the-duty",
+   "date": "2026-12-21T10:25:01Z",
+   "type": "open_consultation",
+   "source": "HMRC (GOV.UK)",
+   "description": "This consultation seeks views on the implementation of changes to Machine Games Duty (MGD) liability.",
+   "categories": [
+    "budget"
+   ],
+   "hasBody": true,
+   "changeNote": "HMRC has extended the deadline for responses to the consultation on Machine Games Duty to 21 February 2027.",
+   "firstPublished": "2026-10-28T13:50:04+00:00",
+   "ai": {
+    "summary": "From 1 April 2028 machine suppliers will be liable for Machine Games Duty on profit‑share machines, while premises operators stay liable for owned or fixed‑rental machines. The consultation asks for views on implementation and transition.",
+    "whoAffected": "Machine suppliers, premises operators such as pubs, clubs, family entertainment centres, arcades, bingo halls, casinos and bookmakers that use gaming machines.",
+    "effectiveDate": "1 April 2028",
+    "actions": [
+     "Review client contracts to identify profit‑share versus fixed‑rental machine arrangements",
+     "Determine which clients will become liable for MGD as suppliers and advise on tax implications",
+     "Monitor the consultation deadline and prepare any responses on behalf of affected clients",
+     "Develop a transition plan for clients to adjust accounting and reporting for the new liability"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-21T12:59:59.658Z"
+   }
+  },
+  {
+   "id": "8aef64e0a7cf4d00",
+   "title": "Claim tax relief for your job expenses by post",
+   "url": "https://www.gov.uk/guidance/send-an-income-tax-relief-claim-for-job-expenses-by-post-or-phone",
+   "path": "/guidance/send-an-income-tax-relief-claim-for-job-expenses-by-post-or-phone",
+   "date": "2026-12-21T09:52:42Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Claim Income Tax relief on your job expenses by post using form P87.",
+   "categories": [
+    "personal"
+   ],
+   "hasBody": true,
+   "changeNote": "Updated the guidance to clarify you cannot claim tax relief on expenses that have been or will be paid back.",
+   "firstPublished": "2023-09-05T00:00:00+01:00",
+   "ai": {
+    "summary": "From 6 April 2026 to 5 April 2027 employees cannot claim tax relief for working‑from‑home expenses. Claims up to £2,500 per year can be made by post using form P87, provided they’re within four years, the employee paid tax, and no employer reimbursement occurs.",
+    "whoAffected": "Employees and individuals who incur job‑related expenses and wish to claim Income Tax relief, including SME staff and self‑employed persons with employment income",
+    "effectiveDate": "6 April 2026",
+    "actions": [
+     "Confirm the client meets the two basic criteria (uses own money and items are solely for work) and the claim is within four years of the tax year end",
+     "Check the total claim does not exceed £2,500 for the year; if it does, advise filing a Self‑Assessment return",
+     "Download, complete and print form P87, attach all required evidence (receipts, mileage logs, contract proof for home work, etc.) and post to the address on the form",
+     "Inform clients they cannot claim any working‑from‑home relief for the 2026‑27 tax year and that any reimbursed expenses are ineligible"
+    ],
+    "legislationRefs": [
+     "HMRC form P87"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-21T13:00:02.472Z"
+   }
+  },
+  {
+   "id": "9c56235bee538a71",
+   "title": "Pension schemes newsletter 188 — December 2026",
+   "url": "https://www.gov.uk/government/publications/pension-schemes-newsletter-188-december-2026",
+   "path": "/government/publications/pension-schemes-newsletter-188-december-2026",
+   "date": "2026-12-21T09:00:07Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "Newsletter 188, published by HMRC in December 2026 to update stakeholders on the latest news for pension schemes.",
+   "categories": [
+    "personal"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-21T09:00:07+00:00",
+   "ai": {
+    "summary": "Newsletter 188 covers inheritance tax on pensions, reporting and paying inheritance tax, and changes to the public service pensions remedy.",
+    "whoAffected": "Not stated in source",
+    "effectiveDate": "2026-12-21",
+    "actions": [],
+    "legislationRefs": [],
+    "relevance": "medium",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-21T13:00:05.046Z"
+   }
+  },
   {
    "id": "ba4969f30d1e3682",
    "title": "Detailed tax guidance for charities",
@@ -1542,37 +1726,6 @@
    }
   },
   {
-   "id": "8aef64e0a7cf4d00",
-   "title": "Claim tax relief for your job expenses by post",
-   "url": "https://www.gov.uk/guidance/send-an-income-tax-relief-claim-for-job-expenses-by-post-or-phone",
-   "path": "/guidance/send-an-income-tax-relief-claim-for-job-expenses-by-post-or-phone",
-   "date": "2026-12-14T12:15:48Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "Claim Income Tax relief on your job expenses by post using form P87.",
-   "categories": [
-    "personal"
-   ],
-   "hasBody": true,
-   "changeNote": "The tax relief for expenses of employment (P87) form has been updated.",
-   "firstPublished": "2023-09-05T00:00:00+01:00",
-   "ai": {
-    "summary": "Clients can claim Income Tax relief for job expenses by post using HMRC form P87. Claims must be within four years, total ≤£2,500 per year, and the client must have paid tax. No relief for working‑from‑home expenses in the 2026‑27 tax year. Evidence for each expense type is required.",
-    "whoAffected": "Employees and self‑employed individuals who incur allowable work‑related expenses and wish to claim tax relief by post, including SME owners and their staff",
-    "effectiveDate": "6 April 2026",
-    "actions": [
-     "Confirm the client meets the basic eligibility (own money, used only for work, paid tax) and the claim is within four years and ≤£2,500 per year",
-     "Advise the client to download form P87, complete it on‑screen or on paper and gather all required evidence (receipts, mileage logs, contracts, etc.)",
-     "Print and post the completed form with the supporting evidence to the address on the form",
-     "If the client needs an accessible version of the form, arrange a request via email as instructed"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-12-14T22:41:43.280Z"
-   }
-  },
-  {
    "id": "07ca79989c81e7e8",
    "title": "Apply for permission to opt to tax land or buildings",
    "url": "https://www.gov.uk/guidance/apply-for-permission-to-opt-to-tax-land-or-buildings",
@@ -1709,37 +1862,6 @@
    }
   },
   {
-   "id": "ecf4f91cd770d6c0",
-   "title": "Disapply the option to tax land sold to housing associations",
-   "url": "https://www.gov.uk/guidance/disapply-the-option-to-tax-land-sold-to-housing-associations",
-   "path": "/guidance/disapply-the-option-to-tax-land-sold-to-housing-associations",
-   "date": "2026-12-14T10:00:01Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "Disapply the option to tax land sold to housing associations using form VAT1614G.",
-   "categories": [
-    "vat"
-   ],
-   "hasBody": true,
-   "changeNote": "First published.",
-   "firstPublished": "2026-12-14T10:00:01+00:00",
-   "ai": {
-    "summary": "Use form VAT1614G to disapply the option to tax when selling land to housing associations. Complete online or print, give the certificate to the buyer before the price is fixed, and keep a copy; no HMRC filing required.",
-    "whoAffected": "VAT‑registered businesses selling land to housing associations",
-    "effectiveDate": "2026-12-14T10:00:01Z",
-    "actions": [
-     "Gather all required information before starting the form",
-     "Complete VAT1614G online (or print and fill in by hand)",
-     "Provide the completed certificate to the buyer before the price is legally fixed",
-     "Retain the certificate; no need to send a copy to HMRC"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-12-15T10:02:25.850Z"
-   }
-  },
-  {
    "id": "4fe7cffe1e3a3393",
    "title": "Disapply the option to tax buildings",
    "url": "https://www.gov.uk/guidance/disapply-the-option-to-tax-buildings",
@@ -1842,35 +1964,34 @@
    }
   },
   {
-   "id": "0d1559d3a1b25d0e",
-   "title": "Stop being a relevant associate to an option to tax",
-   "url": "https://www.gov.uk/guidance/stop-being-a-relevant-associate-to-an-option-to-tax",
-   "path": "/guidance/stop-being-a-relevant-associate-to-an-option-to-tax",
-   "date": "2026-12-14T10:00:00Z",
+   "id": "ecf4f91cd770d6c0",
+   "title": "Disapply the option to tax land sold to housing associations",
+   "url": "https://www.gov.uk/guidance/disapply-the-option-to-tax-land-sold-to-housing-associations",
+   "path": "/guidance/disapply-the-option-to-tax-land-sold-to-housing-associations",
+   "date": "2026-12-14T10:00:01Z",
    "type": "detailed_guide",
    "source": "HMRC (GOV.UK)",
-   "description": "Tell HMRC if you want to stop being a relevant associate to an option to tax using form VAT1614B.",
+   "description": "Disapply the option to tax land sold to housing associations using form VAT1614G.",
    "categories": [
     "vat"
    ],
    "hasBody": true,
-   "changeNote": "Added translation",
-   "firstPublished": "2026-12-14T10:00:00+00:00",
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-14T10:00:01+00:00",
    "ai": {
-    "summary": "Use form VAT1614B to tell HMRC you no longer wish to be a relevant associate of an option‑to‑tax land or building, either automatically when conditions are met or by notifying HMRC with required details.",
-    "whoAffected": "Directors, company secretaries, sole traders, partners, trustees, insolvency practitioners and authorised agents who are currently relevant associates to an option‑to‑tax land or building.",
-    "effectiveDate": "Not stated in source",
+    "summary": "Use form VAT1614G to disapply the option to tax when selling land to housing associations. Complete online or print, give the certificate to the buyer before the price is fixed, and keep a copy; no HMRC filing required.",
+    "whoAffected": "VAT‑registered businesses selling land to housing associations",
+    "effectiveDate": "2026-12-14T10:00:01Z",
     "actions": [
-     "Check whether the four automatic‑stop conditions are satisfied; if not, complete form VAT1614B with the required information; gather VAT registration number, land‑registry title, property address and relevant dates; submit the form online and retain a PDF copy of the submission."
+     "Gather all required information before starting the form",
+     "Complete VAT1614G online (or print and fill in by hand)",
+     "Provide the completed certificate to the buyer before the price is legally fixed",
+     "Retain the certificate; no need to send a copy to HMRC"
     ],
-    "legislationRefs": [
-     "section E of Opting to tax land and buildings (VAT Notice 742A)",
-     "section 7.6 of Opting to tax land and buildings (VAT Notice 742A)",
-     "section 13.7 of Opting to tax land and buildings (VAT Notice 742A)"
-    ],
+    "legislationRefs": [],
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-12-16T21:01:07.430Z"
+    "generatedAt": "2026-12-15T10:02:25.850Z"
    }
   },
   {
@@ -1907,6 +2028,38 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-12-16T05:55:01.995Z"
+   }
+  },
+  {
+   "id": "0d1559d3a1b25d0e",
+   "title": "Stop being a relevant associate to an option to tax",
+   "url": "https://www.gov.uk/guidance/stop-being-a-relevant-associate-to-an-option-to-tax",
+   "path": "/guidance/stop-being-a-relevant-associate-to-an-option-to-tax",
+   "date": "2026-12-14T10:00:00Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Tell HMRC if you want to stop being a relevant associate to an option to tax using form VAT1614B.",
+   "categories": [
+    "vat"
+   ],
+   "hasBody": true,
+   "changeNote": "Added translation",
+   "firstPublished": "2026-12-14T10:00:00+00:00",
+   "ai": {
+    "summary": "Use form VAT1614B to tell HMRC you no longer wish to be a relevant associate of an option‑to‑tax land or building, either automatically when conditions are met or by notifying HMRC with required details.",
+    "whoAffected": "Directors, company secretaries, sole traders, partners, trustees, insolvency practitioners and authorised agents who are currently relevant associates to an option‑to‑tax land or building.",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Check whether the four automatic‑stop conditions are satisfied; if not, complete form VAT1614B with the required information; gather VAT registration number, land‑registry title, property address and relevant dates; submit the form online and retain a PDF copy of the submission."
+    ],
+    "legislationRefs": [
+     "section E of Opting to tax land and buildings (VAT Notice 742A)",
+     "section 7.6 of Opting to tax land and buildings (VAT Notice 742A)",
+     "section 13.7 of Opting to tax land and buildings (VAT Notice 742A)"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-16T21:01:07.430Z"
    }
   },
   {
@@ -2040,37 +2193,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-12-11T21:59:08.886Z"
-   }
-  },
-  {
-   "id": "9897155374528922",
-   "title": "HMRC email updates, videos and webinars for tax agents and advisers",
-   "url": "https://www.gov.uk/guidance/help-and-support-for-agents",
-   "path": "/guidance/help-and-support-for-agents",
-   "date": "2026-12-11T09:13:31Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "Learn more about the support available to tax agents and advisers which will help you and your clients.",
-   "categories": [
-    "agents"
-   ],
-   "hasBody": true,
-   "changeNote": "Live webinars for ‘Capital allowances and vehicles for the self-employed’, ‘Income from property for individual landlords’ and ‘Trading Losses for Individuals subject to Income tax rules’ have been added.\r\n \r\nRecorded webinars for ‘The Trust Registration Service and reporting discrepancies’, ‘Transfer of assets abroad’, ‘Off-payroll working rules from April 2021’, ‘Status determinations and disagreements’, ‘VAT on private school fees’, ‘Contracted out services and Statements of Work’ and ‘Trust or company service providers’ have been updated.\r\n \r\nRecorded webinars for ‘Enhancing HMRC’s ability to tackle tax advisers facilitating non-compliance’, ‘Basis period reform’ and ‘Making Tax Digital for Income Tax for agents’ have been removed.",
-   "firstPublished": "2017-11-30T00:00:00+00:00",
-   "ai": {
-    "summary": "HMRC offers email updates and a range of live and recorded webinars covering topics like Making Tax Digital, CBAM, Pillar 2, MFA and various tax reliefs to help agents advise their SME and self‑employed clients.",
-    "whoAffected": "Tax agents and advisers, and the SMEs, owner‑managed businesses and self‑employed clients they support",
-    "effectiveDate": "Not stated in source",
-    "actions": [
-     "Subscribe to the HMRC help and support email service and set topic preferences",
-     "Register for live webinars relevant to your client base (e.g., Making Tax Digital, CBAM, Pillar 2)",
-     "Watch recorded webinars to keep up‑to‑date on new compliance requirements (e.g., MFA, capital allowances)",
-     "Apply the knowledge gained to set up Agent Services Accounts, advise on compliance and claim applicable reliefs for clients"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-12-11T21:59:12.016Z"
    }
   },
   {
@@ -12618,39 +12740,6 @@
    }
   },
   {
-   "id": "2fc08a7270913cc8",
-   "title": "Machine Games Duty — changing who is liable for the duty",
-   "url": "https://www.gov.uk/government/consultations/machine-games-duty-changing-who-is-liable-for-the-duty",
-   "path": "/government/consultations/machine-games-duty-changing-who-is-liable-for-the-duty",
-   "date": "2026-10-28T13:50:04Z",
-   "type": "open_consultation",
-   "source": "HMRC (GOV.UK)",
-   "description": "This consultation seeks views on the implementation of changes to Machine Games Duty (MGD) liability.",
-   "categories": [
-    "budget"
-   ],
-   "hasBody": true,
-   "changeNote": "First published.",
-   "firstPublished": "2026-10-28T13:50:04+00:00",
-   "ai": {
-    "summary": "From 1 April 2028 machine suppliers will be liable for Machine Games Duty on supplier‑owned machines under profit‑share deals, while premises operators stay liable for owned or fixed‑rental machines. The consultation asks about clarity, impacts, administration and transition.",
-    "whoAffected": "Machine suppliers, premises operators, gaming‑machine rental firms, pubs, clubs, family entertainment centres, adult gaming centres, arcades, bingo halls, casinos and bookmakers.",
-    "effectiveDate": "1 April 2028",
-    "actions": [
-     "Check client contracts to identify profit‑share versus fixed‑rental arrangements",
-     "Assess which party will be liable for MGD under the new rules",
-     "Advise clients on any needed changes to agreements or accounting",
-     "Prepare a response to the consultation if appropriate"
-    ],
-    "legislationRefs": [
-     "Machine Games Duty (MGD)"
-    ],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-05T13:14:14.998Z"
-   }
-  },
-  {
    "id": "17d3256119ead41e",
    "title": "Improving Property Income Data Reporting",
    "url": "https://www.gov.uk/government/consultations/improving-property-income-data-reporting",
@@ -19702,37 +19791,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-10-10T11:12:40.800Z"
-   }
-  },
-  {
-   "id": "3c4f4e01eb2db6da",
-   "title": "Correcting your date of birth with Companies House",
-   "url": "https://www.gov.uk/guidance/correcting-your-date-of-birth-with-companies-house",
-   "path": "/guidance/correcting-your-date-of-birth-with-companies-house",
-   "date": "2026-06-29T15:23:25Z",
-   "type": "detailed_guide",
-   "source": "Companies House (GOV.UK)",
-   "description": "How to correct the date of birth for a director or person with significant control (PSC) if it was filed incorrectly with Companies House.",
-   "categories": [
-    "reporting"
-   ],
-   "hasBody": true,
-   "changeNote": "Form LLP288c added for limited liability partnership (LLP) members appointed before 1 October 2009.",
-   "firstPublished": "2026-01-30T11:32:00+00:00",
-   "ai": {
-    "summary": "Correct a director’s, PSC’s or LLP member’s date of birth by submitting a replacement filing. Use online WebFiling where possible; otherwise send RP01 and the original registration form with proof of DOB. Pre‑1 Oct 2009 appointments use a change‑of‑particulars form. Processing may take up to 20 working days.",
-    "whoAffected": "Directors, persons with significant control (PSCs), LLP members and the companies that appointed them, especially SMEs and owner‑managed businesses",
-    "effectiveDate": "2026-06-29",
-    "actions": [
-     "Determine the original filing type (IN01, AP01, PSC01, CS01 or pre‑1 Oct 2009) from the company’s filing history",
-     "If filed online, replace the filing via WebFiling selecting the appropriate replace option",
-     "If paper is required, complete RP01 and the relevant registration form, attach proof of correct DOB and post to the 2nd Filings Team address",
-     "For appointments before 1 Oct 2009, file the appropriate change‑of‑particulars form (Form 288c, Form 296 or Form LLP288c) and include PR03 if the company uses PROOF"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-10-12T13:12:33.828Z"
    }
   },
   {
