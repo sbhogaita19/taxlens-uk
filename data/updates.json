@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-21T21:01:53.451Z",
+ "generatedAt": "2026-12-22T12:44:03.290Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -72,8 +72,204 @@
    "label": "Other"
   }
  ],
- "count": 739,
+ "count": 743,
  "items": [
+  {
+   "id": "742df79ab6820ea3",
+   "title": "Cathode active materials guidance for UK-EU Trade",
+   "url": "https://www.gov.uk/government/publications/cathode-active-materials-guidance-for-uk-eu-trade",
+   "path": "/government/publications/cathode-active-materials-guidance-for-uk-eu-trade",
+   "date": "2026-12-22T12:00:00Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "Guidance on manufacturing processes and requirements that enable cathode active materials to qualify as UK or EU originating under the UK-EU Trade and Cooperation Agreement.",
+   "categories": [
+    "general"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-22T12:00:00+00:00",
+   "ai": {
+    "summary": "From 1 Jan 2027 new rules of origin under the TCA apply to EV battery cells, packs and cathode active materials; the guidance shows how CAM can qualify as UK/EU originating and traders can use it to verify compliance.",
+    "whoAffected": "Traders and manufacturers of cathode active materials, battery cells, packs and parts for electrified vehicles",
+    "effectiveDate": "1 January 2027",
+    "actions": [
+     "Obtain the CAM guidance document",
+     "Assess the manufacturing processes of the CAM against the guidance",
+     "Confirm that the CAM meets the TCA rules of origin criteria",
+     "Keep records showing compliance for future checks"
+    ],
+    "legislationRefs": [
+     "Trade and Cooperation Agreement (TCA)"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-22T12:43:47.723Z"
+   }
+  },
+  {
+   "id": "4368cefa1dff171f",
+   "title": "Using temporary rules of origin arrangements for electrified vehicles and batteries traded between the UK and EU",
+   "url": "https://www.gov.uk/guidance/using-temporary-rules-of-origin-arrangements-for-electrified-vehicles-and-batteries-traded-between-the-uk-and-eu",
+   "path": "/guidance/using-temporary-rules-of-origin-arrangements-for-electrified-vehicles-and-batteries-traded-between-the-uk-and-eu",
+   "date": "2026-12-22T12:00:00Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Find out about the temporary rules of origin arrangements for electrified vehicles and batteries traded between the UK and EU.",
+   "categories": [
+    "general"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-22T12:00:00+00:00",
+   "ai": {
+    "summary": "Temporary rules let UK‑EU battery and electrified‑vehicle exporters keep origin statements valid until 31 Dec 2028 and use accounting segregation until 31 Dec 2029, easing compliance with stricter product‑specific rules from 1 Jan 2027.",
+    "whoAffected": "Manufacturers and exporters of eligible battery cells, modules, packs and electrified vehicles (including hybrid, plug‑in hybrid and fully electric) trading between the UK and EU, and their suppliers.",
+    "effectiveDate": "1 January 2027",
+    "actions": [
+     "Confirm products meet the transitional product‑specific rules of origin applicable until 31 Dec 2026",
+     "Obtain and retain supplier, long‑term supplier or equivalent declarations dated on or before 31 Dec 2026",
+     "Include the required additional wording referencing Article 56(4a) on origin statements made in 2027‑2028",
+     "Set up appropriate accounting segregation methods for eligible batteries and vehicles to use the arrangement until 31 Dec 2029"
+    ],
+    "legislationRefs": [
+     "Trade and Cooperation Agreement",
+     "Article 56(4a) of the Trade and Cooperation Agreement",
+     "Annex 5 of the Trade and Cooperation Agreement",
+     "UK‑Turkey Free Trade Agreement"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-22T12:43:50.928Z"
+   }
+  },
+  {
+   "id": "39f25ab136bee9bc",
+   "title": "Software developers: payroll test data 2027 to 2028",
+   "url": "https://www.gov.uk/government/publications/software-developers-payroll-test-data-2027-to-2028",
+   "path": "/government/publications/software-developers-payroll-test-data-2027-to-2028",
+   "date": "2026-12-22T10:49:19Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "Find HMRC payroll test data for software developers.",
+   "categories": [
+    "paye"
+   ],
+   "hasBody": true,
+   "changeNote": "The 'PAYE tax v1.0' file has been replaced with 'PAYE tax v1.1'.",
+   "firstPublished": "2026-12-15T11:35:00+00:00",
+   "ai": {
+    "summary": "HMRC provides payroll test data for software developers to use in testing and to verify their software matches HMRC guidance and specifications.",
+    "whoAffected": "Software developers creating or maintaining payroll software, including those serving SMEs and self‑employed clients",
+    "effectiveDate": "2026-12-22",
+    "actions": [
+     "Download the latest PAYE tax v1.1 test data file from the GOV.UK page",
+     "Integrate the test data into your internal testing routines",
+     "Run checks to confirm your payroll software aligns with HMRC guidance and specifications",
+     "Monitor the GOV.UK publication for future updates or replacements"
+    ],
+    "legislationRefs": [],
+    "relevance": "medium",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-22T12:43:53.199Z"
+   }
+  },
+  {
+   "id": "b62644ad304669e8",
+   "title": "Apply for an agent services account",
+   "url": "https://www.gov.uk/guidance/apply-for-an-agent-services-account",
+   "path": "/guidance/apply-for-an-agent-services-account",
+   "date": "2026-12-22T09:00:05Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Apply for an agent services account (ASA) to register with HMRC as a tax adviser and use certain HMRC services.",
+   "categories": [
+    "agents"
+   ],
+   "hasBody": true,
+   "changeNote": "Added guidance on applying for tax adviser registration if you’ve been waiting more than 45 days for a decision on your anti-money laundering supervision application.",
+   "firstPublished": "2018-03-15T00:00:00+00:00",
+   "ai": {
+    "summary": "Tax advisers must apply for an Agent Services Account to register with HMRC, providing gateway IDs, UTR, company details and AML supervision proof. Applications must be completed within 72 days; pending AML decisions over 45 days may still be approved.",
+    "whoAffected": "Anyone who deals with HMRC on behalf of clients and receives payment for those services, including sole traders, partnerships and firms acting as tax advisers.",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Gather required information: business and personal Government Gateway IDs, firm UTR, postcode, company and VAT numbers, AML supervisor name and proof, and staff contact details.",
+     "Sign in (or create) to the Government Gateway and start the ASA application, completing and submitting it within 72 days.",
+     "If AML supervision decision is pending beyond 45 days, ensure the tax adviser registration application was started so HMRC can consider provisional approval.",
+     "After registration, locate your ARN, set up individual Gateway IDs for staff, assign permissions and ensure client authorisations for all requests."
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-22T12:43:55.963Z"
+   }
+  },
+  {
+   "id": "6a58c1a01ec673c1",
+   "title": "Check if you meet HMRC's conditions to register as a tax adviser",
+   "url": "https://www.gov.uk/guidance/check-if-you-meet-hmrcs-conditions-to-register-as-a-tax-adviser",
+   "path": "/guidance/check-if-you-meet-hmrcs-conditions-to-register-as-a-tax-adviser",
+   "date": "2026-12-22T09:00:05Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "Check if you meet the conditions to register with HMRC and interact on behalf of your clients.",
+   "categories": [
+    "agents"
+   ],
+   "hasBody": true,
+   "changeNote": "Information has been added about applying for tax adviser registration if you’ve been waiting more than 45 days for a decision on your anti-money laundering supervision application.",
+   "firstPublished": "2026-02-17T09:15:00+00:00",
+   "ai": {
+    "summary": "If you charge for dealing with HMRC on clients' tax affairs, you must register for an agent services account, meet AML supervision evidence, and ensure your business and relevant individuals satisfy conditions such as no outstanding tax, no disqualifications, and proper documentation, especially for overseas firms.",
+    "whoAffected": "Tax advisers, including SME/accountancy practices, owner‑managed businesses and self‑employed professionals who interact with HMRC on behalf of clients and receive payment for those services.",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Check whether your activities require registration and confirm you need an agent services account",
+     "Identify all relevant individuals (all officers if ≤5, or at least 5 officers if >5) and gather their details",
+     "Collect acceptable AML supervision evidence or note the 45‑day waiting provision before applying",
+     "Submit an online application for an agent services account and be prepared to provide authenticated documents if operating overseas"
+    ],
+    "legislationRefs": [
+     "Mandatory Tax Adviser Registration manual"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-22T12:43:58.676Z"
+   }
+  },
+  {
+   "id": "b3f225bace4b37a1",
+   "title": "Community and Amateur Sports Club newsletter 6 — December 2026",
+   "url": "https://www.gov.uk/government/publications/community-and-amateur-sports-club-newsletter-6-december-2026",
+   "path": "/government/publications/community-and-amateur-sports-club-newsletter-6-december-2026",
+   "date": "2026-12-22T09:00:05Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "Use this newsletter to get HMRC updates if you're a Community and Amateur Sports Club (CASC).",
+   "categories": [
+    "paye"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-22T09:00:05+00:00"
+  },
+  {
+   "id": "c7d4b2acfdcfcd8f",
+   "title": "Charities newsletter 4 — December 2026",
+   "url": "https://www.gov.uk/government/publications/charities-newsletter-4-december-2026",
+   "path": "/government/publications/charities-newsletter-4-december-2026",
+   "date": "2026-12-22T09:00:05Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "Get information about using an intermediary or an agent, updates to the charities detailed guidance notes, simplifying the charity registration process and guidance for the Digital Markets, Competition and Consumer Act.",
+   "categories": [
+    "general"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-22T09:00:05+00:00"
+  },
   {
    "id": "24bfc81d1c267e62",
    "title": "HMRC videos and webinars for Making Tax Digital for Income Tax",
@@ -1553,37 +1749,6 @@
     "relevance": "low",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-12-16T05:54:51.740Z"
-   }
-  },
-  {
-   "id": "39f25ab136bee9bc",
-   "title": "Software developers: payroll test data 2027 to 2028",
-   "url": "https://www.gov.uk/government/publications/software-developers-payroll-test-data-2027-to-2028",
-   "path": "/government/publications/software-developers-payroll-test-data-2027-to-2028",
-   "date": "2026-12-15T11:35:29Z",
-   "type": "guidance",
-   "source": "HMRC (GOV.UK)",
-   "description": "Find HMRC payroll test data for software developers.",
-   "categories": [
-    "paye"
-   ],
-   "hasBody": true,
-   "changeNote": "First published.",
-   "firstPublished": "2026-12-15T11:35:29+00:00",
-   "ai": {
-    "summary": "HMRC provides payroll test data for developers to use in testing and to verify their software against HMRC guidance and specifications.",
-    "whoAffected": "Software developers creating payroll software",
-    "effectiveDate": "Not stated in source",
-    "actions": [
-     "Download the payroll test data from the HMRC publication",
-     "Run the test data through the payroll software you develop or support",
-     "Compare the software output with HMRC guidance and specifications",
-     "Document any mismatches and address them before client use"
-    ],
-    "legislationRefs": [],
-    "relevance": "medium",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-12-16T05:54:54.338Z"
    }
   },
   {
@@ -3816,10 +3981,10 @@
    "id": "c4e2c45a14bb2e42",
    "title": "The Social Security Contributions (Payment for Cancelled, Moved or Curtailed Shift) Regulations 2026",
    "url": "https://www.legislation.gov.uk/id/uksi/2026/1251",
-   "date": "2026-12-01T17:04:51.528Z",
+   "date": "2026-12-01T17:04:51.460Z",
    "type": "legislation",
    "source": "legislation.gov.uk",
-   "description": "Regulation 1 provides for the citation and commencement.",
+   "description": "",
    "categories": [
     "legislation"
    ]
@@ -5857,39 +6022,6 @@
    }
   },
   {
-   "id": "6a58c1a01ec673c1",
-   "title": "Check if you meet HMRC's conditions to register as a tax adviser",
-   "url": "https://www.gov.uk/guidance/check-if-you-meet-hmrcs-conditions-to-register-as-a-tax-adviser",
-   "path": "/guidance/check-if-you-meet-hmrcs-conditions-to-register-as-a-tax-adviser",
-   "date": "2026-11-18T15:35:49Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "Check if you meet the conditions to register with HMRC and interact on behalf of your clients.",
-   "categories": [
-    "agents"
-   ],
-   "hasBody": true,
-   "changeNote": "The ‘After you've registered’ section has been updated to say HMRC will contact you if we need more information.",
-   "firstPublished": "2026-02-17T09:15:00+00:00",
-   "ai": {
-    "summary": "If you provide paid tax advice to clients and interact with HMRC, you must register for an agent services account, prove AML supervision, list relevant individuals (all officers if ≤5, at least 5 if >5), and meet several prohibitions before applying.",
-    "whoAffected": "Tax adviser firms, including SME owner‑managed businesses and self‑employed advisers who interact with HMRC on behalf of clients and receive payment",
-    "effectiveDate": "2026-11-18T15:35:49Z",
-    "actions": [
-     "Check whether your activities require registration by confirming you interact with HMRC for paid tax advice",
-     "Identify relevant individuals per officer count and ensure at least five are listed",
-     "Gather approved anti‑money‑laundering supervision evidence and confirm none of the disqualifying conditions apply",
-     "Submit an online application for an agent services account and respond to any HMRC requests for more information"
-    ],
-    "legislationRefs": [
-     "Mandatory Tax Adviser Registration manual"
-    ],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-18T20:27:46.304Z"
-   }
-  },
-  {
    "id": "4f596280b8bca2e9",
    "title": "Broad Rental Market Area boundary data",
    "url": "https://www.gov.uk/government/publications/broad-rental-market-area-boundary-data",
@@ -6202,37 +6334,6 @@
     "relevance": "low",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-11-17T20:51:51.564Z"
-   }
-  },
-  {
-   "id": "b62644ad304669e8",
-   "title": "Apply for an agent services account",
-   "url": "https://www.gov.uk/guidance/apply-for-an-agent-services-account",
-   "path": "/guidance/apply-for-an-agent-services-account",
-   "date": "2026-11-17T12:06:33Z",
-   "type": "detailed_guide",
-   "source": "HMRC (GOV.UK)",
-   "description": "Apply for an agent services account (ASA) to register with HMRC as a tax adviser and use certain HMRC services.",
-   "categories": [
-    "agents"
-   ],
-   "hasBody": true,
-   "changeNote": "The timeframe for completing an application has been added to the section ‘Apply for an agent services account’. The ‘What you can do now’ section has been updated to advise that agents must provide their Agents Reference Number (ARN) when contacting HMRC.",
-   "firstPublished": "2018-03-15T00:00:00+00:00",
-   "ai": {
-    "summary": "Tax advisers handling others' tax affairs must register for an Agent Services Account, providing Gateway IDs, UTR, AML supervision proof and other details, complete the application within 72 days, and use the ARN when dealing with HMRC.",
-    "whoAffected": "Anyone who deals with HMRC about someone else’s tax affairs and gets paid for it, including sole traders, partnerships and firms acting as tax advisers.",
-    "effectiveDate": "2026-11-17T12:06:33Z",
-    "actions": [
-     "Gather required information (business and personal Government Gateway IDs, UTR, postcode, company/VAT numbers, AML supervisory body name and proof, staff details).",
-     "Confirm approved anti‑money‑laundering supervision is in place before applying.",
-     "Sign in with the business Gateway ID and complete the application within 72 days, then submit.",
-     "After approval, use your ARN when contacting HMRC and set up individual staff Gateway IDs with appropriate permissions."
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-11-17T14:26:25.843Z"
    }
   },
   {
