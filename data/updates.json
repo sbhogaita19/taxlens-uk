@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-22T12:44:03.290Z",
+ "generatedAt": "2026-12-22T19:15:48.098Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -72,8 +72,74 @@
    "label": "Other"
   }
  ],
- "count": 743,
+ "count": 745,
  "items": [
+  {
+   "id": "3b83bca91df78bb4",
+   "title": "Appeal a Self Assessment penalty for late filing or late payment",
+   "url": "https://www.gov.uk/guidance/check-when-to-appeal-a-self-assessment-penalty-for-late-filing-or-late-payment",
+   "path": "/guidance/check-when-to-appeal-a-self-assessment-penalty-for-late-filing-or-late-payment",
+   "date": "2026-12-22T14:46:06Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "How to appeal an individual or partnership Self Assessment penalty. ",
+   "categories": [
+    "personal",
+    "selfemployed",
+    "compliance"
+   ],
+   "hasBody": true,
+   "changeNote": "A link to the new 'Appeal a Self Assessment penalty' online service has been added.",
+   "firstPublished": "2024-01-23T00:00:00+00:00",
+   "ai": {
+    "summary": "If you have a reasonable excuse you can appeal a Self Assessment penalty for late filing or payment. Appeals can be made online for individuals or by post for partnerships and agents. HMRC may repay, reduce other tax, or cancel the penalty if you don’t need to file.",
+    "whoAffected": "Individuals, partnerships and agents (clients) who have incurred a Self Assessment penalty for late filing or late payment.",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Confirm the client has a reasonable excuse for the missed deadline",
+     "Decide whether to appeal online (individual) or by post (partnership/agent)",
+     "Gather required details: penalty issue date, filing date, payment date and excuse description",
+     "Submit the appropriate form (SA370 for individuals, SA371 for partnerships) to HMRC"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-22T19:15:39.093Z"
+   }
+  },
+  {
+   "id": "2f041e5b063eed15",
+   "title": "Choose agents for Making Tax Digital for Income Tax",
+   "url": "https://www.gov.uk/guidance/choose-agents-for-making-tax-digital-for-income-tax",
+   "path": "/guidance/choose-agents-for-making-tax-digital-for-income-tax",
+   "date": "2026-12-22T13:30:29Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "How main and supporting agents can help sole traders and landlords manage Making Tax Digital for Income Tax.",
+   "categories": [
+    "personal",
+    "selfemployed",
+    "mtd"
+   ],
+   "hasBody": true,
+   "changeNote": "A link to guidance on what to look for when choosing a tax agent has been added.",
+   "firstPublished": "2025-04-15T00:00:00+01:00",
+   "ai": {
+    "summary": "Sole traders and landlords can appoint one main agent and any number of supporting agents for Making Tax Digital for Income Tax; main agents have near‑full control while supporting agents have limited tasks. Agents must ensure a single combined update per period and use compatible software.",
+    "whoAffected": "Sole traders, property landlords and their tax agents (accountants, bookkeepers) using Making Tax Digital for Income Tax",
+    "effectiveDate": "2026-12-22",
+    "actions": [
+     "Advise clients on whether to appoint a main agent, supporting agents, or both based on the tasks they need performed",
+     "Ensure clients authorise the chosen agent through an agent services account and that the correct consent statements are recorded",
+     "Confirm that only one combined quarterly update is submitted per period and that the software used is MTDi‑compatible",
+     "Maintain up‑to‑date records of agent authorisations and promptly de‑authorise agents when clients change their arrangements"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-22T19:15:41.797Z"
+   }
+  },
   {
    "id": "742df79ab6820ea3",
    "title": "Cathode active materials guidance for UK-EU Trade",
@@ -252,7 +318,20 @@
    ],
    "hasBody": true,
    "changeNote": "First published.",
-   "firstPublished": "2026-12-22T09:00:05+00:00"
+   "firstPublished": "2026-12-22T09:00:05+00:00",
+   "ai": {
+    "summary": "HMRC’s newsletter for Community and Amateur Sports Clubs provides updates, including articles on using an intermediary or agent and on Payroll Giving.",
+    "whoAffected": "Community and Amateur Sports Clubs and their stakeholders",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Read the article on using an intermediary or agent",
+     "Read the article on Payroll Giving"
+    ],
+    "legislationRefs": [],
+    "relevance": "medium",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-22T19:15:44.093Z"
+   }
   },
   {
    "id": "c7d4b2acfdcfcd8f",
@@ -268,7 +347,24 @@
    ],
    "hasBody": true,
    "changeNote": "First published.",
-   "firstPublished": "2026-12-22T09:00:05+00:00"
+   "firstPublished": "2026-12-22T09:00:05+00:00",
+   "ai": {
+    "summary": "HMRC’s December 2026 charities newsletter highlights using intermediaries or agents, updates to detailed guidance notes, a simpler registration process, and new guidance for the Digital Markets, Competition and Consumer Act.",
+    "whoAffected": "Charities and advisers supporting them",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Review client use of intermediaries or agents for compliance",
+     "Confirm clients continue to meet charity registration eligibility",
+     "Update clients on the latest charities detailed guidance notes",
+     "Inform clients about the simplified registration process and upcoming Digital Markets, Competition and Consumer Act guidance"
+    ],
+    "legislationRefs": [
+     "Digital Markets, Competition and Consumer Act"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-22T19:15:46.597Z"
+   }
   },
   {
    "id": "24bfc81d1c267e62",
