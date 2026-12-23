@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-23T12:20:17.018Z",
+ "generatedAt": "2026-12-23T18:58:27.360Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -72,8 +72,70 @@
    "label": "Other"
   }
  ],
- "count": 749,
+ "count": 750,
  "items": [
+  {
+   "id": "6506dd451f5f023c",
+   "title": "Payroll Giving agencies approved by HMRC",
+   "url": "https://www.gov.uk/government/publications/payroll-giving-approved-agencies",
+   "path": "/government/publications/payroll-giving-approved-agencies",
+   "date": "2026-12-23T12:39:43Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "Find a list of organisations approved and monitored by HMRC for Payroll Giving purposes.",
+   "categories": [
+    "paye"
+   ],
+   "hasBody": true,
+   "changeNote": "The approved agencies list for Payroll Giving has been updated with 5 amendments and one addition.",
+   "firstPublished": "2014-12-05T00:00:00+00:00",
+   "ai": {
+    "summary": "The HMRC list shows agencies that have opted to be included for Payroll Giving promotion; it isn’t exhaustive and some agencies limit which employers they serve. Unlisted agencies can provide an HMRC approval letter if needed.",
+    "whoAffected": "Employers (including SMEs and owner‑managed businesses)",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Use the HMRC‑approved list to identify agencies for promoting Payroll Giving in client workplaces",
+     "Check whether any listed agency restricts services to particular employers before recommending",
+     "If a client prefers an unlisted agency, advise them to obtain a letter of approval from HMRC",
+     "Refer clients to HMRC’s additional Payroll Giving information for further guidance"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-23T18:58:22.923Z"
+   }
+  },
+  {
+   "id": "93dc1dd86540d687",
+   "title": "Apply for an advance of statutory maternity, paternity, adoption or shared parental pay",
+   "url": "https://www.gov.uk/government/publications/statutory-pay-apply-for-advance-of-statutory-parental-paternal-adoption-and-maternity-pay",
+   "path": "/government/publications/statutory-pay-apply-for-advance-of-statutory-parental-paternal-adoption-and-maternity-pay",
+   "date": "2026-12-23T12:21:02Z",
+   "type": "form",
+   "source": "HMRC (GOV.UK)",
+   "description": "Use the online form if you’re an employer or agent to apply for an advance of statutory maternity, paternity, adoption or shared parental pay.",
+   "categories": [
+    "paye"
+   ],
+   "hasBody": true,
+   "changeNote": "Added a link to a new form for statutory maternity pay.",
+   "firstPublished": "2015-12-22T00:00:00+00:00",
+   "ai": {
+    "summary": "Employers can apply online for an advance of statutory pay, calculating the amount in weeks, can request a Welsh form, and must sign in or create login details to use the service.",
+    "whoAffected": "Employers seeking an advance of statutory maternity, paternity, adoption or shared parental pay",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Calculate the advance amount in weeks regardless of pay frequency",
+     "Email HMRC to request the form in Welsh if required",
+     "Sign in to the online form, creating login details if you do not have them",
+     "Submit the advance application"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-23T18:58:25.860Z"
+   }
+  },
   {
    "id": "28e75c2415101fb0",
    "title": "People with significant control: guidance on regime for legal entities",
@@ -1372,37 +1434,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-12-16T21:00:58.651Z"
-   }
-  },
-  {
-   "id": "6506dd451f5f023c",
-   "title": "Payroll Giving agencies approved by HMRC",
-   "url": "https://www.gov.uk/government/publications/payroll-giving-approved-agencies",
-   "path": "/government/publications/payroll-giving-approved-agencies",
-   "date": "2026-12-16T15:58:03Z",
-   "type": "guidance",
-   "source": "HMRC (GOV.UK)",
-   "description": "Find a list of organisations approved and monitored by HMRC for Payroll Giving purposes.",
-   "categories": [
-    "paye"
-   ],
-   "hasBody": true,
-   "changeNote": "The approved agencies list for Payroll Giving has been updated with one amendment.",
-   "firstPublished": "2014-12-05T00:00:00+00:00",
-   "ai": {
-    "summary": "The HMRC list shows agencies that have opted to be listed for Payroll Giving; it isn’t exhaustive and some agencies limit which employers they serve. Unlisted agencies can supply an HMRC approval letter if needed.",
-    "whoAffected": "Employers and payroll staff in SMEs/owner‑managed businesses who want to set up Payroll Giving",
-    "effectiveDate": "Not stated in source",
-    "actions": [
-     "Check the current HMRC approved agencies list when advising clients",
-     "Tell clients the list is not exhaustive and unlisted agencies can provide an HMRC approval letter",
-     "Confirm any agency’s employer restrictions before recommending it",
-     "Refer clients to HMRC for further Payroll Giving guidance"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-12-16T15:59:30.286Z"
    }
   },
   {
