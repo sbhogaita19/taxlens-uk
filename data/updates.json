@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-22T19:15:48.098Z",
+ "generatedAt": "2026-12-23T12:20:17.018Z",
  "windowMonths": 18,
  "sources": [
   "GOV.UK Search & Content API (HMRC, HM Treasury, Companies House, The Pensions Regulator)",
@@ -72,8 +72,173 @@
    "label": "Other"
   }
  ],
- "count": 745,
+ "count": 749,
  "items": [
+  {
+   "id": "28e75c2415101fb0",
+   "title": "People with significant control: guidance on regime for legal entities",
+   "url": "https://www.gov.uk/government/publications/people-with-significant-control-guidance-on-regime-for-legal-entities",
+   "path": "/government/publications/people-with-significant-control-guidance-on-regime-for-legal-entities",
+   "date": "2026-12-23T11:49:18Z",
+   "type": "guidance",
+   "source": "Companies House (GOV.UK)",
+   "description": "This guidance provides a detailed explanation of the people with significant control (PSC) requirements. Very complicated or large ownership or control structures may need independent advice.",
+   "categories": [
+    "reporting"
+   ],
+   "hasBody": true,
+   "changeNote": "Minor updates to reflect the department name change from Department for Business and Trade to Department for Business, Innovation, Science and Trade.",
+   "firstPublished": "2025-11-19T11:30:00+00:00",
+   "ai": {
+    "summary": "The guidance sets out PSC duties for companies, societies, LLPs and certain Scottish partnerships, warning non‑compliance can be a criminal offence.",
+    "whoAffected": "People with significant control of registered or unregistered companies, UK societies, limited liability partnerships and eligible Scottish partnerships (including Scottish limited and qualifying partnerships).",
+    "effectiveDate": "2026-12-23",
+    "actions": [
+     "Identify clients that fall within the listed entity types and have PSCs",
+     "Review each client’s ownership and control structure to determine who qualifies as a PSC",
+     "Confirm that clients maintain a PSC register and file required PSC information with Companies House",
+     "Advise clients of the criminal and financial penalties for non‑compliance and recommend independent advice for complex structures"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-23T12:20:05.128Z"
+   }
+  },
+  {
+   "id": "3ec240021fd60af4",
+   "title": "Register of people with significant control",
+   "url": "https://www.gov.uk/government/publications/register-of-people-with-significant-control",
+   "path": "/government/publications/register-of-people-with-significant-control",
+   "date": "2026-12-23T11:41:09Z",
+   "type": "guidance",
+   "source": "Companies House (GOV.UK)",
+   "description": "This guidance is for individuals who may be people with significant control (PSC). It explains the PSC requirements and how to comply with them.",
+   "categories": [
+    "reporting"
+   ],
+   "hasBody": true,
+   "changeNote": "Minor updates to reflect the department name change from Department for Business and Trade to Department for Business, Innovation, Science and Trade.",
+   "firstPublished": "2025-11-19T11:30:00+00:00",
+   "ai": {
+    "summary": "Guidance sets legal duties for companies, UK societas, LLPs and eligible Scottish partnerships to maintain a register of people with significant control, with non‑compliance a criminal offence.",
+    "whoAffected": "Companies, UK societas, limited liability partnerships and eligible Scottish partnerships",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Identify whether the client is a company, UK societas, LLP or eligible Scottish partnership",
+     "Determine if the client has any people with significant control (PSCs)",
+     "Ensure the PSC information is recorded in the statutory register",
+     "Submit the PSC register to the appropriate authority to avoid criminal liability"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-23T12:20:07.597Z"
+   }
+  },
+  {
+   "id": "3e1c877b24832ed6",
+   "title": "People with significant control: summary guidance",
+   "url": "https://www.gov.uk/government/publications/people-with-significant-control-summary-guidance",
+   "path": "/government/publications/people-with-significant-control-summary-guidance",
+   "date": "2026-12-23T11:27:16Z",
+   "type": "guidance",
+   "source": "Companies House (GOV.UK)",
+   "description": "This guidance gives an overview of people with significant control (PSC) requirements for companies. If you have a simple ownership and control structure, further guidance may not be needed.",
+   "categories": [
+    "reporting"
+   ],
+   "hasBody": true,
+   "changeNote": "Minor updates to reflect the department name change from Department for Business and Trade to Department for Business, Innovation, Science and Trade.",
+   "firstPublished": "2025-11-19T11:30:00+00:00",
+   "ai": {
+    "summary": "The guidance outlines legal duties for companies to identify and register people with significant control (PSC). Non‑compliance may be a criminal offence, punishable by fines or imprisonment.",
+    "whoAffected": "Companies subject to People with Significant Control (PSC) requirements, including SMEs and owner‑managed businesses",
+    "effectiveDate": "2026-12-23T11:27:16Z",
+    "actions": [
+     "Review client PSC registers for completeness",
+     "Ensure PSC information is filed correctly with Companies House",
+     "Advise clients of the legal duties and potential criminal penalties",
+     "Maintain records of advice and filings"
+    ],
+    "legislationRefs": [],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-23T12:20:10.270Z"
+   }
+  },
+  {
+   "id": "242c23858cf27c27",
+   "title": "Banding properties for the High Value Council Tax Surcharge",
+   "url": "https://www.gov.uk/government/publications/banding-properties-for-the-high-value-council-tax-surcharge",
+   "path": "/government/publications/banding-properties-for-the-high-value-council-tax-surcharge",
+   "date": "2026-12-23T09:34:16Z",
+   "type": "guidance",
+   "source": "HMRC (GOV.UK)",
+   "description": "Find out about the Valuation Office's approach to banding properties for the High Value Council Tax Surcharge.",
+   "categories": [
+    "general"
+   ],
+   "hasBody": true,
+   "changeNote": "First published.",
+   "firstPublished": "2026-12-23T09:34:16+00:00",
+   "ai": {
+    "summary": "The Valuation Office will assign properties to bands for the High Value Council Tax Surcharge using property data, sales evidence and professional valuer judgement.",
+    "whoAffected": "Owners of properties that may be subject to the High Value Council Tax Surcharge",
+    "effectiveDate": "Not stated in source",
+    "actions": [
+     "Collect accurate property information and recent sales evidence for clients",
+     "Provide this information to the Valuation Office as part of the banding process",
+     "Monitor the band assigned to each property by the Valuation Office",
+     "Advise clients on any tax implications or options to challenge the band if needed"
+    ],
+    "legislationRefs": [
+     "High Value Council Tax Surcharge (HVCTS)"
+    ],
+    "relevance": "medium",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-23T12:20:12.835Z"
+   }
+  },
+  {
+   "id": "0f1e6aaed3e910d0",
+   "title": "Report goods arriving at a UK port on a commercial vessel",
+   "url": "https://www.gov.uk/guidance/report-goods-arriving-at-a-uk-port-on-a-commercial-vessel",
+   "path": "/guidance/report-goods-arriving-at-a-uk-port-on-a-commercial-vessel",
+   "date": "2026-12-23T07:23:10Z",
+   "type": "detailed_guide",
+   "source": "HMRC (GOV.UK)",
+   "description": "If you’re the ship's master (or their agent) of a commercial vessel, you will need to report any goods that are arriving on your vessel at a UK port.",
+   "categories": [
+    "general"
+   ],
+   "hasBody": true,
+   "changeNote": "Section 'How to send a report' has been updated to include an online option and remove the postal route.",
+   "firstPublished": "2020-12-22T13:49:00+00:00",
+   "ai": {
+    "summary": "Ship masters or agents of commercial vessels must report all goods arriving at any UK port, including GB, NI and Isle of Man, within specified timeframes using IMO FAL forms. Advance notice of passengers or crew pay‑off is required, with penalties for false declarations.",
+    "whoAffected": "Ship's masters, authorised agents and owners of commercial vessels arriving at UK ports (GB, NI, Isle of Man), including offshore installations, and their crew and passengers",
+    "effectiveDate": "2026-12-23",
+    "actions": [
+     "Ensure clients submit a general declaration (IMO FAL form 1 C94) and any required cargo, crew‑effects or passenger forms within the 3‑hour or 24‑hour windows",
+     "Advise clients to give advance notice of disembarking passengers or crew being paid off so Border Force can provide clearance",
+     "Maintain records of excise stores and crew effects on IMO FAL forms 3, 4, 5 and 6 and keep them available for inspection",
+     "Submit reports via the National Maritime Single Window or email shipsreports@hmrc.gov.uk, and contact the National Clearance Hub when using the online system"
+    ],
+    "legislationRefs": [
+     "IMO FAL form 1 (C94)",
+     "IMO FAL form 2",
+     "IMO FAL form 3 (C95)",
+     "IMO FAL form 4 (C96)",
+     "IMO FAL form 5 (C97)",
+     "IMO FAL form 6 (C98)",
+     "Notice 69a"
+    ],
+    "relevance": "high",
+    "model": "Groq: openai/gpt-oss-120b",
+    "generatedAt": "2026-12-23T12:20:15.517Z"
+   }
+  },
   {
    "id": "3b83bca91df78bb4",
    "title": "Appeal a Self Assessment penalty for late filing or late payment",
@@ -7367,7 +7532,7 @@
    "url": "https://www.gov.uk/government/consultations/guided-retirement-policy-consultation",
    "path": "/government/consultations/guided-retirement-policy-consultation",
    "date": "2026-11-12T10:12:24Z",
-   "type": "open_consultation",
+   "type": "closed_consultation",
    "source": "The Pensions Regulator (GOV.UK)",
    "description": "This consultation seeks views on initial policy proposals for the implementation of guided retirement across contract-based and trust-based pension providers. ",
    "categories": [
@@ -23217,37 +23382,6 @@
     "relevance": "high",
     "model": "Groq: openai/gpt-oss-120b",
     "generatedAt": "2026-10-19T10:48:54.763Z"
-   }
-  },
-  {
-   "id": "3e1c877b24832ed6",
-   "title": "People with significant control: summary guidance",
-   "url": "https://www.gov.uk/government/publications/people-with-significant-control-summary-guidance",
-   "path": "/government/publications/people-with-significant-control-summary-guidance",
-   "date": "2025-11-19T11:30:03Z",
-   "type": "guidance",
-   "source": "Companies House (GOV.UK)",
-   "description": "This guidance gives an overview of people with significant control (PSC) requirements for companies. If you have a simple ownership and control structure, further guidance may not be needed.",
-   "categories": [
-    "reporting"
-   ],
-   "hasBody": true,
-   "changeNote": "First published.",
-   "firstPublished": "2025-11-19T11:30:03+00:00",
-   "ai": {
-    "summary": "Companies must meet legal duties to identify and record people with significant control (PSCs); non‑compliance can be a criminal offence punishable by fine or imprisonment.",
-    "whoAffected": "Companies, including SMEs and owner‑managed businesses, and any individuals who qualify as people with significant control",
-    "effectiveDate": "Not stated in source",
-    "actions": [
-     "Identify any individuals who meet the PSC criteria for each client company",
-     "Maintain an up‑to‑date PSC register as required by law",
-     "File PSC information with Companies House within the statutory deadlines",
-     "Review compliance regularly to avoid criminal liability"
-    ],
-    "legislationRefs": [],
-    "relevance": "high",
-    "model": "Groq: openai/gpt-oss-120b",
-    "generatedAt": "2026-10-17T09:24:30.909Z"
    }
   },
   {
